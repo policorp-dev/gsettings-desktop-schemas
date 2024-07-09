@@ -1,3 +1,9 @@
+gsettings-desktop-schemas (43.Policorp-2) unstable; urgency=medium
+
+  * setado Okonomi como tema padrao de icones
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Tue, 09 Jul 2024 08:23:03 -0300
+
 gsettings-desktop-schemas (43.0-1) unstable; urgency=medium
 
   * New upstream release
