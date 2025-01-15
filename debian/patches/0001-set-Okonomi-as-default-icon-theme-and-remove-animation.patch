@@ -1,0 +1,22 @@
+Index: gsettings-desktop-schemas/schemas/org.gnome.desktop.interface.gschema.xml.in
+===================================================================
+--- gsettings-desktop-schemas.orig/schemas/org.gnome.desktop.interface.gschema.xml.in
++++ gsettings-desktop-schemas/schemas/org.gnome.desktop.interface.gschema.xml.in
+@@ -9,7 +9,7 @@
+       </description>
+     </key>
+     <key name="enable-animations" type="b">
+-      <default>true</default>
++      <default>false</default>
+       <summary>Enable Animations</summary>
+       <description>
+         Whether animations should be displayed. Note: This is a global key,
+@@ -84,7 +84,7 @@
+       </description>
+     </key>
+     <key name="icon-theme" type="s">
+-      <default>'Adwaita'</default>
++      <default>'Okonomi'</default>
+       <summary>Icon Theme</summary>
+       <description>
+         Icon theme to use for the panel, nautilus etc.
