@@ -1,3 +1,9 @@
+gsettings-desktop-schemas (47.Policorp-1) stable; urgency=medium
+
+  * Updated version in Policorp
+
+ -- Edson Juliano Drosdeck0 <edson@policorp.com.br>  Wed, 15 Jan 2025 11:30:14 +0000
+
 gsettings-desktop-schemas (47.1-1) unstable; urgency=medium
 
   * New upstream release
