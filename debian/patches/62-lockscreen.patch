@@ -1,0 +1,13 @@
+Index: gsettings-desktop-schemas/schemas/org.gnome.desktop.screensaver.gschema.xml.in
+===================================================================
+--- gsettings-desktop-schemas.orig/schemas/org.gnome.desktop.screensaver.gschema.xml.in
++++ gsettings-desktop-schemas/schemas/org.gnome.desktop.screensaver.gschema.xml.in
+@@ -12,7 +12,7 @@
+       </description>
+     </key>
+     <key name="lock-enabled" type="b">
+-      <default>true</default>
++      <default>false</default>
+       <summary>Lock on activation</summary>
+       <description>Set this to TRUE to lock the screen when the screensaver goes active.</description>
+     </key>
