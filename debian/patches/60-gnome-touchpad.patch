@@ -1,0 +1,13 @@
+Index: gsettings-desktop-schemas/schemas/org.gnome.desktop.peripherals.gschema.xml.in
+===================================================================
+--- gsettings-desktop-schemas.orig/schemas/org.gnome.desktop.peripherals.gschema.xml.in
++++ gsettings-desktop-schemas/schemas/org.gnome.desktop.peripherals.gschema.xml.in
+@@ -72,7 +72,7 @@
+       <description>Set this to TRUE to enable natural (reverse) scrolling for touchpads.</description>
+     </key>
+     <key name="click-method" enum="org.gnome.desktop.GDesktopTouchpadClickMethod">
+-      <default>'fingers'</default>
++      <default>'areas'</default>
+       <summary>Click method</summary>
+       <description>How to generate software-emulated buttons, either disabled (“none”), through specific areas (“areas”), number of fingers (“fingers”) or left as hardware default (“default”).</description>
+     </key>
