@@ -3,3 +3,4 @@
 60-gnome-workstation-count.patch
 62-lockscreen.patch
 65-remove-idle.patch
+set-wallpaper.patch
