@@ -1,3 +1,9 @@
+gsettings-desktop-schemas (50.Policorp-1) stable; urgency=medium
+
+  * Aumentado versao para forcar instalacao
+
+ -- Edson Juliano Drosdeck0 <edson@policorp.com.br>  Wed, 12 Feb 2025 11:18:03 +0000
+
 gsettings-desktop-schemas (47.Policorp-1) stable; urgency=medium
 
   * Updated version in Policorp
