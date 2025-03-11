@@ -1,3 +1,15 @@
+Major changes in 48.beta
+========================
+- Switch to Adwaita Fonts
+- Split data recording and limits in time limits schema
+- Set more useful defaults on stylus buttons
+- Translation updates
+
+Major changes in 48.alpha
+=========================
+- Add screen limits schema
+- Fix gendered language in key descriptions
+
 Major changes in 47.1
 ===================
 - meson: Fix project version

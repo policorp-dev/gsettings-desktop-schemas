@@ -1,6 +1,6 @@
 project(
   'gsettings-desktop-schemas', 'c',
-  version: '47.1',
+  version: '48.beta',
   default_options: [
     'warning_level=2'
   ],
