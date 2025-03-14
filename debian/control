@@ -2,7 +2,7 @@ Source: gsettings-desktop-schemas
 Section: gnome
 Priority: optional
 Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
-Build-depends: debhelper-compat (= 13),
+Build-Depends: debhelper-compat (= 13),
                dh-sequence-gir,
                dh-sequence-gnome,
                libglib2.0-dev (>= 2.31.0),
@@ -21,7 +21,7 @@ Breaks: gnome-shell (<< 44),
         gnome-panel (<< 3.49),
         libmutter-11-0,
         metacity (<< 1:3.49),
-#        ukwm (<< 1.2.0-2.1~),
+        ukwm (<< 1.2.1),
 Description: GSettings desktop-wide schemas
  gsettings-desktop-schemas contains a collection of GSettings schemas for
  settings shared by various components of a desktop.

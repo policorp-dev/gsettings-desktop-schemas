@@ -1,14 +1,16 @@
-gsettings-desktop-schemas (50.Policorp-1) stable; urgency=medium
+gsettings-desktop-schemas (48.Policorp-2) stable; urgency=medium
 
-  * Aumentado versao para forcar instalacao
+  * Fix to gnome 48 in Policorp
 
- -- Edson Juliano Drosdeck0 <edson@policorp.com.br>  Wed, 12 Feb 2025 11:18:03 +0000
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Tue, 11 Mar 2025 11:50:20 +0000
 
-gsettings-desktop-schemas (47.Policorp-1) stable; urgency=medium
+gsettings-desktop-schemas (48~beta-1) unstable; urgency=medium
 
-  * Updated version in Policorp
+  * New upstream release
+  * Update gsettings override to still default to Cantarell and Monospace
+    since the Adwaita Fonts are not in Debian yet
 
- -- Edson Juliano Drosdeck0 <edson@policorp.com.br>  Wed, 15 Jan 2025 11:30:14 +0000
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Tue, 04 Feb 2025 08:20:40 -0500
 
 gsettings-desktop-schemas (47.1-1) unstable; urgency=medium
 
