@@ -5,3 +5,4 @@
 65-remove-idle.patch
 set-wallpaper.patch
 60-button-layout.patch
+enable-resize-with-right-button.patch

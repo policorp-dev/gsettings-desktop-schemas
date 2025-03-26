@@ -1,0 +1,13 @@
+Index: gsettings-desktop-schemas/schemas/org.gnome.desktop.wm.preferences.gschema.xml.in
+===================================================================
+--- gsettings-desktop-schemas.orig/schemas/org.gnome.desktop.wm.preferences.gschema.xml.in
++++ gsettings-desktop-schemas/schemas/org.gnome.desktop.wm.preferences.gschema.xml.in
+@@ -15,7 +15,7 @@
+     </description>
+     </key>
+     <key name="resize-with-right-button" type="b">
+-      <default>false</default>
++      <default>true</default>
+       <summary>Whether to resize with the right button</summary>
+       <description>
+         Set this to true to resize with the right button and show a menu with
