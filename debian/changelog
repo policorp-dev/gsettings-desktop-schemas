@@ -1,3 +1,9 @@
+gsettings-desktop-schemas (48.Policorp-3) stable; urgency=medium
+
+  * Habilitado risize-with-right-button
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Wed, 26 Mar 2025 11:08:34 +0000
+
 gsettings-desktop-schemas (48.Policorp-2) stable; urgency=medium
 
   * Fix to gnome 48 in Policorp
