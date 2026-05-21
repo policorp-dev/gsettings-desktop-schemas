@@ -1,3 +1,9 @@
+gsettings-desktop-schemas (48.Policorp-4) stable; urgency=medium
+
+  * Alterado wallpapers padrao
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Thu, 21 May 2026 12:05:10 +0000
+
 gsettings-desktop-schemas (48.Policorp-3) stable; urgency=medium
 
   * Habilitado risize-with-right-button
