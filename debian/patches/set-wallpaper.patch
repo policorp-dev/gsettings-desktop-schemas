@@ -7,7 +7,7 @@ Index: gsettings-desktop-schemas/schemas/org.gnome.desktop.background.gschema.xm
      </key>
      <key name="picture-uri" type="s">
 -      <default>'file://@datadir@/backgrounds/gnome/adwaita-l.jxl'</default>
-+      <default>'file://@datadir@/backgrounds/gnome/policorp-default.svg'</default>
++      <default>'file://usr/share/desktop-base/merini-theme/wallpaper/contents/images/1920x1080.svg'</default>
        <summary>Picture URI</summary>
        <description>
          URI to use for the background image. Note that the backend only supports
@@ -16,7 +16,7 @@ Index: gsettings-desktop-schemas/schemas/org.gnome.desktop.background.gschema.xm
      </key>
      <key name="picture-uri-dark" type="s">
 -      <default>'file://@datadir@/backgrounds/gnome/adwaita-d.jxl'</default>
-+      <default>'file://@datadir@/backgrounds/gnome/policorp-default-dark.svg'</default>
++      <default>'file://usr/share/desktop-base/merini-theme/wallpaper/contents/images/wallpaper-default-dark.svg'</default>
        <summary>Picture URI (dark)</summary>
        <description>
          URI to use for the background image. Note that the backend only supports
