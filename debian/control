@@ -1,10 +1,6 @@
 Source: gsettings-desktop-schemas
 Standards-Version: 4.7.4
-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Uploaders:
- Jeremy Bícha <jbicha@ubuntu.com>,
- Laurent Bigonville <bigon@debian.org>,
- Marco Trevisan (Treviño) <marco@ubuntu.com>,
+Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
 Section: gnome
 Build-Depends:
  debhelper-compat (= 14),
@@ -14,8 +10,6 @@ Build-Depends:
  gobject-introspection (>= 1.80),
  libglib2.0-dev,
  meson,
-Vcs-Browser: https://salsa.debian.org/gnome-team/gsettings-desktop-schemas
-Vcs-Git: https://salsa.debian.org/gnome-team/gsettings-desktop-schemas.git
 Homepage: https://www.gnome.org/
 
 Package: gsettings-desktop-schemas
