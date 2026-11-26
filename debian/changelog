@@ -1,3 +1,9 @@
+gsettings-desktop-schemas (51.Policorp-3) unstable; urgency=medium
+
+  * New upstream release 51 (Policorp)
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Thu, 26 Nov 2026 13:26:16 +0000
+
 gsettings-desktop-schemas (51.0-2) unstable; urgency=medium
 
   [ Jeremy Bícha ]
