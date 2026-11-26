@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the gsettings-desktop-schemas package.
 # Ask Hjorth Larsen <asklarsen@gmail.com>, 2012-2016.
 # Joe Hansen <joedalton2@yahoo.dk>, 2017.
-# Alan Mortensen <alanmortensen.am@gmail.com>, 2019-22, 24.
+# Alan Mortensen <over.tackiness223@passinbox.com>, 2019-22, 24, 26.
 # scootergrisen, 2019.
 #
 # tablet -> tegneplade (med mindre det er åbenlyst, at der er tale om en tablet)
@@ -14,10 +14,10 @@ msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-07-31 13:50+0000\n"
-"PO-Revision-Date: 2024-08-29 19:46+0200\n"
-"Last-Translator: Alan Mortensen <alanmortensen.am@gmail.com>\n"
-"Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
+"POT-Creation-Date: 2026-09-01 21:27+0000\n"
+"PO-Revision-Date: 2026-09-09 17:08+0200\n"
+"Last-Translator: Alan Mortensen <over.tackiness223@passinbox.com>\n"
+"Language-Team: Danish <danskgruppen@groups.io>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -91,6 +91,28 @@ msgid ""
 msgstr ""
 "Om der skal bruges former til at angive tilstand sammen med eller i stedet "
 "for farve."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Reduceret bevægelse"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "Typen af reduceret bevægelse."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:27
+msgid "Keyboard navigation focus timeout"
+msgstr "Tidsudløb for fokus ved tastaturnavigation"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:28
+msgid ""
+"How many seconds should the navigation focus remains visible when navigating "
+"with the keyboard. 0 means \"forever\", and a negative value means \"use the "
+"default toolkit value\"."
+msgstr ""
+"Hvor mange sekunder skal navigationsfokusset forblive synligt, når man "
+"navigerer med tastaturet. 0 betyder “for evigt”, og en negativ værdi betyder "
+"“brug værktøjssættets standardværdi”."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -711,12 +733,12 @@ msgstr ""
 "kategorien."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Billedindstillinger"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
@@ -727,13 +749,13 @@ msgstr ""
 "“spanned”."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "Billed-URI"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
@@ -746,46 +768,46 @@ msgid "Picture URI (dark)"
 msgstr "Billed-URI (mørk)"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "Uigennemsigtighed for billede"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "Uigennemsigtighed hvormed baggrundsbilledet tegnes."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "Primær farve"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr ""
 "Venstre eller øverste farve når der tegnes gradienter, eller farven i "
 "tilfælde af ensfarvet."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "Sekundær farve"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
 "Højre eller nederste farve når der tegnes gradienter; bruges ikke hvis "
 "ensfarvet."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "Farveskyggetype"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
@@ -919,6 +941,20 @@ msgstr "Vis ugedato i kalenderen"
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
 msgid "If true, display the ISO week date in the calendar."
 msgstr "Hvis sand vises ISO-ugedato i kalenderen."
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "Ugens første dag"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"Ugens første dag. Gyldige værdier er: “default”, “monday”, “tuesday”, "
+"“wednesday”, “thursday”, “friday”, “saturday”, “sunday”. “default” svarer "
+"til systemets regionsindstillinger."
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
@@ -1560,10 +1596,10 @@ msgid ""
 "account. Possible values are: \"manual\" for respecting the low-level "
 "settings, or \"automatic\" for letting the toolkit make its own decisions."
 msgstr ""
-"Præference for at angive, om skriftgengivelse skal følge lavniveauindstillingerne "
-"“font-hinting” og “font-antialiasing” og “font-rgba-order” "
-"eller tage hensyn til miljøfaktorer som skærmopløsning og skalering. Mulige "
-"værdier er: “manual” for at respektere lavniveauindstillingerne eller "
+"Præference for at angive, om skriftgengivelse skal følge "
+"lavniveauindstillingerne “font-hinting” og “font-antialiasing” og “font-rgba-"
+"order” eller tage hensyn til miljøfaktorer som skærmopløsning og skalering. "
+"Mulige værdier er: “manual” for at respektere lavniveauindstillingerne eller "
 "“automatic” for at lade værktøjssættet træffe sine egne beslutninger."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:316
@@ -1636,18 +1672,19 @@ msgstr "Deaktivér brugerskift"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
-"Forhindr brugeren i at skifte til en anden konto, mens hans session er aktiv."
+"Forhindr brugeren i at skifte til en anden konto, mens brugerens session er "
+"aktiv."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:47
 msgid "Disable lock screen"
 msgstr "Deaktivér lås skærm"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
-msgstr "Forhindr brugeren i at låse sin skærm."
+msgid "Prevent the user from locking their screen."
+msgstr "Forhindr brugeren i at låse skærmen."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
 msgid "Disable URL and MIME type handlers"
@@ -1867,10 +1904,24 @@ msgstr ""
 "skærmen er låst."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
+msgid "Touchpad scroll speed"
+msgstr "Pegepladens rullehastighed"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"Justerer rulleafstanden, der genereres ved fingerrulning på pegepladen. "
+"Værdier under 1,0 gør rulningen langsommere, mens værdier over 1,0 gør "
+"rulningen hurtigere."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
 msgid "Whether edge scrolling is enabled"
 msgstr "Om kantrulning er slået til"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
@@ -1878,11 +1929,11 @@ msgstr ""
 "Når aktiveret vil pegeplader som understøtter kantrulning have den funktion "
 "slået til."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
 msgstr "Om to-fingerrulning er slået til"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
@@ -1890,30 +1941,43 @@ msgstr ""
 "Når aktiveret vil pegeplader som understøtter tofinger-rulning have den "
 "funktion slået til."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
 msgstr "Om pegepladen skal deaktiveres under indtastning"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr ""
 "Når aktiveret vil pegeplader være deaktiveret ved indtastning via tastaturet."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr ""
+"Tidsudløb i millisekunder indtil pegepladen aktiveres efter indtastning"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Pegeplader vil være deaktiveret i denne periode efter indtastning på "
+"tastaturet."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
 msgstr "Aktivér museklik med pegeplade"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
 "Sæt denne til TRUE for at kunne sende museklik ved at trykke på pegepladen."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
 msgstr "Afbildning af trykknap"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
@@ -1923,11 +1987,11 @@ msgstr ""
 "standard afbildes tryk med 1, 2 og 3 fingre til henholdsvis venstre, højre "
 "og midterste knap."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
 msgstr "Aktivér tryk og træk med pegeplade"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
@@ -1935,11 +1999,11 @@ msgstr ""
 "Sæt denne til TRUE for at kunne starte et træk ved at trykke og "
 "øjeblikkeligt flytte fingeren, som nu er presset ned mod pegepladen."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
 msgstr "Aktivér tryk-og-træklås med pegeplade"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
@@ -1948,19 +2012,19 @@ msgstr ""
 "når fingeren løftes fra pegepladen og tryk-og-træk-indstillingen er "
 "aktiveret."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "Pegeplade slået til"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "Definerer situationerne hvor pegepladen er slået til."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "Knappeorientering for pegeplade"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -1968,38 +2032,82 @@ msgstr ""
 "Ombyt venstre og højre museknapper for venstrehåndede mus med “left”; "
 "“right” for højrehåndet; “mouse” for at følge musens indstilling."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:279
-msgid "Acceleration profile"
-msgstr "Accelerationsprofil"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:394
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:457
+msgid "Pointer acceleration profile"
+msgstr "Markøraccelerationsprofil"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:395
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:458
 msgid ""
-"Acceleration profile used for connected touchpads. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a touchpad doesn’t support the configured profile, “default” "
-"will be used."
+"Acceleration profile used for the connected devices of this type's pointers. "
+"The pointer acceleration profile can be set to either: - default (“default”) "
+"which uses the default acceleration profile for each device. - flat "
+"(“flat”), which accelerates by a device specific constant factor derived "
+"from the configured pointer speed. - adaptive (“adaptive”) which adapts the "
+"acceleration depending on the mouse movement. - custom (\"custom\") which "
+"accelerates by a provided acceleration curve defined with `pointer-step` and "
+"`pointer-speeds` in `custom-accel-config`. If a device doesn’t support the "
+"configured profile, “default” will be used."
 msgstr ""
-"Accelerationsprofil for forbundne tegneplader. Accelerationsprofilen kan "
-"sættes enten til standard (“default”), som bruger "
-"standardaccelerationsprofilen for hver enhed; eller flad (“flat”), som "
-"accelererer med en enhedsspecifik konstant faktor afledt af den "
+"Accelerationsprofil for de forbundne enheders markører af denne type. "
+"Markøraccelerationsprofilen kan sættes enten til standard (“default”), som "
+"bruger standardaccelerationsprofilen for hver enhed; eller flad (“flat”), "
+"som accelererer med en enhedsspecifik konstant faktor afledt af den "
 "konfigurerede markørhastighed; eller tilpassende (“adaptive”) som justerer "
-"accelerationen afhængigt af musens bevægelse. Hvis tegnepladen ikke "
-"understøtter den konfigurerede profil, bruges “default”."
+"accelerationen afhængigt af musens bevægelse; brugerdefineret (“custom”), "
+"som accelererer i henhold til en angivet accelerationskurve, der er "
+"defineret med “pointer-step” og “pointer-speeds” i “custom-accel-config”. "
+"Hvis enheden ikke understøtter den konfigurerede profil, bruges “default”."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:419
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:482
+msgid "Custom acceleration configuration"
+msgstr "Brugerdefineret accelerationskonfiguration"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:420
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:483
+msgid ""
+"A dictionary storing custom device acceleration settings. Currently, valid "
+"entries are as follows: - `pointer-step` (d): The increment of an \"x axis\" "
+"of the pointer acceleration curve, the \"input\" pointer speed, in device "
+"units per millisecond. - `pointer-speeds` (ad): Every increment (N) of "
+"`pointer-step`, the Nth value is selected from this array as that point on "
+"the \"y axis\" of the pointer acceleration curve, the \"output\" pointer "
+"speed in device units per ms. Where input pointer speed doesn't lie on any "
+"single point in `pointer-step` and `pointer-speeds`, a linear interpolation "
+"of the two closest points will be calculated. Additional details can be "
+"found in libinput documentation (\"The custom acceleration profile\"). More "
+"entries may be added later."
+msgstr ""
+"En dictionary der gemmer brugerdefinerede indstillinger for enhedens "
+"acceleration. I øjeblikket er følgende poster gyldige: - “pointer-step” (d): "
+"Trinvidden på “x-aksen” i markørens accelerationskurve, dvs. “input”-"
+"markørhastigheden, angivet i enhedens enheder pr. millisekund. - “pointer-"
+"speeds” (ad): For hvert trin (N) i “pointer-step” vælges den N'te værdi fra "
+"denne liste som det pågældende punkt på “y-aksen” i markørens "
+"accelerationskurve, dvs. “output”-markørhastigheden i enhedens enheder pr. "
+"ms. Hvis inputmarkørens hastighed ikke ligger på et bestemt punkt i “pointer-"
+"step” og “pointer-speeds”, beregnes der en lineær interpolation af de to "
+"nærmeste punkter. Yderligere oplysninger findes i libinput-dokumentationen "
+"(“Den brugerdefinerede accelerationsprofil”). Der kan tilføjes flere poster "
+"senere."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:124
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:451
 msgid "Pointer speed"
 msgstr "Markørhastighed"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:125
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2008,21 +2116,21 @@ msgstr ""
 "(fra uaccelereret (unaccelerated) til hurtig (fast). Værdien 0 er "
 "systemstandard."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
 msgid "Natural scrolling"
 msgstr "Naturlig rulning"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
 "Sæt denne til TRUE for at slå naturlig (omvendt) rulning til for pegeplader."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid "Click method"
 msgstr "Klikmetode"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
@@ -2032,50 +2140,50 @@ msgstr ""
 "gennem specifikke områder (“areas”), antal fingre (“fingers”) eller overladt "
 "til hardware (“default”)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:444
 msgid "Emulate middle click"
 msgstr "Emulér midterklik"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:445
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
 msgstr ""
 "Sæt til sand for at emulere midterklik ved samtidigt venstre- og højreklik."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Keyboard repeat"
 msgstr "Gentagelse på tastatur"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "Sæt denne til TRUE for at slå tastaturgentagelse til."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Key Repeat Interval"
 msgstr "Interval for tastaturgentagelse"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Delay between repeats in milliseconds."
 msgstr "Ventetid mellem gentagelser i millisekunder."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:157
 msgid "Initial Key Repeat Delay"
 msgstr "Indledende ventetid for tastegentagelse"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Indledende ventetid for tastegenkendelse i millisekunder."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:162
 msgid "Remember NumLock state"
 msgstr "Husk NumLock-tilstand"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
@@ -2083,23 +2191,23 @@ msgstr ""
 "Når den er indstillet til sand, vil GNOME huske tilstanden af NumLock-LED'en "
 "mellem sessioner."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:167
 msgid "NumLock state"
 msgstr "NumLock-tilstand"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
 msgid "The remembered state of the NumLock LED."
 msgstr "Tilstanden af NumLock-LED'en som huskes."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Mouse button orientation"
 msgstr "Orientering af museknapper"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "Ombyt venstre og højre museknap for venstrehåndede mus."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2107,51 +2215,53 @@ msgstr ""
 "Markørhastighed for mus. Accepterede værdier er i intervallet [-1..1] (fra "
 "uaccelereret (unaccelerated) til hurtig (fast). Værdien 0 er systemstandard."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr ""
 "Sæt denne til TRUE for at slå naturlig (omvendt) rulletilstand til for mus."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
-msgid ""
-"Acceleration profile used for connected mice. The acceleration profile can "
-"be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a mouse doesn’t support the configured profile, “default” will "
-"be used."
-msgstr ""
-"Accelerationsprofil for forbundne mus. Accelerationsprofilen kan sættes "
-"enten til standard (“default”), som bruger standardaccelerationsprofilen for "
-"hver enhed; eller flad (“flat”), som accelererer med en enhedsspecifik "
-"konstant faktor afledt af den konfigurerede markørhastighed; eller "
-"tilpassende (“adaptive”) som justerer accelerationen afhængigt af musens "
-"bevægelse. Hvis musen ikke understøtter den konfigurerede profil, bruges "
-"“default”."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
 msgid "Double click time"
 msgstr "Tid for dobbeltklik"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
 msgid "Length of a double click in milliseconds."
 msgstr "Længden på et dobbeltklik i millisekunder."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
 msgid "Drag threshold"
 msgstr "Trækketærskel"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:251
 msgid "Distance before a drag is started."
 msgstr "Afstand før træk startes."
 
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:385
+msgid "Mouse wheel emulation button. 0 to disable the feature."
+msgstr "Emuleringsknap for musehjul. 0 for at slå funktionen fra."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:389
+msgid "Mouse wheel emulation button lock"
+msgstr "Lås af emuleringsknap for musehjul"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:390
+msgid ""
+"Set this to TRUE to enable button locking for the wheel emulation button. If "
+"enabled, the first click of the button enables scrolling, the second click "
+"disables scrolling again."
+msgstr ""
+"Sæt til TRUE for at aktivere låsning af emuleringsknappen for musehjul. Når "
+"aktiveret vil det første klik aktivere og det andet klik deaktivere rulning."
+
 # sammenlign evt. med efterfølgende
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
 msgid "Drawing tablet mapping"
 msgstr "Afbildning for tegneplade"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:268
 msgid ""
 "EDID information of the output the tablet is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2161,19 +2271,19 @@ msgstr ""
 "formatet [forhandler, produkt, serienummer]. [\"\",\"\",\"\"] afhænger af "
 "automatisk afbildning."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
 msgid "Tablet mapping"
 msgstr "Tegnepladeafbildning"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
 msgid "How input affects the pointer on the screen"
 msgstr "Hvordan input påvirker markøren på skærmen"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
 msgid "Tablet area"
 msgstr "Tegnepladeområde"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
 msgid ""
 "Dead area padding around the active area, in percentages. Respectively "
 "applied to left,right,top and bottom sides."
@@ -2181,11 +2291,11 @@ msgstr ""
 "Uresponsivt område som omgiver det aktive område i procent. Anvendes "
 "henholdsvis til venstre, højre, over og under."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
 msgid "Tablet aspect ratio"
 msgstr "Højde-/breddeforhold for tegneplade"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
 msgid ""
 "Enable this to restrict the tablet area to match the aspect ratio of the "
 "output."
@@ -2193,32 +2303,32 @@ msgstr ""
 "Slå dette til for at begrænse tegnepladeområdet, så det passer til højde-/"
 "breddeforholdet af output."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
 msgid "Tablet left-handed mode"
 msgstr "Venstrehåndstilstand for tegneplade"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
 msgid ""
 "Enable this to allow physically rotating the tablet for left-handed setups"
 msgstr ""
 "Slå denne til for at tillade fysisk rotation af tegnepladen til "
 "venstrehåndsbrug"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
 msgid "Stylus pressure curve"
 msgstr "Trykkurve for pen"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
 msgstr "Sæt denne til x1, y1 og x2, y2 på pennens trykkurve."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:299
 msgid "Stylus pressure range"
 msgstr "Trykinterval for pen"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:310
 msgid ""
 "Set this to the percentage of the physical pressure range that should map to "
 "the logical range."
@@ -2226,33 +2336,69 @@ msgstr ""
 "Indstil dette til den procentdel af det fysiske trykområde, der skal "
 "tilknyttes det logiske område."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:304
 msgid "Eraser pressure curve"
 msgstr "Trykkurve for viskelæder"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
 msgstr "Sæt denne til x1, y1 og x2, y2 på viskelæderets trykkurve."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:309
 msgid "Eraser pressure range"
 msgstr "Trykinterval for viskelæder"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:314
+msgid "Eraser button mode"
+msgstr "Tilstand for viskelæderknap"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:315
+msgid "Set this to change the behavior of the eraser button."
+msgstr "Indstil denne for at ændre viskelæderknappens opførsel."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
+msgid "Eraser button action"
+msgstr "Handling for viskelæderknap"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:320
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr ""
+"Indstil denne til den knapfunktion, der udløses, hvis viskelæderknappen er i "
+"“knap”-tilstand."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "Tastekombination for viskelæderknappen når den er i “knap”-tilstand."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:325
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:345
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:350
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:355
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:367
+msgid ""
+"The keyboard shortcut generated when the button is pressed for custom "
+"actions."
+msgstr ""
+"Tastaturgenvejen som genereres når knappen trykkes for brugertilpassede "
+"handlinger."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:329
 msgid "Button action"
 msgstr "Knaphandling"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:330
 msgid "Stylus button action, this button is located along the pen handle."
 msgstr ""
 "Handling for pennens knap. Denne knap befinder sig et sted på pennens side."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:334
 msgid "Secondary button action"
 msgstr "Handling for sekundær knap"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:335
 msgid ""
 "Secondary stylus button action, this button is located along the pen handle "
 "on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
@@ -2263,11 +2409,11 @@ msgstr ""
 "Inking Pen har kun én knap, og denne indstilling har ingen virkning for "
 "disse."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:339
 msgid "Tertiary button action"
 msgstr "Handling for tertiær knap"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:340
 msgid ""
 "Tertiary stylus button action, this button is located along the pen handle "
 "on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
@@ -2277,46 +2423,35 @@ msgstr ""
 "side på visse digitale penne såsom 3D Pen. Andre, såsom Grip Pen har kun to "
 "knapper, og denne indstilling har ingen virkning for disse."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:344
 msgid "Key combination for the primary button"
 msgstr "Tastekombination for den primære knap"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:238
-msgid ""
-"The keyboard shortcut generated when the button is pressed for custom "
-"actions."
-msgstr ""
-"Tastaturgenvejen som genereres når knappen trykkes for brugertilpassede "
-"handlinger."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:349
 msgid "Key combination for the secondary button"
 msgstr "Tastekombination for den sekundære knap"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:354
 msgid "Key combination for the tertiary button"
 msgstr "Tastekombination for den tertiære knap"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:361
 msgid "Pad button action type"
 msgstr "Handlingstype for pegepladeknap"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:233
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:362
 msgid "The type of action triggered by the button being pressed."
 msgstr "Typen af handling som foretages, når knappen trykkes."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:366
 msgid "Key combination for the custom action"
 msgstr "Tastekombination for den brugertilpassede handling"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:373
 msgid "Touchscreen output mapping"
 msgstr "Outputafbildning for berøringsskærm"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:374
 msgid ""
 "EDID information of the output the touchscreen is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2326,40 +2461,11 @@ msgstr ""
 "Skal have formatet [forhandler, produkt, serienummer]. [\"\",\"\",\"\"] "
 "afhænger af automatisk afbildning."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:252
-msgid "Mouse wheel emulation button. 0 to disable the feature."
-msgstr "Emuleringsknap for musehjul. 0 for at slå funktionen fra."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:378
+msgid "Whether the tablet’s orientation is locked, or rotated automatically."
+msgstr "Om tegnepladens orientering er låst, eller om den roteres automatisk."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
-msgid "Mouse wheel emulation button lock"
-msgstr "Lås af emuleringsknap for musehjul"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:257
-msgid ""
-"Set this to TRUE to enable button locking for the wheel emulation button. If "
-"enabled, the first click of the button enables scrolling, the second click "
-"disables scrolling again."
-msgstr ""
-"Sæt til TRUE for at aktivere låsning af emuleringsknappen for musehjul. Når "
-"aktiveret vil det første klik aktivere og det andet klik deaktivere rulning."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:262
-msgid ""
-"Acceleration profile used for the trackball. The acceleration profile can be "
-"set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the trackball doesn’t "
-"support the configured profile, “default” will be used."
-msgstr ""
-"Accelerationsprofil for trackball. Accelerationsprofilen kan sættes enten "
-"til standard (“default”), som bruger standardaccelerationsprofilen; eller "
-"flad (“flat”), som accelererer med en enhedsspecifik konstant faktor afledt "
-"af den konfigurerede hastighed; eller tilpassende (“adaptive”) som justerer "
-"accelerationen afhængigt af bevægelsen. Hvis trackballen ikke understøtter "
-"den konfigurerede profil, bruges “default”."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:274
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:452
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2368,27 +2474,11 @@ msgstr ""
 "(fra uaccelereret (“unaccelerated”) til hurtig (“fast”)). Værdien 0 er "
 "systemstandard."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:280
-msgid ""
-"Acceleration profile used for the pointing stick. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the pointing stick "
-"doesn’t support the configured profile, “default” will be used."
-msgstr ""
-"Accelerationsprofil for pegepinden. Accelerationsprofilen kan sættes enten "
-"til standard (“default”), som bruger standardaccelerationsprofilen; eller "
-"flad (“flat”), som accelererer med en enhedsspecifik konstant faktor afledt "
-"af den konfigurerede hastighed; eller tilpassende (“adaptive”) som justerer "
-"accelerationen afhængigt af bevægelsen. Hvis pegepinden ikke understøtter "
-"den konfigurerede profil, bruges “default”."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:507
 msgid "Scrolling method"
 msgstr "Rullemetode"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:285
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:508
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
@@ -2570,10 +2660,18 @@ msgstr ""
 "teknologi, ikke være synligt fra siden."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
+msgid "Enable restart/shutdown"
+msgstr "Aktivér genstart/nedlukning"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr "Tillad, at computeren kan slukkes og genstartes fra låseskærmen."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
 msgid "Activate when idle"
 msgstr "Aktivér ved tomgang"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
 "DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
@@ -2583,29 +2681,29 @@ msgstr ""
 "FORÆLDET: Denne nøgle er forældet og ignoreres. Sæt idle-delay i org.gnome."
 "desktop.session til 0, hvis du ikke vil aktivere pauseskærmen."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "Lås ved aktivering"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr "Sæt denne til sand for at låse skærmen når pauseskærmen bliver aktiv."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "Tid før der låses"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr ""
 "Antallet af sekunder efter pauseskærmens aktivering, før skærmen låses."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "Vis fulde navn ved låst skærm"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
@@ -2613,11 +2711,11 @@ msgstr ""
 "Om brugerens fulde navn vises ved låst skærm eller ikke. Dette påvirker kun "
 "den umiddelbart viste information; navnet vises altid i lås op-dialogen."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Tillad indlejring af tastatur i vinduet"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
@@ -2627,11 +2725,11 @@ msgstr ""
 "der forsøges at låse op. Nøglen “keyboard_command” skal være indstillet med "
 "en passende kommando. FORÆLDET: Denne nøgle er forældet og ignoreres."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Kommando til indlejret tastatur"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
@@ -2643,11 +2741,11 @@ msgstr ""
 "bør implementere en XEMBED-plug-grænseflade og returnere et vindues-XID på "
 "standardoutput. FORÆLDET: Denne nøgle er forældet og ignoreres."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Tillad udlogning"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
@@ -2657,11 +2755,11 @@ msgstr ""
 "lader en logge ud efter en ventetid. Ventetiden angives i nøglen "
 "“logout_delay”. FORÆLDET: Denne nøgle er forældet og ignoreres."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "Tid før udlogningsmulighed"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
@@ -2673,11 +2771,11 @@ msgstr ""
 "nøglen “logout_enable” er sat til sand. FORÆLDET: Denne nøgle er forældet og "
 "ignoreres"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "Udlogningskommando"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
@@ -2689,11 +2787,11 @@ msgstr ""
 "virksom hvis nøglen “logout_enable” er sat til sand. FORÆLDET: Denne nøgle "
 "er forældet og ignoreres."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "Tillad skift af bruger"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2701,17 +2799,61 @@ msgstr ""
 "Sæt denne til sand for at vise en mulighed i lås op-dialogen om at skifte "
 "til en anden brugerkonto."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "Tillad sessionsstatusbeskeden at blive vist"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
 "Tillad sessionsstatusbeskeden at blive vist, når skærmen er låst. FORÆLDET: "
 "Denne nøgle er forældet og ignoreres."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Aktivér skærmtidshistorik"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Aktivér grundlæggende skærmtidsfunktionalitet og registrér brugsdata til "
+"visningshistorik."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Aktivér daglig skærmtidsgrænse"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Gør det muligt at pålægge brugeren en skærmtidsgrænse som angivet i “daily-"
+"limit-seconds”."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Daglig skærmtidsgrænse"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr "Grænsen (i sekunder) for hvor meget daglig skærmtid brugeren må have."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Gråtoner når grænsen er nået"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Om skærmen skal være i gråtoner, når brugerens skærmtidsgrænse er nået."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2791,6 +2933,18 @@ msgstr "Sessionstype"
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "Navnet på sessionen der skal bruges. Kendt værdi er “gnome”."
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Session vil blive gemt og gendannet"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Når sat til true (sand) gemmes kørende programmer ved logout og gendannes "
+"ved næste login."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -3782,6 +3936,54 @@ msgid ""
 msgstr ""
 "Porten på maskinen defineret af “/system/proxy/socks/host”, som du bruger "
 "som proxy."
+
+#~ msgid ""
+#~ "Acceleration profile used for connected touchpads. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile for each device, flat (“flat”), which accelerates by "
+#~ "a device specific constant factor derived from the configured pointer "
+#~ "speed, or adaptive (“adaptive”) which adapts the acceleration depending "
+#~ "on the mouse movement. If a touchpad doesn’t support the configured "
+#~ "profile, “default” will be used."
+#~ msgstr ""
+#~ "Accelerationsprofil for forbundne tegneplader. Accelerationsprofilen kan "
+#~ "sættes enten til standard (“default”), som bruger "
+#~ "standardaccelerationsprofilen for hver enhed; eller flad (“flat”), som "
+#~ "accelererer med en enhedsspecifik konstant faktor afledt af den "
+#~ "konfigurerede markørhastighed; eller tilpassende (“adaptive”) som "
+#~ "justerer accelerationen afhængigt af musens bevægelse. Hvis tegnepladen "
+#~ "ikke understøtter den konfigurerede profil, bruges “default”."
+
+#~ msgid ""
+#~ "Acceleration profile used for the trackball. The acceleration profile can "
+#~ "be set to either default (“default”) which uses the default acceleration "
+#~ "profile, flat (“flat”), which accelerates by a device specific constant "
+#~ "factor derived from the configured speed, or adaptive (“adaptive”) which "
+#~ "adapts the acceleration depending on the movement. If the trackball "
+#~ "doesn’t support the configured profile, “default” will be used."
+#~ msgstr ""
+#~ "Accelerationsprofil for trackball. Accelerationsprofilen kan sættes enten "
+#~ "til standard (“default”), som bruger standardaccelerationsprofilen; eller "
+#~ "flad (“flat”), som accelererer med en enhedsspecifik konstant faktor "
+#~ "afledt af den konfigurerede hastighed; eller tilpassende (“adaptive”) som "
+#~ "justerer accelerationen afhængigt af bevægelsen. Hvis trackballen ikke "
+#~ "understøtter den konfigurerede profil, bruges “default”."
+
+#~ msgid ""
+#~ "Acceleration profile used for the pointing stick. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile, flat (“flat”), which accelerates by a device "
+#~ "specific constant factor derived from the configured speed, or adaptive "
+#~ "(“adaptive”) which adapts the acceleration depending on the movement. If "
+#~ "the pointing stick doesn’t support the configured profile, “default” will "
+#~ "be used."
+#~ msgstr ""
+#~ "Accelerationsprofil for pegepinden. Accelerationsprofilen kan sættes "
+#~ "enten til standard (“default”), som bruger standardaccelerationsprofilen; "
+#~ "eller flad (“flat”), som accelererer med en enhedsspecifik konstant "
+#~ "faktor afledt af den konfigurerede hastighed; eller tilpassende "
+#~ "(“adaptive”) som justerer accelerationen afhængigt af bevægelsen. Hvis "
+#~ "pegepinden ikke understøtter den konfigurerede profil, bruges “default”."
 
 #~ msgid "Toggle shaded state"
 #~ msgstr "Slå skyggetilstand til/fra"

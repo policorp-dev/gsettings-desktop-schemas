@@ -3,5 +3,5 @@
 %:
 	dh $@
 
-override_dh_gnome_clean:
-	dh_gnome_clean --no-control
+# Skip. We only use dh_gnome for dh_translations for Ubuntu
+override_dh_gnome:

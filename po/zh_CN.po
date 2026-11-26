@@ -7,15 +7,15 @@
 # YunQiang Su <wzssyqa@gmail.com>, 2011, 2012.
 # Sphinx Jiang <yishanj13@gmail.com>, 2014.
 # Dingzhong Chen <wsxy162@gmail.com>, 2021.
-# lumingzh <lumingzh@qq.com>, 2022-2024.
+# lumingzh <lumingzh@qq.com>, 2022-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-07-31 13:50+0000\n"
-"PO-Revision-Date: 2024-08-24 14:50+0800\n"
+"POT-Creation-Date: 2026-09-01 21:27+0000\n"
+"PO-Revision-Date: 2026-09-04 08:06+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Launchpad-Export-Date: 2016-03-22 14:16+0000\n"
-"X-Generator: Gtranslator 46.1\n"
+"X-Generator: Gtranslator 50.0\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:6
@@ -86,6 +86,27 @@ msgstr "显示状态形状"
 msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
 msgstr "是否使用形状作为附加或代替颜色来提示状态。"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "减少动画"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "减少动画的类型。"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:27
+msgid "Keyboard navigation focus timeout"
+msgstr "键盘导航聚焦显示时限"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:28
+msgid ""
+"How many seconds should the navigation focus remains visible when navigating "
+"with the keyboard. 0 means \"forever\", and a negative value means \"use the "
+"default toolkit value\"."
+msgstr ""
+"使用键盘导航时聚焦位置显示应保持可见多少秒。0 为“永久”，而负值为“使用默认工具"
+"集值”。"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -657,12 +678,12 @@ msgstr ""
 "从此文件夹中排除的应用的标识列表。可以用来移除那些按分类会包含进来的应用。"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "图片选项"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
@@ -673,13 +694,13 @@ msgstr ""
 "展）、“stretched”（拉伸）、“zoom”（缩放）、“spanned”（平铺）。"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "图片 URI"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
@@ -690,42 +711,42 @@ msgid "Picture URI (dark)"
 msgstr "图片 URI（暗色）"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "图片透明度"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "绘制背景图所使用的透明度。"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "主色"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr "绘制渐变时左侧或上侧的颜色，或纯色。"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "副色"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr "绘制渐变时右侧或下侧的颜色，绘制纯色时不使用。"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "色彩渐变类型"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
@@ -851,6 +872,20 @@ msgstr "在日历中显示周日历"
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
 msgid "If true, display the ISO week date in the calendar."
 msgstr "若为 true，则在日历中显示 ISO 周日历。"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "每周首日"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"每周的第一天。有效值"
+"为“default”、“monday”、“tuesday”、“wednesday”、“thursday”、“friday”、“saturday”、“sunday”。“default”为"
+"系统本地化设置的回退选项。"
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
@@ -1504,7 +1539,7 @@ msgstr "禁用用户切换"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr "阻止用户在自己的会话活动时切换到另一个账户。"
 
@@ -1513,7 +1548,7 @@ msgid "Disable lock screen"
 msgstr "禁用屏幕锁定"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
+msgid "Prevent the user from locking their screen."
 msgstr "阻止用户锁定自己的屏幕。"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
@@ -1541,7 +1576,7 @@ msgid ""
 "Stop the user from modifying user accounts. By default, we allow adding and "
 "removing users, as well as changing other users settings."
 msgstr ""
-"阻止用户更改用户账号。默认情况下，我们允许添加和移除用户，也允许更改其它用户"
+"阻止用户更改用户账户。默认情况下，我们允许添加和移除用户，也允许更改其他用户"
 "设置。"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:76
@@ -1720,47 +1755,70 @@ msgid ""
 msgstr "此应用程序的通知摘要和正文是否在锁屏界面上显示。"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
+msgid "Touchpad scroll speed"
+msgstr "触摸板滚动速度"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"调整由触摸板手指滚动生成的滚动量。小于 1.0 的值会使滚动更慢，大于 1.0 的值会"
+"使滚动更快。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
 msgid "Whether edge scrolling is enabled"
 msgstr "是否启用边缘滚动"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
 msgstr "启用时，支持边缘滚动的触摸板将启用该功能。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
 msgstr "是否启用双指滚动"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
 msgstr "启用时，支持双指滚动的触摸板将启用该功能。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
 msgstr "键入时是否禁用触摸板"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr "启用后，在键盘上键入时将禁用触摸板。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr "键盘输入后直到启用触摸板之间延时的毫秒数"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr "在键盘上输入后会临时禁用触摸板该设定的毫秒时长。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
 msgstr "用触摸板启用鼠标点击"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr "将此项设为 TRUE，能够通过点击触摸板发送鼠标点击事件。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
 msgstr "点击按钮地图"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
@@ -1769,21 +1827,21 @@ msgstr ""
 "定义手指数和触摸板按钮之间的映射。默认情况下，可以用 1、2 或 3 个手指点击分别"
 "映射到左、右和中键（“lrm”）。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
 msgstr "启用触摸板点击和拖动"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
 msgstr "将此设置为 TRUE，可以通过点击并立即移动触摸板上的手指来开始拖动。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
 msgstr "启用触摸板点击和拖动锁定"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
@@ -1791,19 +1849,19 @@ msgstr ""
 "将此设置为 TRUE 以在触摸板上抬起手指并启用“点击并拖动”设置时，在短超时内锁定"
 "拖动过程。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "启用触摸板"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "定义启用触摸板的情况。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "触摸板按钮方向"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -1811,35 +1869,74 @@ msgstr ""
 "交换鼠标的左右键。左手习惯鼠标为“left”，右手习惯鼠标为“right”，“mouse”表示要"
 "跟随鼠标设置。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:279
-msgid "Acceleration profile"
-msgstr "加速度曲线"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:394
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:457
+msgid "Pointer acceleration profile"
+msgstr "指针加速度配置文件"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:395
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:458
 msgid ""
-"Acceleration profile used for connected touchpads. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a touchpad doesn’t support the configured profile, “default” "
-"will be used."
+"Acceleration profile used for the connected devices of this type's pointers. "
+"The pointer acceleration profile can be set to either: - default (“default”) "
+"which uses the default acceleration profile for each device. - flat "
+"(“flat”), which accelerates by a device specific constant factor derived "
+"from the configured pointer speed. - adaptive (“adaptive”) which adapts the "
+"acceleration depending on the mouse movement. - custom (\"custom\") which "
+"accelerates by a provided acceleration curve defined with `pointer-step` and "
+"`pointer-speeds` in `custom-accel-config`. If a device doesn’t support the "
+"configured profile, “default” will be used."
 msgstr ""
-"用于连接触摸板的加速配置文件。加速配置文件可以设置为对每个设备都使用默认加速"
-"配置文件的默认（“default”），通过由配置的指针速度得出的设备特定恒定系数加速的"
-"平坦（“flat”），或基于鼠标移动自适应加速的自适应（“adaptive”）。如果触摸板不"
-"支持配置的配置文件，则将使用“default”。"
+"用于连接设备类型指针的加速度配置文件。指针加速度配置文件可以设置为：- 默认"
+"（“default”），对每个设备使用默认加速度配置文件；- 平坦（“flat”），通过由配置"
+"的指针速度得出的设备特定恒定系数加速度；- 自适应（“adaptive”），基于鼠标移动"
+"自适应加速；- 自定义（“custom”），通过在 `custom-accel-config` 中由 `pointer-"
+"step` 和 `pointer-speeds` 定义的给定加速度曲线来加速。如果设备不支持配置的配"
+"置文件，则将使用“default”。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:419
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:482
+msgid "Custom acceleration configuration"
+msgstr "自定义加速度配置"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:420
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:483
+msgid ""
+"A dictionary storing custom device acceleration settings. Currently, valid "
+"entries are as follows: - `pointer-step` (d): The increment of an \"x axis\" "
+"of the pointer acceleration curve, the \"input\" pointer speed, in device "
+"units per millisecond. - `pointer-speeds` (ad): Every increment (N) of "
+"`pointer-step`, the Nth value is selected from this array as that point on "
+"the \"y axis\" of the pointer acceleration curve, the \"output\" pointer "
+"speed in device units per ms. Where input pointer speed doesn't lie on any "
+"single point in `pointer-step` and `pointer-speeds`, a linear interpolation "
+"of the two closest points will be calculated. Additional details can be "
+"found in libinput documentation (\"The custom acceleration profile\"). More "
+"entries may be added later."
+msgstr ""
+"存储自定义设备加速度设置的词典。当前有效条目为：- `pointer-step`（d）：指针加"
+"速度曲线的“X 轴”增量，即“输入”指针速度，单位为每毫秒设备单位；- `pointer-"
+"speeds`（ad）：`pointer-step` 的每个增量（N），N 值取自指针加速度曲线“Y 轴”数"
+"据点形成的数组，即单位为每毫秒设备单位的“输出”指针速度。如果输入指针速度不依"
+"赖任何 `pointer-step` 与 `pointer-speeds` 中的单个数据点，则会计算出两个最近"
+"数据点的线性插值。额外详情可在 libinput 文档（“The custom acceleration "
+"profile”）中查阅。随后可能会添加更多条目。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:124
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:451
 msgid "Pointer speed"
 msgstr "指针速度"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:125
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -1847,20 +1944,20 @@ msgstr ""
 "触摸板指针速度。可接受的值在 [-1..1] 范围内，（从“不加速”到“快速”）。0 是系统"
 "默认值。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
 msgid "Natural scrolling"
 msgstr "自然滚动"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr "将此项设为 TRUE，启用触摸板自然（反向）滚动。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid "Click method"
 msgstr "点击方法"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
@@ -1869,71 +1966,71 @@ msgstr ""
 "如何生成软件模拟的按钮，禁用（“none“）、通过特定的区域（“areas”）、手指的数量"
 "（“fingers”）或使用硬件默认值（“default”）。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:444
 msgid "Emulate middle click"
 msgstr "模拟中键单击"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:445
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
 msgstr "将此设置为 TRUE 可在同时单击左键和右键时启用中键单击。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Keyboard repeat"
 msgstr "键盘重复"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "将此项设为 TRUE 启用键盘重复。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Key Repeat Interval"
 msgstr "按键重复间隔"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Delay between repeats in milliseconds."
 msgstr "重复之间的延迟（毫秒）。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:157
 msgid "Initial Key Repeat Delay"
 msgstr "初始按键重复"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
 msgid "Initial key repeat delay in milliseconds."
 msgstr "初始按键重复延迟（毫秒）。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:162
 msgid "Remember NumLock state"
 msgstr "记住数字锁定键状态"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
 msgstr "当设置为 true 时，GNOME 将记住会话之间数字锁定灯的状态。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:167
 msgid "NumLock state"
 msgstr "数字锁定键状态"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
 msgid "The remembered state of the NumLock LED."
 msgstr "记住的数字锁定灯的状态。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Mouse button orientation"
 msgstr "鼠标按钮方向"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "为左手习惯鼠标交换鼠标左右键。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
@@ -1941,213 +2038,38 @@ msgstr ""
 "鼠标的指针速度。可接受的值在 [-1..1] 范围内，（从 “不加速” 到 “快速”）。 0 是"
 "系统默认值。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr "将此项设为 TRUE，启用鼠标自然（反向）滚动。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
-msgid ""
-"Acceleration profile used for connected mice. The acceleration profile can "
-"be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a mouse doesn’t support the configured profile, “default” will "
-"be used."
-msgstr ""
-"用于连接鼠标的加速配置文件。加速配置文件可以设置为对每个设备都使用默认加速配"
-"置文件的默认（“default”），通过由配置的指针速度得出的设备特定恒定系数加速的平"
-"坦（“flat”），或基于鼠标移动自适应加速的自适应（“adaptive”）。如果鼠标不支持"
-"配置的配置文件，则将使用“default”。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
 msgid "Double click time"
 msgstr "双击时间"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
 msgid "Length of a double click in milliseconds."
 msgstr "识别为双击的最长时间，单位为毫秒。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
 msgid "Drag threshold"
 msgstr "拖动阈值"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:251
 msgid "Distance before a drag is started."
 msgstr "触发拖动的最小距离。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
-msgid "Drawing tablet mapping"
-msgstr "绘制平板映射"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
-msgid ""
-"EDID information of the output the tablet is mapped to. Must be in the "
-"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
-"mapping."
-msgstr ""
-"平板映射到输出的 EDID 信息。格式必须是[厂商，产品，序列号]。[\"\",\"\",\"\"]"
-"依赖于自动映射。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
-msgid "Tablet mapping"
-msgstr "平板映射"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
-msgid "How input affects the pointer on the screen"
-msgstr "输入如何影响屏幕上的指针"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
-msgid "Tablet area"
-msgstr "平板区域"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
-msgid ""
-"Dead area padding around the active area, in percentages. Respectively "
-"applied to left,right,top and bottom sides."
-msgstr "活动区域周围的死角填充，用百分比表示。 分别应用于左、右、顶部和底部。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
-msgid "Tablet aspect ratio"
-msgstr "平板纵横比"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
-msgid ""
-"Enable this to restrict the tablet area to match the aspect ratio of the "
-"output."
-msgstr "启用此选项可将平板区域限制为与输出的纵横比相匹配。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
-msgid "Tablet left-handed mode"
-msgstr "启用左手习惯模式"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
-msgid ""
-"Enable this to allow physically rotating the tablet for left-handed setups"
-msgstr "启用此选项可允许旋转平板来进行左手习惯设置"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
-msgid "Stylus pressure curve"
-msgstr "手写笔压力曲线"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
-msgid ""
-"Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
-msgstr "将其设为x1、y1和x2、y2，在适用于手写笔的压力曲线上。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
-msgid "Stylus pressure range"
-msgstr "手写笔压力范围"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
-msgid ""
-"Set this to the percentage of the physical pressure range that should map to "
-"the logical range."
-msgstr "将该项设为物理压力范围应映射到逻辑范围的百分比。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
-msgid "Eraser pressure curve"
-msgstr "橡皮擦压力曲线"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
-msgid ""
-"Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
-msgstr "将其设为x1、y1和x2、y2，在适用于橡皮的压力曲线上。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
-msgid "Eraser pressure range"
-msgstr "橡皮擦压力范围"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
-msgid "Button action"
-msgstr "按钮操作"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
-msgid "Stylus button action, this button is located along the pen handle."
-msgstr "手写笔按钮操作，该按钮位于笔杆上。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
-msgid "Secondary button action"
-msgstr "次要按钮操作"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
-msgid ""
-"Secondary stylus button action, this button is located along the pen handle "
-"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
-"Inking Pen only have one button, this setting is ineffective on those."
-msgstr ""
-"次要手写笔按钮操作，对于一些手写笔该按钮位于笔杆上，如 Grip Pen。其他的一些手"
-"写笔比如 Airbrush Pen 或 Inking Pen 仅有一个按钮，此设置对它们无效。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
-msgid "Tertiary button action"
-msgstr "三级按钮操作"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
-msgid ""
-"Tertiary stylus button action, this button is located along the pen handle "
-"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
-"buttons, this setting is ineffective on those."
-msgstr ""
-"三级手写笔按钮操作，对于一些手写笔该按钮位于笔杆上，如 3D Pen。其他的一些手写"
-"笔比如 Grip Pen 仅有两个按钮，此设置对它们无效。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
-msgid "Key combination for the primary button"
-msgstr "主按钮的组合键"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:238
-msgid ""
-"The keyboard shortcut generated when the button is pressed for custom "
-"actions."
-msgstr "当按钮按下时会为自定义操作生成键盘快捷方式。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
-msgid "Key combination for the secondary button"
-msgstr "次按钮的组合键"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
-msgid "Key combination for the tertiary button"
-msgstr "第三按钮的组合键"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
-msgid "Pad button action type"
-msgstr "平板按钮操作类型"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:233
-msgid "The type of action triggered by the button being pressed."
-msgstr "通过按下按钮触发的操作类型。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
-msgid "Key combination for the custom action"
-msgstr "自定义操作的组合键"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
-msgid "Touchscreen output mapping"
-msgstr "触摸屏输出映射"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
-msgid ""
-"EDID information of the output the touchscreen is mapped to. Must be in the "
-"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
-"mapping."
-msgstr ""
-"触摸屏映射到输出的 EDID 信息。格式必须是[厂商，产品，序列号]。[\"\",\"\","
-"\"\"]依赖于自动映射。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:252
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:385
 msgid "Mouse wheel emulation button. 0 to disable the feature."
 msgstr "鼠标滚轮模拟按钮。 0 代表禁用该功能。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:389
 msgid "Mouse wheel emulation button lock"
 msgstr "鼠标滚轮模拟按钮锁定"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:257
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:390
 msgid ""
 "Set this to TRUE to enable button locking for the wheel emulation button. If "
 "enabled, the first click of the button enables scrolling, the second click "
@@ -2156,21 +2078,197 @@ msgstr ""
 "设置此值为 TRUE 以启用滚轮模拟按钮的按钮锁定。如启用此项，第一次点击将启用滚"
 "动，第二次点击将禁用滚动。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:262
-msgid ""
-"Acceleration profile used for the trackball. The acceleration profile can be "
-"set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the trackball doesn’t "
-"support the configured profile, “default” will be used."
-msgstr ""
-"用于轨迹球的加速配置文件。加速配置文件可以设置为使用默认加速配置文件的默认"
-"（“default”），通过由配置速度得出的设备特定恒定系数加速的平坦（“flat”），或基"
-"于移动自适应加速的自适应（“adaptive”）。如果轨迹球不支持配置的配置文件，则将"
-"使用“default”。"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+msgid "Drawing tablet mapping"
+msgstr "绘制平板映射"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:274
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:268
+msgid ""
+"EDID information of the output the tablet is mapped to. Must be in the "
+"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
+"mapping."
+msgstr ""
+"平板映射到输出的 EDID 信息。格式必须是[厂商，产品，序列号]。[\"\",\"\",\"\"]"
+"依赖于自动映射。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
+msgid "Tablet mapping"
+msgstr "平板映射"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+msgid "How input affects the pointer on the screen"
+msgstr "输入如何影响屏幕上的指针"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
+msgid "Tablet area"
+msgstr "平板区域"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
+msgid ""
+"Dead area padding around the active area, in percentages. Respectively "
+"applied to left,right,top and bottom sides."
+msgstr "活动区域周围的死角填充，用百分比表示。 分别应用于左、右、顶部和底部。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
+msgid "Tablet aspect ratio"
+msgstr "平板纵横比"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
+msgid ""
+"Enable this to restrict the tablet area to match the aspect ratio of the "
+"output."
+msgstr "启用此选项可将平板区域限制为与输出的纵横比相匹配。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
+msgid "Tablet left-handed mode"
+msgstr "启用左手习惯模式"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
+msgid ""
+"Enable this to allow physically rotating the tablet for left-handed setups"
+msgstr "启用此选项可允许旋转平板来进行左手习惯设置"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
+msgid "Stylus pressure curve"
+msgstr "手写笔压力曲线"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
+msgid ""
+"Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
+msgstr "将其设为x1、y1和x2、y2，在适用于手写笔的压力曲线上。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:299
+msgid "Stylus pressure range"
+msgstr "手写笔压力范围"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:310
+msgid ""
+"Set this to the percentage of the physical pressure range that should map to "
+"the logical range."
+msgstr "将该项设为物理压力范围应映射到逻辑范围的百分比。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:304
+msgid "Eraser pressure curve"
+msgstr "橡皮擦压力曲线"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
+msgid ""
+"Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
+msgstr "将其设为x1、y1和x2、y2，在适用于橡皮的压力曲线上。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:309
+msgid "Eraser pressure range"
+msgstr "橡皮擦压力范围"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:314
+msgid "Eraser button mode"
+msgstr "橡皮擦按钮模式"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:315
+msgid "Set this to change the behavior of the eraser button."
+msgstr "用此设置更改橡皮擦按钮的行为。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
+msgid "Eraser button action"
+msgstr "橡皮擦按钮操作"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:320
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr "如果橡皮擦按钮处于“按钮”模式则用此设置设定触发的按钮操作。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "用于“按钮”模式橡皮擦的按键组合"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:325
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:345
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:350
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:355
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:367
+msgid ""
+"The keyboard shortcut generated when the button is pressed for custom "
+"actions."
+msgstr "当按钮按下时会为自定义操作生成键盘快捷方式。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:329
+msgid "Button action"
+msgstr "按钮操作"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:330
+msgid "Stylus button action, this button is located along the pen handle."
+msgstr "手写笔按钮操作，该按钮位于笔杆上。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:334
+msgid "Secondary button action"
+msgstr "次要按钮操作"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:335
+msgid ""
+"Secondary stylus button action, this button is located along the pen handle "
+"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
+"Inking Pen only have one button, this setting is ineffective on those."
+msgstr ""
+"次要手写笔按钮操作，对于一些手写笔该按钮位于笔杆上，如 Grip Pen。其他的一些手"
+"写笔比如 Airbrush Pen 或 Inking Pen 仅有一个按钮，此设置对它们无效。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:339
+msgid "Tertiary button action"
+msgstr "三级按钮操作"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:340
+msgid ""
+"Tertiary stylus button action, this button is located along the pen handle "
+"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
+"buttons, this setting is ineffective on those."
+msgstr ""
+"三级手写笔按钮操作，对于一些手写笔该按钮位于笔杆上，如 3D Pen。其他的一些手写"
+"笔比如 Grip Pen 仅有两个按钮，此设置对它们无效。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:344
+msgid "Key combination for the primary button"
+msgstr "主按钮的组合键"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:349
+msgid "Key combination for the secondary button"
+msgstr "次按钮的组合键"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:354
+msgid "Key combination for the tertiary button"
+msgstr "第三按钮的组合键"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:361
+msgid "Pad button action type"
+msgstr "平板按钮操作类型"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:362
+msgid "The type of action triggered by the button being pressed."
+msgstr "通过按下按钮触发的操作类型。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:366
+msgid "Key combination for the custom action"
+msgstr "自定义操作的组合键"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:373
+msgid "Touchscreen output mapping"
+msgstr "触摸屏输出映射"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:374
+msgid ""
+"EDID information of the output the touchscreen is mapped to. Must be in the "
+"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
+"mapping."
+msgstr ""
+"触摸屏映射到输出的 EDID 信息。格式必须是[厂商，产品，序列号]。[\"\",\"\","
+"\"\"]依赖于自动映射。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:378
+msgid "Whether the tablet’s orientation is locked, or rotated automatically."
+msgstr "数位板的方向是锁定的还是自动旋转的。"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:452
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2178,25 +2276,11 @@ msgstr ""
 "指点杆的指针速度。可接受的值在 [-1..1] 范围内（从 “不加速” 到 “快速”）。 0 是"
 "系统默认值。"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:280
-msgid ""
-"Acceleration profile used for the pointing stick. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the pointing stick "
-"doesn’t support the configured profile, “default” will be used."
-msgstr ""
-"用于指点杆的加速配置文件。加速配置文件可以设置为使用默认加速配置文件的默认"
-"（“default”），通过由配置速度得出的设备特定恒定系数加速的平坦（“flat”），或基"
-"于移动自适应加速的自适应（“adaptive”）。如果轨迹球不支持配置的配置文件，则将"
-"使用“default”。"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:507
 msgid "Scrolling method"
 msgstr "滚动方法"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:285
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:508
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
@@ -2363,51 +2447,60 @@ msgstr ""
 "模糊不清。"
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
+msgid "Enable restart/shutdown"
+msgstr "启用重启/关机"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr "锁屏时允许关机和重启操作。"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
 msgid "Activate when idle"
 msgstr "空闲时激活"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
 "设为 TRUE 会在会话空闲时激活屏幕保护程序。已废弃：此键已废弃并忽略。如果您不"
 "想激活屏幕保护程序，请将 org.gnome.desktop.session idle-delay 设为 0。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "激活时锁定"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr "将此项设为 TRUE 以在激活屏幕保护程序时锁定屏幕。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "锁屏延时"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr "在屏幕保护程序激活后、锁定屏幕前等待的秒数。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "在锁屏时显示用户全名"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
 msgstr ""
 "是否在锁屏时显示用户全名。这只影响屏幕保护，名称总是在解锁对话框中显示。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "允许将键盘嵌入窗口"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
@@ -2416,11 +2509,11 @@ msgstr ""
 "将此项设为 TRUE 以允许在尝试解锁时将键盘嵌入窗口。必须先通过适当的命令设置 "
 "“keyboard_command” 键。已废弃：该键已被废弃和忽略。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "内置键盘命令"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
@@ -2431,11 +2524,11 @@ msgstr ""
 "该命令会实现一个 XEMBED 插件接口并在标准输出上输出一个窗口 XID。已废弃：该键"
 "已废弃和忽略。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "允许注销"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
@@ -2444,11 +2537,11 @@ msgstr ""
 "将此项设为 TRUE 以在解锁对话框中提供一个允许延时后注销的选项。延时"
 "在“logout_delay”键中指定。已废弃：该键已废弃和忽略。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "注销选项延时"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
@@ -2458,11 +2551,11 @@ msgstr ""
 "在屏幕保护程序激活后，解锁对话框显示注销选项前等待的秒数。此键只"
 "在“logout_enable”键设为 TRUE 时才有效。已废弃：该键已废弃和忽略"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "注销命令"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
@@ -2472,25 +2565,65 @@ msgstr ""
 "将在点击注销按钮时触发的命令。该命令会只进行无需干预地注销用户的操作。此键只"
 "在 “logout_enable” 设为 TRUE 时才有效。已废弃：该键已废弃和忽略。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "允许用户切换"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
 msgstr "将此项设为 TRUE 以在解锁对话框中提供一个切换到另一用户账户的选项。"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "允许显示会话状态消息"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr "允许在屏幕锁定时显示会话状态消息。已废弃：该键已废弃和忽略。"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "启用屏幕使用时间历史记录"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr "启用基本的屏幕使用时间功能，记录使用数据以供查阅历史。"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "启用每天的屏幕使用时间限制"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"启用对用户的强制性屏幕使用时间限制，限制时间在“daily-limit-seconds”中设定。"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "每天屏幕使用时间限制"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr "允许用户每天使用屏幕的时间限制（秒）。"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "达到限制时间时变为灰度模式"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr "是否在达到用户的屏幕使用时间限制时将屏幕转为灰度模式。"
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2559,6 +2692,16 @@ msgstr "会话类型"
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "会话使用的名称。已知值为“gnome”。"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "启用会话保存/恢复"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr "设为 true 时，运行中的应用会在登出时保存并在下次登录时恢复。"
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -3016,10 +3159,11 @@ msgid ""
 "without breaking older versions. A special spacer tag can be used to insert "
 "some space between two adjacent buttons."
 msgstr ""
-"标题栏中按钮的排列方式。值应该为字符串，如“menu:minimize,maximize,spacer,"
-"close”；冒号分隔窗口的左上角和右上角，按钮名以逗号分隔。按钮不允许重复。未知"
-"的按钮名将直接忽略，以便将来的 metacity 版本增加按钮时不会破坏旧版本。可以使"
-"用特别的 spacer 标签在相邻按钮间增加一些空间。"
+"标题栏中按钮的排列方式。值应该为字符串，"
+"如“menu:minimize,maximize,spacer,close”；冒号分隔窗口的左上角和右上角，按钮名"
+"以逗号分隔。按钮不允许重复。未知的按钮名将直接忽略，以便将来的 metacity 版本"
+"增加按钮时不会破坏旧版本。可以使用特别的 spacer 标签在相邻按钮间增加一些空"
+"间。"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:43
 msgid "Window focus mode"
@@ -3300,10 +3444,10 @@ msgid ""
 "user’s location on their own using network resources (albeit with street-"
 "level accuracy at best)."
 msgstr ""
-"设置程序所允许查看的最高定位精度。有效的值包括“country”（国家）、“city”（城"
-"市“、“neighborhood”（街区）、“street”（街道）和“exact”（精确）（通常需要 GPS "
-"接收器）。请记住，这仅仅控制了程序通过 GeoClue 所能看到的位置，而各种应用程序"
-"还可以通过它自身的网络资源来定位用户（尽管往往最多只能精确到街道等级）。"
+"设置程序所允许查看的最高定位精度。有效的值包括“country”（国家）、“city”（城市"
+"“、“neighborhood”（街区）、“street”（街道）和“exact”（精确）（通常需要 GPS 接"
+"收器）。请记住，这仅仅控制了程序通过 GeoClue 所能看到的位置，而各种应用程序还"
+"可以通过它自身的网络资源来定位用户（尽管往往最多只能精确到街道等级）。"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:10
 msgid "Proxy configuration mode"
@@ -3479,6 +3623,47 @@ msgid ""
 "The port on the machine defined by “/system/proxy/socks/host” that you proxy "
 "through."
 msgstr "代理经由的主机端口，在“/system/proxy/socks/host”中定义。"
+
+#~ msgid ""
+#~ "Acceleration profile used for connected touchpads. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile for each device, flat (“flat”), which accelerates by "
+#~ "a device specific constant factor derived from the configured pointer "
+#~ "speed, or adaptive (“adaptive”) which adapts the acceleration depending "
+#~ "on the mouse movement. If a touchpad doesn’t support the configured "
+#~ "profile, “default” will be used."
+#~ msgstr ""
+#~ "用于连接触摸板的加速配置文件。加速配置文件可以设置为对每个设备都使用默认加"
+#~ "速配置文件的默认（“default”），通过由配置的指针速度得出的设备特定恒定系数"
+#~ "加速的平坦（“flat”），或基于鼠标移动自适应加速的自适应（“adaptive”）。如果"
+#~ "触摸板不支持配置的配置文件，则将使用“default”。"
+
+#~ msgid ""
+#~ "Acceleration profile used for the trackball. The acceleration profile can "
+#~ "be set to either default (“default”) which uses the default acceleration "
+#~ "profile, flat (“flat”), which accelerates by a device specific constant "
+#~ "factor derived from the configured speed, or adaptive (“adaptive”) which "
+#~ "adapts the acceleration depending on the movement. If the trackball "
+#~ "doesn’t support the configured profile, “default” will be used."
+#~ msgstr ""
+#~ "用于轨迹球的加速配置文件。加速配置文件可以设置为使用默认加速配置文件的默认"
+#~ "（“default”），通过由配置速度得出的设备特定恒定系数加速的平坦（“flat”），"
+#~ "或基于移动自适应加速的自适应（“adaptive”）。如果轨迹球不支持配置的配置文"
+#~ "件，则将使用“default”。"
+
+#~ msgid ""
+#~ "Acceleration profile used for the pointing stick. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile, flat (“flat”), which accelerates by a device "
+#~ "specific constant factor derived from the configured speed, or adaptive "
+#~ "(“adaptive”) which adapts the acceleration depending on the movement. If "
+#~ "the pointing stick doesn’t support the configured profile, “default” will "
+#~ "be used."
+#~ msgstr ""
+#~ "用于指点杆的加速配置文件。加速配置文件可以设置为使用默认加速配置文件的默认"
+#~ "（“default”），通过由配置速度得出的设备特定恒定系数加速的平坦（“flat”），"
+#~ "或基于移动自适应加速的自适应（“adaptive”）。如果轨迹球不支持配置的配置文"
+#~ "件，则将使用“default”。"
 
 #~ msgid "Toggle shaded state"
 #~ msgstr "切换阴影状态"

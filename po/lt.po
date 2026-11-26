@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-07-31 13:50+0000\n"
-"PO-Revision-Date: 2024-08-31 23:07+0300\n"
-"Last-Translator: Aurimas Černius <aurisc4@gmail.com>\n"
+"POT-Creation-Date: 2026-09-01 21:27+0000\n"
+"PO-Revision-Date: 2026-09-03 22:30+0300\n"
+"Last-Translator: Aurimas Černius <aurimas.cernius@mailo.com>\n"
 "Language-Team: Lietuvių <gnome-lt@lists.akl.lt>\n"
 "Language: lt\n"
 "MIME-Version: 1.0\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.9\n"
 "X-Project-Style: gnome\n"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:6
@@ -85,6 +85,27 @@ msgstr "Rodyti būsenų figūras"
 msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
 msgstr "Ar naudoti figūras būsenai nurodyti kartu su arba vietoje spalvos."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Sumažintas judesys"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "Sumažinto judesio tipas."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:27
+msgid "Keyboard navigation focus timeout"
+msgstr "Judėjimo klaviatūra fokuso laiko riba"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:28
+msgid ""
+"How many seconds should the navigation focus remains visible when navigating "
+"with the keyboard. 0 means \"forever\", and a negative value means \"use the "
+"default toolkit value\"."
+msgstr ""
+"Kiek sekundžių judėjimo fokusas yra matomas judant klaviatūra. 0 reiškia "
+"„visą laiką“, o neigiama vertė reiškią „naudoti numatytąją įrankinės vertę“."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -700,12 +721,12 @@ msgstr ""
 "kurios priešingu atveju būtų įtrauktos pagal kategoriją."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Paveikslėlio parametrai"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
@@ -716,13 +737,13 @@ msgstr ""
 "„zoom“, „spanned“."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "Paveikslėlio URI"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
@@ -735,44 +756,44 @@ msgid "Picture URI (dark)"
 msgstr "Paveikslėlio URI (tamsus)"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "Paveikslėlio permatomumas"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "Permatomumas, su kuriuo piešiamas fono paveikslėlis."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "Pirminė spalva"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr "Kairės arba apačios spalva piešiant gradientus, arba vientisa spalva."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "Antrinė spalva"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
 "Dešinės arba apačios spalva piešiant gradientą, nenaudojama su vientisa "
 "spalva."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "Spalvos šešėlio tipas"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
@@ -811,7 +832,7 @@ msgstr "Kiekvienos pertraukos laikas"
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:30
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:95
 msgid "The duration of each rest break, in seconds."
-msgstr "Kiekvienos poilsio pertraukos laikas"
+msgstr "Kiekvienos poilsio pertraukos laikas sekundėmis."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:36
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:101
@@ -823,7 +844,7 @@ msgstr "Pertraukos pavėlinimo laikas, jei prašomas"
 msgid ""
 "The amount to delay taking the break by, if the user requests a delay, in "
 "seconds."
-msgstr "Kiek pavėlinti pertrauką, jei naudotojas to prašo, sekundėmis"
+msgstr "Kiek pavėlinti pertrauką, jei naudotojas to prašo, sekundėmis."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:43
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:108
@@ -900,6 +921,20 @@ msgstr "Kalendoriuje rodyti savaitės dieną"
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
 msgid "If true, display the ISO week date in the calendar."
 msgstr "Jei teigiama, rodyti ISO savaitės dieną kalendoriuje."
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "Pirmoji savaitės diena"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"Pirmoji savaitės diena. Galimos vertės yra „default“, „monday“, „tuesday“, "
+"„wednesday“, „thursday“, „friday“, „saturday“, „sunday“. „default“ veikia "
+"kaip atsarginė sistemos lokalės nuostatoms."
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
@@ -1493,10 +1528,10 @@ msgstr ""
 "Nepaiso integruotų šrifto patarimų, generuoja patarimus algoritmiškai. "
 "Numatytai naudojama Ubuntu. Rekomenduojama. „medium“ ir „full“ prasmė "
 "priklauso nuo šrifto formato (.ttf, .otf, .pfa/.pfb) ir įdiegtos FreeType "
-"versijos. Dažniausiai bando sutalpinti paveikslėlius X ir Y ašyse (išskyrus ."
-"otf: tik Y). Dėl to gali būti iškraipymų arba piešiama nenuosekliai "
-"priklausomai nuo šrifto kokybės, šrifto formato ir FreeType šriftų variklių "
-"būsenos."
+"versijos. Dažniausiai bando sutalpinti paveikslėlius X ir Y ašyse "
+"(išskyrus .otf: tik Y). Dėl to gali būti iškraipymų arba piešiama "
+"nenuosekliai priklausomai nuo šrifto kokybės, šrifto formato ir FreeType "
+"šriftų variklių būsenos."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:293
 msgid "RGBA order"
@@ -1611,7 +1646,7 @@ msgstr "Išjungti naudojo keitimą"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
 "Neleisti naudotojui persijungti į kitą paskyrą, kol jo seansas aktyvus."
@@ -1621,7 +1656,7 @@ msgid "Disable lock screen"
 msgstr "Išjungti ekrano rakinimą"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
+msgid "Prevent the user from locking their screen."
 msgstr "Neleisti naudotojui užrakinti jo ekrano."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
@@ -1717,7 +1752,7 @@ msgstr ""
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:21
 msgid ""
 "List of x-content/* types where the preferred application will be launched"
-msgstr "x-content/* tipų sąrašas, kur paleidžiama pageidaujama programa"
+msgstr "Sąrašas x-content/* tipų, kur bus paleidžiama pageidaujama programa"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:22
 msgid ""
@@ -1725,13 +1760,13 @@ msgid ""
 "application in the preference capplet. The preferred application for the "
 "given type will be started on insertion on media matching these types."
 msgstr ""
-"x-content/* tipų sąrašas, kuriems naudotojas pasirinko paleisti programą. "
+"Sąrašas x-content/* tipų, kuriems naudotojas pasirinko paleisti programą. "
 "Pageidaujama programa nurodytam tipui bus paleista laikmenos įdėjimo metu "
 "laikmenoms, atitinkančioms šiuos tipus."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:26
 msgid "List of x-content/* types set to “Do Nothing”"
-msgstr "x-content/* tipų sąrašas, nustatytų į „Nieko nedaryti“"
+msgstr "Sąrašas x-content/* tipų, nustatytų į „Nieko nedaryti“"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:27
 msgid ""
@@ -1739,13 +1774,13 @@ msgid ""
 "preference capplet. No prompt will be shown nor will any matching "
 "application be started on insertion of media matching these types."
 msgstr ""
-"x-content/* tipų sąrašas, kuriems naudotojas pasirinko paleisti „Nieko "
+"Sąrašas x-content/* tipų, kuriems naudotojas pasirinko paleisti „Nieko "
 "nedaryti“. Laikmenos įdėjimo metu, laikmenoms, atitinkančioms šiuos tipus, "
 "nebus rodomas joks klausimas ir nebus paleidžiama jokia programa."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:31
 msgid "List of x-content/* types set to “Open Folder”"
-msgstr "x-content/* tipų sąrašas, nustatytų į „Atverti aplanką“"
+msgstr "Sąrašas x-content/* tipų, nustatytų į „Atverti aplanką“"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:32
 msgid ""
@@ -1753,7 +1788,7 @@ msgid ""
 "the preferences capplet. A folder window will be opened on insertion of "
 "media matching these types."
 msgstr ""
-"x-content/* tipų sąrašas, kuriems naudotojas pasirinko „Atverti aplanką“. "
+"Sąrašas x-content/* tipų, kuriems naudotojas pasirinko „Atverti aplanką“. "
 "Aplanko langas bus atvertas laikmenos įdėjimo metu laikmenoms, "
 "atitinkančioms šiuos tipus."
 
@@ -1840,10 +1875,23 @@ msgstr ""
 "ekranas yra užrakintas."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
+msgid "Touchpad scroll speed"
+msgstr "Jutiklinio kilimėlio greitis"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"Priderina jutiklinio kilimėlio sugeneruotą slinkimo deltą. Mažesnės už 1 "
+"vertės padaro slinkimą lėtesnį, didesnės - greitesnį."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
 msgid "Whether edge scrolling is enabled"
 msgstr "Ar slinkimas kraštuose yra įjungtas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
@@ -1851,11 +1899,11 @@ msgstr ""
 "Kai įjungta, tuose jutikliniuose kilimėliuose, kurie palaiko tik slinkimą "
 "kraštuose, ši ypatybė bus įjungta."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
 msgstr "Ar slinkimas dviem pirštais yra įjungtas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
@@ -1863,31 +1911,44 @@ msgstr ""
 "Kai įjungta, tuose jutikliniuose kilimėliuose, kurie palaiko tik slinkimą 2 "
 "pirštais, ši ypatybė bus įjungta."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
 msgstr "Ar spausdinant klaviatūra išjungti jutiklinį kilimėlį"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr ""
 "Kai įjungta, spaudinėjant klaviatūrą bus išjungti jutikliniai kilimėliai."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr ""
+"Laikas milisekundėmis iki jutiklinis kilimėlis yra įjungiamas po rašymo"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Tiek milisekundžių bus išjungti jutikliniai kilimėliai spaudinėjant "
+"klaviatūrą."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
 msgstr "Įjungti pelės paspaudimus jutikliniu kilimėliu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
 "Nustatykite TEIGIAMĄ, kad galėtumėt siųsti pelės paspaudimus tapštelėdami "
 "jutiklinį kilimėjį."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
 msgstr "Mygtukų susiejimas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
@@ -1897,11 +1958,11 @@ msgstr ""
 "Numatyta paspaudimą 1, 2 arba 3 pirštais susieti su atitinkamai kairiu, "
 "dešinio bei viduriniu paspaudimais („lrm“)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
 msgstr "Įjungti paspaudimą ir tempimą jutikliniu kilimėliu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
@@ -1909,11 +1970,11 @@ msgstr ""
 "Nustatykite TEIGIAMĄ, kad galėtumėt pradėti tempimą paspausdami ir "
 "nedelsiant judindami nuspaustą pirštą jutikliniame kilimėlyje."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
 msgstr "Įjungti paspaudimą ir tempimą užrakinant jutikliniu kilimėliu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
@@ -1922,19 +1983,19 @@ msgstr ""
 "kai pirštas yra pakeliamas nuo kilimėlio ir tap-and-drag nustatymas yra "
 "įjungtas."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "Jutiklinis kilimėlis įjungtas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "Aprašo situacijas, kada jutiklinis kilimėlis yra įjungtas."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "Jutiklinio kilimėlio mygtuko orientacija"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -1942,38 +2003,81 @@ msgstr ""
 "Sukeiskite kairįjį ir dešinįjį pelės mygtukus kairiarankiui su „left“, "
 "„right“ naudojama dešiniarankiams, „mouse“ atkartoja pelės nustatymus."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:279
-msgid "Acceleration profile"
-msgstr "Spartinimo profilis"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:394
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:457
+msgid "Pointer acceleration profile"
+msgstr "Žymeklio spartinimo profilis"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:395
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:458
 msgid ""
-"Acceleration profile used for connected touchpads. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a touchpad doesn’t support the configured profile, “default” "
-"will be used."
+"Acceleration profile used for the connected devices of this type's pointers. "
+"The pointer acceleration profile can be set to either: - default (“default”) "
+"which uses the default acceleration profile for each device. - flat "
+"(“flat”), which accelerates by a device specific constant factor derived "
+"from the configured pointer speed. - adaptive (“adaptive”) which adapts the "
+"acceleration depending on the mouse movement. - custom (\"custom\") which "
+"accelerates by a provided acceleration curve defined with `pointer-step` and "
+"`pointer-speeds` in `custom-accel-config`. If a device doesn’t support the "
+"configured profile, “default” will be used."
 msgstr ""
-"Spartinimo profilis prijungtiems jutikliniams kilimėliams. Spartinimo "
-"profilis gali būti nustatytas į numatytąjį („default“), kuris kiekvienam "
-"įrenginiui naudoja numatytąjį spartinimo profilį, plokščias („flat“), kuris "
-"spartina pagal įrenginiui atskirą konstantą priklausomai nuo žymeklio "
-"greičio, arba adaptyviai („adaptive“), kai spartinimas pritaikomas pagal "
-"pelės judėjimą. Jei jutiklinis kilimėlis nepalaiko nustatyto profilio, bus "
-"naudojama vertė „default“."
+"Spartinimo profilis šio tipo žymekliams prijungtiems įrenginiams. Spartinimo "
+"profilis gali būti nustatytas į: - numatytąjį („default“), kuris kiekvienam "
+"įrenginiui naudoja numatytąjį spartinimo profilį, - plokščią („flat“), kuris "
+"spartina pagal įrenginiui atskirą konstantą priklausomai nuo nustatyto "
+"žymeklio greičio, arba - adaptyvų („adaptive“), kai spartinimas pritaikomas "
+"pagal pelės judėjimą, - pasirinktinį („custom“), kuris spartina pagal "
+"pateiktą spartinimo kreivę, apibrėžtą su rakte „custom-accel-config“ su "
+"„pointer-step“ ir „pointer-speeds“. Jei įrenginys nepalaiko nustatyto "
+"profilio, bus naudojama vertė „default“."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:419
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:482
+msgid "Custom acceleration configuration"
+msgstr "Pasirinktinė spartinimo konfigūracija"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:420
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:483
+msgid ""
+"A dictionary storing custom device acceleration settings. Currently, valid "
+"entries are as follows: - `pointer-step` (d): The increment of an \"x axis\" "
+"of the pointer acceleration curve, the \"input\" pointer speed, in device "
+"units per millisecond. - `pointer-speeds` (ad): Every increment (N) of "
+"`pointer-step`, the Nth value is selected from this array as that point on "
+"the \"y axis\" of the pointer acceleration curve, the \"output\" pointer "
+"speed in device units per ms. Where input pointer speed doesn't lie on any "
+"single point in `pointer-step` and `pointer-speeds`, a linear interpolation "
+"of the two closest points will be calculated. Additional details can be "
+"found in libinput documentation (\"The custom acceleration profile\"). More "
+"entries may be added later."
+msgstr ""
+"Žodynas, įrašantis pasirinktines įrenginio spartinimo nuostatas. Šiuo metu "
+"leistini įrašai yra: - „pointer-step“ (d): poslinkis x ašyje žymeklio "
+"spartinimo kreivėje, įvesties žymeklio greitis įrenginio vienetais per "
+"milisekundę. - „pointer-speeds“ (ad): kiekvienam „pointer-step“ poslinkiui "
+"(N), N-oji vertė yra pasirenkama iš šio masyvo kaip taškas žymeklio "
+"spartinimo kreivėje y ašyje, išvesties žymeklio greitis įrenginio vienetais "
+"per ms. Kur įvesties žymeklio greitis nėra viename taške „pointer-step“ ir "
+"„pointer-speeds“, bus skaičiuojama dviejų artimiausių taškų tiesinė "
+"interpoliacija. Daugiau informacijos galima rasti libinput dokumentacijoje "
+"(„Pasirinktinis spartinimo profilis“). Ateityje gali būti pridėta daugiau "
+"įrašų."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:124
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:451
 msgid "Pointer speed"
 msgstr "Rodyklės greitis"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:125
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -1981,22 +2085,22 @@ msgstr ""
 "Rodyklės greitis jutikliniam kilimėliui. Galimos vertės yra rėžyje [-1..1] "
 "(nuo nespartinamo iki greito. Vertė 0 yra sistemos numatytoji."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
 msgid "Natural scrolling"
 msgstr "Natūrali slinktis"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
 "Nustatykite TEIGIAMĄ natūraliai (atvirkštinei) slinkčiai jutikliniams "
 "kilimėliams."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid "Click method"
 msgstr "Paspaudimo metodas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
@@ -2006,15 +2110,15 @@ msgstr ""
 "(„none“), per specifines sritis („areas“), pirštų skaičių („fingers“) arba "
 "aparatūros numatytą („default“)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:444
 msgid "Emulate middle click"
 msgstr "Emuliuoti vidurinį paspaudimą"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:445
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
@@ -2022,58 +2126,58 @@ msgstr ""
 "Nustatyti į TEIGIAMĄ, kad būtų įjungtas vidurinis paspaudimas įvykus "
 "kairiajam ir dešiniajam tuo pat metu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Keyboard repeat"
 msgstr "Klaviatūros pasikartojimai"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "Nustatykite TEIGIAMĄ klaviatūros pasikartojimams įjungti."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Key Repeat Interval"
 msgstr "Klavišų pasikartojimo intervalas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Delay between repeats in milliseconds."
 msgstr "Laiko tarpas tarp pasikartojimų milisekundėmis."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:157
 msgid "Initial Key Repeat Delay"
 msgstr "Pradinis klavišų pasikartojimo intervalas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Pradinis klavišų pasikartojimo intervalas milisekundėmis."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:162
 msgid "Remember NumLock state"
 msgstr "Įsiminti NumLock būseną"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
 msgstr ""
 "Jei nustatyta teigiama, GNOME įsimins NumLock lemputės būseną tarp seansų."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:167
 msgid "NumLock state"
 msgstr "NumLock būsena"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
 msgid "The remembered state of the NumLock LED."
 msgstr "Įsiminta NumLock lemputės būsena."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Mouse button orientation"
 msgstr "Pelės mygtukų orientacija"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "Sukeisti kairįjį ir dešinįjį pelės mygtukus kairiarankio pelei."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2081,48 +2185,52 @@ msgstr ""
 "Rodyklės greitis pelei. Galimo vertės yra rėžyje [-1..1] (nuo nespartinamo "
 "iki greito). Sistemos numatytoji vertė yra 0."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr "Nustatyti TEIGIAMĄ natūraliai (atvirkštinei) slinkčiai pele."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
-msgid ""
-"Acceleration profile used for connected mice. The acceleration profile can "
-"be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a mouse doesn’t support the configured profile, “default” will "
-"be used."
-msgstr ""
-"Spartinimo profilis prijungtai pelei. Spartinimo profilis gali būti "
-"nustatytas į numatytąjį („default“), kuris kiekvienam įrenginiui naudoja "
-"numatytąjį spartinimo profilį, plokščias („flat“), kuris spartina pagal "
-"įrenginiui atskirą konstantą priklausomai nuo pelės rodyklės greičio, arba "
-"adaptyviai („adaptive“), kai spartinimas pritaikomas pagal pelės judėjimą. "
-"Jei pelė nepalaiko nustatyto profilio, bus naudojama vertė „default“."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
 msgid "Double click time"
 msgstr "Dvigubo spustelėjimo laikas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
 msgid "Length of a double click in milliseconds."
 msgstr "Dvigubo spustelėjimo trukmė milisekundėmis."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
 msgid "Drag threshold"
 msgstr "Vilkimo slenkstis"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:251
 msgid "Distance before a drag is started."
 msgstr "Atstumas, po kurio pradedamas vilkimas."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:385
+msgid "Mouse wheel emulation button. 0 to disable the feature."
+msgstr "Pelės ratuko emuliacijos mygtukas. 0 savybei išjungti."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:389
+msgid "Mouse wheel emulation button lock"
+msgstr "Pelės ratuko emuliacijos mygtuko užrakinimas"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:390
+msgid ""
+"Set this to TRUE to enable button locking for the wheel emulation button. If "
+"enabled, the first click of the button enables scrolling, the second click "
+"disables scrolling again."
+msgstr ""
+"Nustačius TEIGIAMĄ įjungiamas pelės ratuko mygtuko emuliacijos užrakinimas. "
+"Jei įjungta, pirmasis paspaudimas leidžia slinkimą, antrasis paspaudimas vėl "
+"jį išjungia."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
 msgid "Drawing tablet mapping"
 msgstr "Piešimo planšetės susiejimai"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:268
 msgid ""
 "EDID information of the output the tablet is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2131,19 +2239,19 @@ msgstr ""
 "EDID informacija, su kuria susieta planšetė. Turi būti formato [tiekėjas, "
 "produktas, serija]. [\"\",\"\",\"\"] išjungia susiejimą."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
 msgid "Tablet mapping"
 msgstr "Planšetės susiejimai"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
 msgid "How input affects the pointer on the screen"
 msgstr "Kai įvestis paveikia rodyklę ekrane"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
 msgid "Tablet area"
 msgstr "Planšetės sritis"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
 msgid ""
 "Dead area padding around the active area, in percentages. Respectively "
 "applied to left,right,top and bottom sides."
@@ -2151,41 +2259,41 @@ msgstr ""
 "Neveiksni sritis aplink aktyvią sritį procentais. Atitinkamai pritaikoma "
 "kairei, dešinei, viršutinei ir apatinei pusėms."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
 msgid "Tablet aspect ratio"
 msgstr "Planšetės proporcijos"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
 msgid ""
 "Enable this to restrict the tablet area to match the aspect ratio of the "
 "output."
 msgstr "Įjunkite planšetės sričiai apriboti iki išvesties proporcijų."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
 msgid "Tablet left-handed mode"
 msgstr "Planšetės kairiarankio veiksena"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
 msgid ""
 "Enable this to allow physically rotating the tablet for left-handed setups"
 msgstr ""
 "Įjunkite, kad galėtumės fiziškai pasukti planšetę kairiarankio nustatymams"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
 msgid "Stylus pressure curve"
 msgstr "Pieštuko spaudimo kreivė"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
 msgstr "Nustatykite į x1, y1 ir »č, y2 pieštukui taikomai spaudimo kreivei."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:299
 msgid "Stylus pressure range"
 msgstr "Pieštuko spaudimo rėžiai"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:310
 msgid ""
 "Set this to the percentage of the physical pressure range that should map to "
 "the logical range."
@@ -2193,32 +2301,68 @@ msgstr ""
 "Nustatykite į procentą nuo fizinio paspaudimo, kuris turi atitikti loginį "
 "rėžį."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:304
 msgid "Eraser pressure curve"
 msgstr "Trintuko spaudimo kreivė"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
 msgstr "Nustatykite į x1, y1 ir »č, y2 trintukui taikomai spaudimo kreivei."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:309
 msgid "Eraser pressure range"
 msgstr "Trintuko spaudimo rėžiai"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:314
+msgid "Eraser button mode"
+msgstr "Trynimo mygtuko veiksena"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:315
+msgid "Set this to change the behavior of the eraser button."
+msgstr "Nustatykite šią trynimo mygtuko elgsenai pakeisti."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
+msgid "Eraser button action"
+msgstr "Trynimo mygtuko veiksmas"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:320
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr ""
+"Nustatykite šią į mygtuko veiksmą, sukeliamą, kai trynimo mygtukas yra "
+"„mygtuko“ veiksenoje."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "Klavišų kombinacija trynimo mygtukui, jei „mygtuko“ veiksenoje"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:325
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:345
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:350
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:355
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:367
+msgid ""
+"The keyboard shortcut generated when the button is pressed for custom "
+"actions."
+msgstr ""
+"Klaviatūros trumpinys, kuris yra sugeneruojamas paspaudus mygtuką "
+"pasirinktiniems veiksmams."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:329
 msgid "Button action"
 msgstr "Mygtuko veiksmas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:330
 msgid "Stylus button action, this button is located along the pen handle."
 msgstr "Pieštuko mygtuko veiksmas, šis mygtukas yra pieštuko šone."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:334
 msgid "Secondary button action"
 msgstr "Antrinio mygtuko veiksmas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:335
 msgid ""
 "Secondary stylus button action, this button is located along the pen handle "
 "on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
@@ -2229,11 +2373,11 @@ msgstr ""
 "Airbrush Pen ar Inking Pen, turi tik vieną mygtuką, tad juos šis nustatymas "
 "neveikia."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:339
 msgid "Tertiary button action"
 msgstr "Trečiojo mygtuko veiksmas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:340
 msgid ""
 "Tertiary stylus button action, this button is located along the pen handle "
 "on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
@@ -2243,46 +2387,35 @@ msgstr ""
 "kuriuose pieštukuose, pavyzdžiui 3D Pen. Kiti pieštukai, tokie kaip Grip "
 "Pen, turi tik du mygtukus, tad juos šis nustatymas neveikia."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:344
 msgid "Key combination for the primary button"
 msgstr "Klavišų kombinacija pirminiam mygtukui"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:238
-msgid ""
-"The keyboard shortcut generated when the button is pressed for custom "
-"actions."
-msgstr ""
-"Klaviatūros trumpinys, kuris yra sugeneruojamas paspaudus mygtuką "
-"pasirinktiniems veiksmams."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:349
 msgid "Key combination for the secondary button"
 msgstr "Klavišų kombinacija antriniam mygtukui"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:354
 msgid "Key combination for the tertiary button"
 msgstr "Klavišų kombinacija tretiniam mygtukui"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:361
 msgid "Pad button action type"
 msgstr "Jutiklinio kilimėlio veiksmo tipas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:233
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:362
 msgid "The type of action triggered by the button being pressed."
 msgstr "Veiksmo tipas, kurį sukelia paspaustas mygtukas."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:366
 msgid "Key combination for the custom action"
 msgstr "Pasirinktinio veiksmo klavišų kombinacija"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:373
 msgid "Touchscreen output mapping"
 msgstr "Liečiamojo ekrano susiejimas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:374
 msgid ""
 "EDID information of the output the touchscreen is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2291,41 +2424,11 @@ msgstr ""
 "EDID informacija, su kuria susietas liečiamasis ekranas. Turi būti formato "
 "[tiekėjas, produktas, serija]. [\"\", \"\", \"\"] išjungia susiejimą."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:252
-msgid "Mouse wheel emulation button. 0 to disable the feature."
-msgstr "Pelės ratuko emuliacijos mygtukas. 0 savybei išjungti."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:378
+msgid "Whether the tablet’s orientation is locked, or rotated automatically."
+msgstr "Ar planšetės orientacija yra užrakinta, ar pasukama automatiškai."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
-msgid "Mouse wheel emulation button lock"
-msgstr "Pelės ratuko emuliacijos mygtuko užrakinimas"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:257
-msgid ""
-"Set this to TRUE to enable button locking for the wheel emulation button. If "
-"enabled, the first click of the button enables scrolling, the second click "
-"disables scrolling again."
-msgstr ""
-"Nustačius TEIGIAMĄ įjungiamas pelės ratuko mygtuko emuliacijos užrakinimas. "
-"Jei įjungta, pirmasis paspaudimas leidžia slinkimą, antrasis paspaudimas vėl "
-"jį išjungia."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:262
-msgid ""
-"Acceleration profile used for the trackball. The acceleration profile can be "
-"set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the trackball doesn’t "
-"support the configured profile, “default” will be used."
-msgstr ""
-"Valdymo rutuliuko spartinimo profilis. Spartinimo profilis gali būti "
-"numatytasis („default“), kuris naudoja numatytąjį spartinimo profilį, "
-"plokščias („flat“), kuris spartina pagal įrenginiui atskirą konstantą "
-"priklausomai nuo greičio, arba adaptyvusis („adaptive“), kuris pritaiko "
-"spartinimą priklausomai nuo judėjimo. Jei valdymo rutuliukas nepalaiko "
-"nustatyto profilio, bus naudojama vertė „default“."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:274
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:452
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2333,27 +2436,11 @@ msgstr ""
 "Žymeklio greitis valdymo lazdelėms. Galimo vertės yra rėžyje [-1..1] (nuo "
 "nespartinamo iki greito). Sistemos numatytoji vertė yra 0."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:280
-msgid ""
-"Acceleration profile used for the pointing stick. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the pointing stick "
-"doesn’t support the configured profile, “default” will be used."
-msgstr ""
-"Valdymo lazdelės spartinimo profilis. Spartinimo profilis gali būti "
-"numatytasis („default“), kuris naudoja numatytąjį spartinimo profilį, "
-"plokščias („flat“), kuris spartina pagal įrenginiui atskirą konstantą "
-"priklausomai nuo greičio, arba adaptyvusis („adaptive“), kuris pritaiko "
-"spartinimą priklausomai nuo judėjimo. Jei valdymo lazdelė nepalaiko "
-"nustatyto profilio, bus naudojama vertė „default“."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:507
 msgid "Scrolling method"
 msgstr "Slinkties metodas"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:285
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:508
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
@@ -2532,44 +2619,54 @@ msgstr ""
 "šią technologiją palaikantys skydeliai bus uždengti nuo žvilgsnio iš šono."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
+msgid "Enable restart/shutdown"
+msgstr "Leisti perleidimą/išjungimą"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr "Leisti išjungti bei perleisti iš užrakinto ekrano."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
 msgid "Activate when idle"
 msgstr "Suaktyvinti, kai naudotojo seansas neaktyvus"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
 "Nustatyti TEIGIAMAI ekrano užsklandai aktyvuoti, kai seansas yra laisvas. "
-"PASENĘS: šis raktas yra pasenęs ir jo nepaisoma. Nustatykite org.gnome."
-"desktop.session idle-delay į 0, jei nenorite aktyvinti ekrano užsklandos."
+"PASENĘS: šis raktas yra pasenęs ir jo nepaisoma. Nustatykite "
+"org.gnome.desktop.session idle-delay į 0, jei nenorite aktyvinti ekrano "
+"užsklandos."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "Užrakinti suaktyvinus"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr ""
 "Nustatykite reikšmę į TEIGIAMĄ, jei norite užrakinti ekraną, kai "
 "suaktyvinama ekrano užsklanda."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "Laikas prieš užrakinant"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr ""
 "Sekundžių skaičius po ekrano užsklandos aktyvavimo prieš užrakinant ekraną."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "Rodyti pilną vardą užrakintame ekrane"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
@@ -2577,11 +2674,11 @@ msgstr ""
 "Ar naudotojo pilnas vardas yra rodomas užrakintame ekrane. Tai paveikia tik "
 "ekrano užsklandą, vardas visada rodomas atrakinimo dialoge."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Leisti integruoti klaviatūrą į langą"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
@@ -2591,11 +2688,11 @@ msgstr ""
 "bandant atrakinti. „keyboard_command“ raktas turi būti nustatytas su "
 "atitinkama komanda. PASENĘS: šis raktas yra pasenęs ir jo nepaisoma."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Integruotos klaviatūros komanda"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
@@ -2607,11 +2704,11 @@ msgstr ""
 "realizuoti XEMBED sąsają ir išvesti lango XID į standartinę išvestį. "
 "PASENĘS: šis raktas yra pasenęs ir jo nepaisoma."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Leisti atsijungti"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
@@ -2621,11 +2718,11 @@ msgstr ""
 "Uždelsimas nurodytas rakte „logout_delay“. PASENĘS: šis raktas yra pasenęs "
 "ir jo nepaisoma."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "Laikas prieš atsijungimo parametrą"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
@@ -2637,11 +2734,11 @@ msgstr ""
 "„logout_enable“ raktas yra nustatytas TEIGIAMAI. PASENĘS: šis raktas yra "
 "pasenęs ir jo nepaisoma"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "Atsijungimo komanda"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
@@ -2653,11 +2750,11 @@ msgstr ""
 "tik jei „logout_enable“ raktas yra nustatytas TEIGIAMAI. PASENĘS: šis raktas "
 "yra pasenęs ir jo nepaisoma."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "Leisti perjungti naudotoją"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2665,17 +2762,62 @@ msgstr ""
 "Nustatykite reikšmę į TEIGIAMĄ, jei norite, kad užrakinimo dialoge būtų "
 "galima persijungti į kitą naudotojo paskyrą."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "Leisti rodyti seanso būsenos pranešimą"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
 "Leisti rodyti seanso būsenos pranešimą, kai ekranas yra užrakintas. PASENĘS: "
 "šis raktas yra pasenęs ir jo nepaisoma."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Įjungti ekrano laiko istoriją"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Įjungti bazinį ekrano laiko funkcionalumą, įrašyti naudojimo laiką istorijos "
+"rodymui."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Įjungti kasdienį ekrano laiko ribojimą"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Leisti riboti ekrano laiką naudotojui, kaip nurodyta nuostatoje „daily-limit-"
+"seconds“."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Kasdienė ekrano laiko riba"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr "Kiek leidžiama kasdien naudoti ekraną sekundėmis."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Juodai balta, kai pasiekiama riba"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Ar padaryti ekraną juodai baltą pasiekus naudotojo nustatytą ekrano laiko "
+"ribą."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2750,6 +2892,18 @@ msgstr "Seanso tipas"
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "Naudotinas seanso pavadinimas. Žinoma vertė yra „gnome“."
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Seanso įrašymas/atkūrimas įjungtas"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Jei teigiama, veikiančios programos bus įsimintos atsijungiant bei atkurtos "
+"kitą kartą prisijungus."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -3734,6 +3888,54 @@ msgid ""
 msgstr ""
 "Prievadas kompiuteryje, apibrėžtame „/system/proxy/socks/host“, per kurį "
 "jungiamasi."
+
+#~ msgid ""
+#~ "Acceleration profile used for connected touchpads. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile for each device, flat (“flat”), which accelerates by "
+#~ "a device specific constant factor derived from the configured pointer "
+#~ "speed, or adaptive (“adaptive”) which adapts the acceleration depending "
+#~ "on the mouse movement. If a touchpad doesn’t support the configured "
+#~ "profile, “default” will be used."
+#~ msgstr ""
+#~ "Spartinimo profilis prijungtiems jutikliniams kilimėliams. Spartinimo "
+#~ "profilis gali būti nustatytas į numatytąjį („default“), kuris kiekvienam "
+#~ "įrenginiui naudoja numatytąjį spartinimo profilį, plokščias („flat“), "
+#~ "kuris spartina pagal įrenginiui atskirą konstantą priklausomai nuo "
+#~ "žymeklio greičio, arba adaptyviai („adaptive“), kai spartinimas "
+#~ "pritaikomas pagal pelės judėjimą. Jei jutiklinis kilimėlis nepalaiko "
+#~ "nustatyto profilio, bus naudojama vertė „default“."
+
+#~ msgid ""
+#~ "Acceleration profile used for the trackball. The acceleration profile can "
+#~ "be set to either default (“default”) which uses the default acceleration "
+#~ "profile, flat (“flat”), which accelerates by a device specific constant "
+#~ "factor derived from the configured speed, or adaptive (“adaptive”) which "
+#~ "adapts the acceleration depending on the movement. If the trackball "
+#~ "doesn’t support the configured profile, “default” will be used."
+#~ msgstr ""
+#~ "Valdymo rutuliuko spartinimo profilis. Spartinimo profilis gali būti "
+#~ "numatytasis („default“), kuris naudoja numatytąjį spartinimo profilį, "
+#~ "plokščias („flat“), kuris spartina pagal įrenginiui atskirą konstantą "
+#~ "priklausomai nuo greičio, arba adaptyvusis („adaptive“), kuris pritaiko "
+#~ "spartinimą priklausomai nuo judėjimo. Jei valdymo rutuliukas nepalaiko "
+#~ "nustatyto profilio, bus naudojama vertė „default“."
+
+#~ msgid ""
+#~ "Acceleration profile used for the pointing stick. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile, flat (“flat”), which accelerates by a device "
+#~ "specific constant factor derived from the configured speed, or adaptive "
+#~ "(“adaptive”) which adapts the acceleration depending on the movement. If "
+#~ "the pointing stick doesn’t support the configured profile, “default” will "
+#~ "be used."
+#~ msgstr ""
+#~ "Valdymo lazdelės spartinimo profilis. Spartinimo profilis gali būti "
+#~ "numatytasis („default“), kuris naudoja numatytąjį spartinimo profilį, "
+#~ "plokščias („flat“), kuris spartina pagal įrenginiui atskirą konstantą "
+#~ "priklausomai nuo greičio, arba adaptyvusis („adaptive“), kuris pritaiko "
+#~ "spartinimą priklausomai nuo judėjimo. Jei valdymo lazdelė nepalaiko "
+#~ "nustatyto profilio, bus naudojama vertė „default“."
 
 #~ msgid "'12h'"
 #~ msgstr "„12val“"

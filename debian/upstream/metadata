@@ -1,5 +1,7 @@
 ---
-Bug-Database: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas/-/issues
-Bug-Submit: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas/-/issues/new
+Archive: GNOME
+Bug-Database: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas/-/work_items
+Bug-Submit: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas/-/work_items/new
 Repository: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas.git
 Repository-Browse: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas
+Security-Contact: https://gitlab.gnome.org/Teams/Releng/security

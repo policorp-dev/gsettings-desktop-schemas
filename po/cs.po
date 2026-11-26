@@ -2,22 +2,23 @@
 # Copyright (C) 2011 gsettings-desktop-schemas's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gsettings-desktop-schemas package.
 # Marek Černocký <marek@manet.cz>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
+# Patrik Sivek <patriksivek@gnome.org>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-07-31 13:50+0000\n"
-"PO-Revision-Date: 2024-08-31 15:26+0200\n"
-"Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
-"Language-Team: čeština <gnome-cs-list@gnome.org>\n"
+"POT-Creation-Date: 2026-09-01 21:27+0000\n"
+"PO-Revision-Date: 2026-09-03 13:51+0200\n"
+"Last-Translator: Patrik Sivek <patriksivek@gnome.org>\n"
+"Language-Team: Czech\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Gtranslator 50.0\n"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:6
 msgid "On-screen keyboard"
@@ -83,6 +84,28 @@ msgstr "Zobrazit stavové tvary"
 msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
 msgstr "Zda použít tvary k označení stavu kromě barvy nebo místo ní."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Redukovaný pohyb"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "Typ redukovaného pohybu."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:27
+msgid "Keyboard navigation focus timeout"
+msgstr "Časový limit navigace klávesnicí"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:28
+msgid ""
+"How many seconds should the navigation focus remains visible when navigating "
+"with the keyboard. 0 means \"forever\", and a negative value means \"use the "
+"default toolkit value\"."
+msgstr ""
+"Kolik sekund by mělo být zaměření viditelné při navigaci klávesnicí. 0 "
+"znamená „celou dobu“ a záporná hodnota znamená „použít výchozí hodnotu sady "
+"nástrojů“."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -710,12 +733,12 @@ msgstr ""
 "využít k odebrání aplikací, které by jinak byly v kategorii zahrnuty."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Možnosti obrázku"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
@@ -727,13 +750,13 @@ msgstr ""
 "„spanned“ (pokrýt)."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "Adresa URI obrázku"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
@@ -746,45 +769,45 @@ msgid "Picture URI (dark)"
 msgstr "Adresa URI obrázku (tmavého)"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "Krytí obrázku"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "Úroveň krytí při vykreslování obrázku na pozadí."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "Primární barva"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr ""
 "Levá nebo horní barva při vykreslování přechodu a nebo jednolitá barva."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "Sekundární barva"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
 "Pravá nebo dolní barva při vykreslování přechodu, pro jednolitou barvu se "
 "nepoužije."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "Typ barevného stínování"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
@@ -914,6 +937,20 @@ msgstr "Zobrazovat v kalendáři čísla týdnů"
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
 msgid "If true, display the ISO week date in the calendar."
 msgstr "Když je zapnuto, zobrazují se v kalendáři čísla týdnů podle ISO."
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "První den v týdnu"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"První den v týdnu. Platné hodnoty jsou „default“, „monday“, „tuesday“, "
+"„wednesday“, „thursday“, „friday“, „saturday“, „sunday“. Hodnota „default“ "
+"slouží jako záložní nastavení jazyka systému."
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
@@ -1509,11 +1546,11 @@ msgstr ""
 "podobně jako u komerčních vykreslovacích jader ClearType, DirectWrite a "
 "Adobe. Ignoruje přirozený hinting definovaný ve fontu a místo toho jej "
 "generuje algoritmicky. Používá se jako výchozí v Ubuntu. Doporučeno. Význam "
-"dalších dvou hodnot „medium“ a „full“ závisí na formátu fontu (.ttf, .otf, ."
-"pfa/.pfb) a instalované verzi knihovny FreeType. Obvykle se snaží napasovat "
-"glyfy v ose X i Y (pouze u .otf jen v ose Y). To může vést k rušivému a "
-"nekonzistentnímu vykreslování v závislosti na kvalitě fontu, formátu fontu a "
-"stavu vykreslovacího jádra FreeType."
+"dalších dvou hodnot „medium“ a „full“ závisí na formátu fontu "
+"(.ttf, .otf, .pfa/.pfb) a instalované verzi knihovny FreeType. Obvykle se "
+"snaží napasovat glyfy v ose X i Y (pouze u .otf jen v ose Y). To může vést k "
+"rušivému a nekonzistentnímu vykreslování v závislosti na kvalitě fontu, "
+"formátu fontu a stavu vykreslovacího jádra FreeType."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:293
 msgid "RGBA order"
@@ -1632,7 +1669,7 @@ msgstr "Zakázat přepínání uživatelů"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
 "Zabránit uživateli přepínání na jiný účet, když je jeho sezení aktivní."
@@ -1642,7 +1679,7 @@ msgid "Disable lock screen"
 msgstr "Zakázat zamknutí obrazovky"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
+msgid "Prevent the user from locking their screen."
 msgstr "Zabránit uživateli zamknout jeho obrazovku."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
@@ -1865,10 +1902,23 @@ msgstr ""
 "obrazovce."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
+msgid "Touchpad scroll speed"
+msgstr "Rychlost posuvu touchpadu"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"Úprava rozdílu posuvu, který je generovaný posunem prstů po touchpadu. "
+"Hodnoty menší než 1.0 zpomalí posuv, hodnoty vyšší než 1.0 jej zrychlí."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
 msgid "Whether edge scrolling is enabled"
 msgstr "Zda je povolen posuv u kraje"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
@@ -1876,11 +1926,11 @@ msgstr ""
 "Když je zapnuto, budou mít touchpady, které podporují posuv u okraje, tuto "
 "funkci povolenou."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
 msgstr "Zda je povolen posuv dvěma prsty"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
@@ -1888,30 +1938,44 @@ msgstr ""
 "Když je zapnuto, budou mít touchpady, které podporují posuv dvěma prsty, "
 "tuto funkci povolenou."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
 msgstr "Zda vypínat touchpad během psaní"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr "Když je zapnuto, bude touchpad během psaní na klávesnici vypnutý."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr ""
+"Časový limit v milisekundách, po kterém se při psaní na klávesnici aktivuje "
+"touchpad"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Touchpady budou při psaní na klávesnici na tento počet milisekund "
+"deaktivovány."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
 msgstr "Povolit kliknutí myší pomocí touchpadu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
 "Když je nastaveno na zapnuto, budete možné provádět kliknutí myší poklepáním "
 "na touchpad."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
 msgstr "Namapování poklepání a tlačítek"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
@@ -1920,11 +1984,11 @@ msgstr ""
 "Definuje mapování mezi počtem prstů a tlačítky touchpadu. Výchozí je "
 "mapování 1, 2 a 3 prstá na levé, pravé a prostřední tlačítko („lrm“)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
 msgstr "Povolit „klepni a táhni“ pomocí touchpadu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
@@ -1932,11 +1996,11 @@ msgstr ""
 "Když je nastaveno na ZAPNUTO, budete možné začít tažení klepnutím a "
 "okamžitým následným tažením prestem, který je teď na touchpad přitisknut."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
 msgstr "Povolit uzamknutí „klepni a táhni“ pomocí touchpadu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
@@ -1945,19 +2009,19 @@ msgstr ""
 "prodlev, kdy se prsty zvednou nad touchpad a přitom je zapnuté nastavení tap-"
 "and-drag."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "Touchpad povolen"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "Určuje situace, ve kterých je touchpad povolen."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "Uspořádání tlačítek touchpadu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -1965,37 +2029,80 @@ msgstr ""
 "Prohodit levé a pravé tlačítko touchpadu. „left“ je určeno pro leváky, "
 "„right“ pro praváky a „mouse“ se řídí podle nastavení u myši."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:279
-msgid "Acceleration profile"
-msgstr "Profil zrychlení"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:394
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:457
+msgid "Pointer acceleration profile"
+msgstr "Profil zrychlení ukazatele"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:395
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:458
 msgid ""
-"Acceleration profile used for connected touchpads. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a touchpad doesn’t support the configured profile, “default” "
-"will be used."
+"Acceleration profile used for the connected devices of this type's pointers. "
+"The pointer acceleration profile can be set to either: - default (“default”) "
+"which uses the default acceleration profile for each device. - flat "
+"(“flat”), which accelerates by a device specific constant factor derived "
+"from the configured pointer speed. - adaptive (“adaptive”) which adapts the "
+"acceleration depending on the mouse movement. - custom (\"custom\") which "
+"accelerates by a provided acceleration curve defined with `pointer-step` and "
+"`pointer-speeds` in `custom-accel-config`. If a device doesn’t support the "
+"configured profile, “default” will be used."
 msgstr ""
-"Profil zrychlení používaný pro připojené touchpady. Profil zrychlení může "
-"být nastaven buď na výchozí („default“), kdy se použije výchozí profil pro "
-"jednotlivá zařízení, stejnoměrný („flat“), kdy se zrychluje konstantním "
-"faktorem odvozeným pro jednotlivá zařízení z nastavené rychlosti ukazatele, "
-"nebo adaptivní („adaptive“), kdy se zrychlení přizpůsobuje podle pohybů. "
-"Pokud touchpad nastavený profil nepodporuje, použije se výchozí."
+"Profil zrychlení ukazatele používaný pro zařízení tohoto typu. Profil "
+"zrychlení ukazatele může být nastaven na: - výchozí („default“), kdy se "
+"použije výchozí profil pro jednotlivá zařízení. - stejnoměrný („flat“), kdy "
+"se zrychluje konstantním faktorem odvozeným pro jednotlivá zařízení z "
+"nastavené rychlosti ukazatele. - adaptivní („adaptive“), kdy se zrychlení "
+"přizpůsobuje podle pohybů myši. - vlastní („custom“), kdy se zrychluje podle "
+"poskytnuté křivky zrychlení, která je definována „pointer-step“ a „pointer-"
+"speeds“ v „custom-accel-config“. Pokud dané zařízení nastavený profil "
+"nepodporuje, použije se výchozí („default“)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:419
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:482
+msgid "Custom acceleration configuration"
+msgstr "Vlastní nastavení zrychlení"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:420
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:483
+msgid ""
+"A dictionary storing custom device acceleration settings. Currently, valid "
+"entries are as follows: - `pointer-step` (d): The increment of an \"x axis\" "
+"of the pointer acceleration curve, the \"input\" pointer speed, in device "
+"units per millisecond. - `pointer-speeds` (ad): Every increment (N) of "
+"`pointer-step`, the Nth value is selected from this array as that point on "
+"the \"y axis\" of the pointer acceleration curve, the \"output\" pointer "
+"speed in device units per ms. Where input pointer speed doesn't lie on any "
+"single point in `pointer-step` and `pointer-speeds`, a linear interpolation "
+"of the two closest points will be calculated. Additional details can be "
+"found in libinput documentation (\"The custom acceleration profile\"). More "
+"entries may be added later."
+msgstr ""
+"Slovník obsahují vlastní nastavení zrychlení zařízení. Podporované záznamy "
+"jsou: - `pointer-step` (d): přírůstek osy X křivky zrychlení ukazatele, "
+"„vstupní“ rychlost ukazatele v jednotkách zařízení za milisekundu. - "
+"`pointer-speeds` (ad): každý přírůstek (N) `pointer-step`, n-tá hodnota je "
+"vybrána z tohoto seznamu jako bod na ose Y křivky zrychlení ukazatele, "
+"„výstupní“ rychlost ukazatele v jednotkách zařízení za milisekundu. Když "
+"vstupní rychlost ukazatele neleží na žádném bodu v `pointer-step` a `pointer-"
+"speeds`, vypočítá se lineární interpolace dvou nejbližších bodů. Více "
+"informací naleznete v příručce libinput („The custom acceleration profile“). "
+"Další záznamy mohou být přidány později."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:124
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:451
 msgid "Pointer speed"
 msgstr "Rychlost ukazatele"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:125
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2003,22 +2110,22 @@ msgstr ""
 "Rychlost ukazatele touchpadu. Platné hodnoty jsou v rozsahu [-1‥1] (od „bez "
 "zrychlení“ po „nejrychlejší“). Hodnota 0 je brána jako systémová výchozí."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
 msgid "Natural scrolling"
 msgstr "Přirozené posouvání"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
 "Když je nastaveno na ZAPNUTO, bude posuv pomocí touchpadu fungovat v "
 "přirozeném (obráceném) směru."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid "Click method"
 msgstr "Metoda klikání"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
@@ -2028,15 +2135,15 @@ msgstr ""
 "přes určené oblasti („areas“), dané počtem prstů („fingers“) nebo ponecháno "
 "na výchozím nastavení hardwaru („default“)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:444
 msgid "Emulate middle click"
 msgstr "Emulovat kliknutí prostředním tlačítkem"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:445
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
@@ -2044,37 +2151,37 @@ msgstr ""
 "Když je zapnuto, bude souběžné zmáčknutí levého a pravého tlačítka myši "
 "bráno jako zmáčknutí prostředního tlačítka."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Keyboard repeat"
 msgstr "Opakování klávesnice"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "Nastavte na ZAPNUTO, pokud má klávesnice opakovat zmáčknutí kláves."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Key Repeat Interval"
 msgstr "Četnost opakování klávesnice"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Delay between repeats in milliseconds."
 msgstr "Prodleva mezi opakováním zmáčknutí kláves, v milisekundách"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:157
 msgid "Initial Key Repeat Delay"
 msgstr "Počáteční prodleva opakování klávesnice"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
 msgid "Initial key repeat delay in milliseconds."
 msgstr ""
 "Počáteční zpoždění v milisekundách, než začně klávesnice opakovat zmáčknutí "
 "kláves."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:162
 msgid "Remember NumLock state"
 msgstr "Pamatovat si stav Num Lock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
@@ -2082,23 +2189,23 @@ msgstr ""
 "Když je zapnuto, bude si GNOME pamatovat stav kontrolky Num Lock napříč "
 "sezeními."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:167
 msgid "NumLock state"
 msgstr "Stav Num Lock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
 msgid "The remembered state of the NumLock LED."
 msgstr "Zapamatovaný stav kontrolky Num Lock."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Mouse button orientation"
 msgstr "Uspořádání tlačítek myši"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "Prohodit levé a pravé tlačítko myši, určeno pro leváky."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2106,50 +2213,53 @@ msgstr ""
 "Rychlost ukazatele myší. Platné hodnoty jsou v rozsahu [-1‥1] (od „bez "
 "zrychlení“ po „nejrychlejší“). Hodnota 0 je brána jako systémová výchozí."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr ""
 "Když je nastaveno na ZAPNUTO, bude posuv pomocí myši fungovat v přirozeném "
 "(obráceném) směru."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
-msgid ""
-"Acceleration profile used for connected mice. The acceleration profile can "
-"be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a mouse doesn’t support the configured profile, “default” will "
-"be used."
-msgstr ""
-"Profil zrychlení používaný pro připojené myši. Profil zrychlení může být "
-"nastaven buď na výchozí („default“), kdy se použije výchozí profil pro "
-"jednotlivá zařízení, stejnoměrný („flat“), kdy se zrychluje konstantním "
-"faktorem odvozeným pro jednotlivá zařízení z nastavené rychlosti ukazatele, "
-"nebo adaptivní („adaptive“), kdy se zrychlení přizpůsobuje podle pohybů "
-"myši. Pokud myš nastavený profil nepodporuje, použije se výchozí."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
 msgid "Double click time"
 msgstr "Čas dvojitého kliknutí"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
 msgid "Length of a double click in milliseconds."
 msgstr "Délka dvojitého kliknutí, v milisekundách"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
 msgid "Drag threshold"
 msgstr "Práh pro přetahování"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:251
 msgid "Distance before a drag is started."
-msgstr "Vzdálenost, která spustí fuknci „táhni“"
+msgstr "Vzdálenost, která spustí funkci „táhni“"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:385
+msgid "Mouse wheel emulation button. 0 to disable the feature."
+msgstr "Tlačítko emulace kolečka myši. 0 tuto funkci vypne."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:389
+msgid "Mouse wheel emulation button lock"
+msgstr "Zamykání emulace kolečka myši tlačítkem"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:390
+msgid ""
+"Set this to TRUE to enable button locking for the wheel emulation button. If "
+"enabled, the first click of the button enables scrolling, the second click "
+"disables scrolling again."
+msgstr ""
+"Nastavením na ZAPNUTO povolíte zamykání tlačítkem pro emulaci kolečka myši. "
+"Když je povoleno, první kliknutí tlačítka zapne posuv, druhé jej zase vypne."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
 msgid "Drawing tablet mapping"
 msgstr "Mapování kreslícího tabletu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:268
 msgid ""
 "EDID information of the output the tablet is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2159,19 +2269,19 @@ msgstr ""
 "[výrobce, produkt, sériové číslo]. [\"\",\"\",\"\"] ponechá mapování na "
 "automatice."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
 msgid "Tablet mapping"
 msgstr "Mapování tabletu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
 msgid "How input affects the pointer on the screen"
 msgstr "Jak vstup ovlivňuje ukazatel na obrazovce"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
 msgid "Tablet area"
 msgstr "Oblast tabletu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
 msgid ""
 "Dead area padding around the active area, in percentages. Respectively "
 "applied to left,right,top and bottom sides."
@@ -2179,11 +2289,11 @@ msgstr ""
 "Mrtvá oblast obklopující aktivní oblast, v procentech. Jednotlivě se použije "
 "na levou, pravou, horní a dolní stranu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
 msgid "Tablet aspect ratio"
 msgstr "Poměr stran tabletu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
 msgid ""
 "Enable this to restrict the tablet area to match the aspect ratio of the "
 "output."
@@ -2191,32 +2301,32 @@ msgstr ""
 "Zapněte, když chcete omezit oblast tabletu tak, aby odpovídal poměru stran "
 "výstupu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
 msgid "Tablet left-handed mode"
 msgstr "Režim tabletu pro leváky"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
 msgid ""
 "Enable this to allow physically rotating the tablet for left-handed setups"
 msgstr ""
 "Zapněte, když chcete umožnit fyzické otočení tabletu, aby šel nastavit pro "
 "leváky"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
 msgid "Stylus pressure curve"
 msgstr "Přítlaková křivka stylusu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
 msgstr "Nastavte na x1, y1 a x2, y2 přítlakové křivky použité na stylus."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:299
 msgid "Stylus pressure range"
 msgstr "Rozsah přítlaku stylusu"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:310
 msgid ""
 "Set this to the percentage of the physical pressure range that should map to "
 "the logical range."
@@ -2224,33 +2334,69 @@ msgstr ""
 "Toto nastavte na procento rozsahu fyzického tlaku, které by se mělo mapovat "
 "do logického rozsahu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:304
 msgid "Eraser pressure curve"
 msgstr "Přítlaková křivka gumy"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
 msgstr "Nastavte na x1, y1 a x2, y2 přítlakové křivky použité na gumu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:309
 msgid "Eraser pressure range"
 msgstr "Rozsah přítlaku gumy"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:314
+msgid "Eraser button mode"
+msgstr "Režim tlačítka gumy"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:315
+msgid "Set this to change the behavior of the eraser button."
+msgstr "Nastavte pro změnu chování tlačítka gumy."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
+msgid "Eraser button action"
+msgstr "Činnost tlačítka gumy"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:320
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr ""
+"Nastavte na činnost tlačítka, která se spustí, pokud je tlačítko gumy v "
+"režimu „tlačítko“."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "Kombinace kláves pro tlačítko gumy v režimu „tlačítko“"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:325
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:345
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:350
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:355
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:367
+msgid ""
+"The keyboard shortcut generated when the button is pressed for custom "
+"actions."
+msgstr ""
+"Klávesová zkratka vygenerovaná, když je tlačítko zmáčknuto pro vlastní "
+"činnost."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:329
 msgid "Button action"
 msgstr "Činnost tlačítka"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:330
 msgid "Stylus button action, this button is located along the pen handle."
 msgstr ""
-"Činnost tlačítka stylusu. Toto tlačítko se nachází v místě úchoupu pera."
+"Činnost tlačítka stylusu. Toto tlačítko se nachází v místě úchopu pera."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:334
 msgid "Secondary button action"
 msgstr "Činnost druhého tlačítka"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:335
 msgid ""
 "Secondary stylus button action, this button is located along the pen handle "
 "on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
@@ -2261,11 +2407,11 @@ msgstr ""
 "Airbrush Pen nebo Inking Pen mají jen jedno tlačítko, a v tom případě nemá "
 "toto nastavení žádný význam."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:339
 msgid "Tertiary button action"
 msgstr "Činnost třetího tlačítka"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:340
 msgid ""
 "Tertiary stylus button action, this button is located along the pen handle "
 "on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
@@ -2276,46 +2422,35 @@ msgstr ""
 "Pen nebo Inking Pen mají jen jedno tlačítko, a v tom případě nemá toto "
 "nastavení žádný význam."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:344
 msgid "Key combination for the primary button"
 msgstr "Kombinace kláves pro hlavní tlačítko"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:238
-msgid ""
-"The keyboard shortcut generated when the button is pressed for custom "
-"actions."
-msgstr ""
-"Klávesová zkratka vygenerovaná, když je tlačítko zmáčknuto pro vlastní "
-"činnost."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:349
 msgid "Key combination for the secondary button"
 msgstr "Kombinace kláves pro vedlejší tlačítko"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:354
 msgid "Key combination for the tertiary button"
 msgstr "Kombinace kláves pro třetí tlačítko"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:361
 msgid "Pad button action type"
 msgstr "Typ činnosti tlačítka plochy"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:233
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:362
 msgid "The type of action triggered by the button being pressed."
 msgstr "Typ činnosti spuštěné zmáčknutím tlačítka."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:366
 msgid "Key combination for the custom action"
 msgstr "Kombinace kláves pro vlastní činnost"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:373
 msgid "Touchscreen output mapping"
 msgstr "Mapování výstupu dotykové obrazovky"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:374
 msgid ""
 "EDID information of the output the touchscreen is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2325,40 +2460,11 @@ msgstr ""
 "ve formátu [výrobce, produkt, sériové číslo]. [\"\",\"\",\"\"] ponechá "
 "mapování na automatice vypne."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:252
-msgid "Mouse wheel emulation button. 0 to disable the feature."
-msgstr "Tlačítko emulace kolečka myši. 0 tuto funkci vypne."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:378
+msgid "Whether the tablet’s orientation is locked, or rotated automatically."
+msgstr "Zda je orientace tabletu zamčena nebo se má otáčet automaticky."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
-msgid "Mouse wheel emulation button lock"
-msgstr "Zamykání emulace kolečka myši tlačítkem"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:257
-msgid ""
-"Set this to TRUE to enable button locking for the wheel emulation button. If "
-"enabled, the first click of the button enables scrolling, the second click "
-"disables scrolling again."
-msgstr ""
-"Nastavením na ZAPNUTO povolíte zamykání tlačítkem pro emulaci kolečka myši. "
-"Když je povoleno, první kliknutí tlačítka zapne posuv, druhé jej zase vypne."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:262
-msgid ""
-"Acceleration profile used for the trackball. The acceleration profile can be "
-"set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the trackball doesn’t "
-"support the configured profile, “default” will be used."
-msgstr ""
-"Profil zrychlení používaný pro trackball. Profil zrychlení může být nastaven "
-"buď na výchozí („default“), kdy se použije výchozí profil zrychlení, "
-"stejnoměrný („flat“), kdy se zrychluje konstantním faktorem odvozeným pro "
-"jednotlivá zařízení z nastavené rychlosti, nebo adaptivní („adaptive“), kdy "
-"se zrychlení přizpůsobuje podle pohybů. Pokud trackball nastavený profil "
-"nepodporuje, použije se výchozí."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:274
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:452
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2366,27 +2472,11 @@ msgstr ""
 "Rychlost ukazatele trackpoint. Platné hodnoty jsou v rozsahu [-1‥1] (od „bez "
 "zrychlení“ po „nejrychlejší“). Hodnota 0 je brána jako systémová výchozí."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:280
-msgid ""
-"Acceleration profile used for the pointing stick. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the pointing stick "
-"doesn’t support the configured profile, “default” will be used."
-msgstr ""
-"Profil zrychlení používaný pro trackpoint. Profil zrychlení může být "
-"nastaven buď na výchozí („default“), kdy se použije výchozí profil "
-"zrychlení, stejnoměrný („flat“), kdy se zrychluje konstantním faktorem "
-"odvozeným pro jednotlivá zařízení z nastavené rychlosti, nebo adaptivní "
-"(„adaptive“), kdy se zrychlení přizpůsobuje podle pohybů. Pokud "
-"tracktracpoint nastavený profil nepodporuje, použije se výchozí."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:507
 msgid "Scrolling method"
 msgstr "Metoda posouvání"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:285
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:508
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
@@ -2568,43 +2658,52 @@ msgstr ""
 "pohledem z boku."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
+msgid "Enable restart/shutdown"
+msgstr "Povolit restart/vypnutí"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr "Povolit činnosti vypnutí a restartu ze zamknuté obrazovky."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
 msgid "Activate when idle"
 msgstr "Aktivovat při nečinnosti"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
 "Nastavte na ZAPNUTO, aby se při nečinosti aktivoval šetřič obrazovky. "
 "ZAVRŽENO: Tento klíč byl zavržen a je ignorován. Pokud chcete aktivovat "
 "šetřič obrazovky, nastavte org.gnome.session.idle-delay na 0."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "Zamknout při aktivaci"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr ""
 "Nastavte na ZAPNUTO, pokud chcete zamknout obrazovku, když běží šetřič "
 "obrazovky."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "Čas do zamknutí"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr "Počet sekund od aktivace šetřiče obrazovky po zamknutí obrazovky."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "Zobrazovat celé jméno na zamknuté obrazovce"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
@@ -2613,11 +2712,11 @@ msgstr ""
 "to pouze zakrytí obrazovky, v dialogovém okně pro odemknutí je zobrazeno "
 "vždy."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Umožnit vložení klávesnice do okna"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
@@ -2627,11 +2726,11 @@ msgstr ""
 "odemknutí. V klíči „keyboard_command“ musí být nastaven příslušný příkaz. "
 "ZAVRŽENO: Tento klíč byl zavržen a je ignorován."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Příkaz vložené klávesnice"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
@@ -2643,11 +2742,11 @@ msgstr ""
 "měl implementovat zásuvné rozhraní XEMBED a na standardní výstup vypsat XID "
 "okna. ZAVRŽENO: Tento klíč byl zavržen a je ignorován."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Umožnit odhlášení"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
@@ -2657,11 +2756,11 @@ msgstr ""
 "možnost se odhlásit. Doba je definována klíčem „logout_delay“. ZAVRŽENO: "
 "Tento klíč byl zavržen a je ignorován."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "Čas do možnosti odhlášení"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
@@ -2673,11 +2772,11 @@ msgstr ""
 "„logout_enable“ nastaven na ZAPNUTO. ZAVRŽENO: Tento klíč byl zavržen a je "
 "ignorován."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "Odhlašovací příkaz"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
@@ -2689,11 +2788,11 @@ msgstr ""
 "efekt pouze pokud je klíč „logout_enable“ nastaven na ZAPNUTO. ZAVRŽENO: "
 "Tento klíč je zavržený a je ignorován."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "Umožnit přepnutí uživatele"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2701,17 +2800,64 @@ msgstr ""
 "Nastavením na ZAPNUTO nabídnete v dialogovém okně odemčení možnost se "
 "přepnout na jiný uživatelský účet."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "Umožnit zobrazit zprávu o stavu sezení"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
 "Umožnit zobrazit zprávu o stavu sezení, když je uzamknutá obrazovka. "
 "ZAVRŽENO: Tento klíč byl zavržen a je ignorován."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Povolit historii času stráveného u obrazovky"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Povolit základní funkci času stráveného u obrazovky, zaznamenávající údaje o "
+"využití pro zobrazení historie."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Povolit denní limit času stráveného u obrazovky"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Povolit stanovení limitu času stráveného uživatelem u obrazovky, jak je "
+"nastaveno v „daily-limit-seconds“."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Denní limit času stráveného u obrazovky"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr ""
+"Limit množství denního času stráveného u obrazovky, který má uživatel "
+"povolený, v sekundách."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Zšednout obrazovku po dosažení limitu"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Zda po dosažení limitu času stráveného u obrazovky uživatele zšednout "
+"obrazovku."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2788,6 +2934,18 @@ msgstr "Typ sezení"
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "Název sezení, které se má použít. Známá hodnota je „gnome“."
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Ukládání/obnovení sezení povoleno"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Pokud je zapnuto, spuštěné aplikace se při odhlášení uloží a při dalším "
+"přihlášení se obnoví."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -3786,6 +3944,54 @@ msgid ""
 msgstr ""
 "Port na počítači poskytujícím proxy a definovaném v klíči „/system/proxy/"
 "socks/host“."
+
+#~ msgid ""
+#~ "Acceleration profile used for connected touchpads. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile for each device, flat (“flat”), which accelerates by "
+#~ "a device specific constant factor derived from the configured pointer "
+#~ "speed, or adaptive (“adaptive”) which adapts the acceleration depending "
+#~ "on the mouse movement. If a touchpad doesn’t support the configured "
+#~ "profile, “default” will be used."
+#~ msgstr ""
+#~ "Profil zrychlení používaný pro připojené touchpady. Profil zrychlení může "
+#~ "být nastaven buď na výchozí („default“), kdy se použije výchozí profil "
+#~ "pro jednotlivá zařízení, stejnoměrný („flat“), kdy se zrychluje "
+#~ "konstantním faktorem odvozeným pro jednotlivá zařízení z nastavené "
+#~ "rychlosti ukazatele, nebo adaptivní („adaptive“), kdy se zrychlení "
+#~ "přizpůsobuje podle pohybů. Pokud touchpad nastavený profil nepodporuje, "
+#~ "použije se výchozí."
+
+#~ msgid ""
+#~ "Acceleration profile used for the trackball. The acceleration profile can "
+#~ "be set to either default (“default”) which uses the default acceleration "
+#~ "profile, flat (“flat”), which accelerates by a device specific constant "
+#~ "factor derived from the configured speed, or adaptive (“adaptive”) which "
+#~ "adapts the acceleration depending on the movement. If the trackball "
+#~ "doesn’t support the configured profile, “default” will be used."
+#~ msgstr ""
+#~ "Profil zrychlení používaný pro trackball. Profil zrychlení může být "
+#~ "nastaven buď na výchozí („default“), kdy se použije výchozí profil "
+#~ "zrychlení, stejnoměrný („flat“), kdy se zrychluje konstantním faktorem "
+#~ "odvozeným pro jednotlivá zařízení z nastavené rychlosti, nebo adaptivní "
+#~ "(„adaptive“), kdy se zrychlení přizpůsobuje podle pohybů. Pokud trackball "
+#~ "nastavený profil nepodporuje, použije se výchozí."
+
+#~ msgid ""
+#~ "Acceleration profile used for the pointing stick. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile, flat (“flat”), which accelerates by a device "
+#~ "specific constant factor derived from the configured speed, or adaptive "
+#~ "(“adaptive”) which adapts the acceleration depending on the movement. If "
+#~ "the pointing stick doesn’t support the configured profile, “default” will "
+#~ "be used."
+#~ msgstr ""
+#~ "Profil zrychlení používaný pro trackpoint. Profil zrychlení může být "
+#~ "nastaven buď na výchozí („default“), kdy se použije výchozí profil "
+#~ "zrychlení, stejnoměrný („flat“), kdy se zrychluje konstantním faktorem "
+#~ "odvozeným pro jednotlivá zařízení z nastavené rychlosti, nebo adaptivní "
+#~ "(„adaptive“), kdy se zrychlení přizpůsobuje podle pohybů. Pokud "
+#~ "tracktracpoint nastavený profil nepodporuje, použije se výchozí."
 
 #~ msgid "'12h'"
 #~ msgstr "'24h'"

@@ -1,24 +1,24 @@
 # Hungarian translation for gsettings-desktop-schemas.
-# Copyright (C) 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 Free Software Foundation, Inc.
+# Copyright (C) 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Free Software Foundation, Inc.
 # This file is distributed under the same license as the gsettings-desktop-schemas package.
 #
 # Gabor Kelemen <kelemeng at gnome dot hu>, 2012, 2016, 2017.
-# Balázs Úr <ur.balazs at fsf dot hu>, 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024.
+# Balázs Úr <ur.balazs at fsf dot hu>, 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026.
 # Balázs Meskó <mesko.balazs at fsf dot hu>, 2020, 2021, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas"
 "/issues/\n"
-"POT-Creation-Date: 2024-07-31 13:50+0000\n"
-"PO-Revision-Date: 2024-08-31 00:04+0200\n"
+"POT-Creation-Date: 2026-09-01 21:27+0000\n"
+"PO-Revision-Date: 2026-09-07 22:54+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.08.4\n"
+"X-Generator: Lokalize 25.12.3\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:6
@@ -86,6 +86,28 @@ msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
 msgstr ""
 "Használjon-e alakzatokat az állapot jelzésére a színek mellett vagy helyett."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Csökkentett mozgás"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "A csökkentett mozgás típusa."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:27
+msgid "Keyboard navigation focus timeout"
+msgstr "Billentyűzetnavigáció fókuszának időkorlátja"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:28
+msgid ""
+"How many seconds should the navigation focus remains visible when navigating "
+"with the keyboard. 0 means \"forever\", and a negative value means \"use the "
+"default toolkit value\"."
+msgstr ""
+"Hány másodpercig maradjon látható a navigációs fókusz billentyűzettel történő "
+"navigáláskor. A 0 azt jelenti, hogy „örökre”, míg a negatív érték azt jelenti,"
+" hogy „az alapértelmezett eszközkészlet-érték használata”."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -732,12 +754,12 @@ msgstr ""
 "egyébként tartalmaznak a kategóriák."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Kép beállításai"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
@@ -749,13 +771,13 @@ msgstr ""
 "(nagyítás), „spanned” (kiterjesztett)."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "Kép URI"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
@@ -768,46 +790,46 @@ msgid "Picture URI (dark)"
 msgstr "Kép URI (sötét)"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "Kép átlátszatlansága"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "A háttérkép rajzolásához használandó átlátszatlanság."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "Elsődleges szín"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr ""
 "Színátmenet rajzolásánál a bal vagy a felső szín, vagy az egyszínű háttér "
 "színe."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "Másodlagos szín"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
 "Színátmenet rajzolásánál a jobb vagy az alsó szín, egyszínű háttér esetén "
 "nem használt."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "Színárnyalat típusa"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
@@ -830,13 +852,11 @@ msgstr "A jelenleg engedélyezett szünetek listája"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:22
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:87
-#| msgid "Timeout between click repeats"
 msgid "Time between breaks"
 msgstr "Szünetek közötti idő"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:23
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:88
-#| msgid "Delay between repeats in milliseconds."
 msgid "The time between rest breaks, in seconds."
 msgstr "A pihenőszünetek közötti idő másodpercben."
 
@@ -861,8 +881,8 @@ msgid ""
 "The amount to delay taking the break by, if the user requests a delay, in "
 "seconds."
 msgstr ""
-"A szünet késleltetésének mértéke másodpercben, ha a felhasználó késleltetést"
-" kér."
+"A szünet késleltetésének mértéke másodpercben, ha a felhasználó késleltetést "
+"kér."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:43
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:108
@@ -931,8 +951,8 @@ msgstr "Igaz, hogy értesítést küldjön, ha egy szünet lejárt."
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:145
 msgid "True to show a prominent countdown shortly before a break is due."
 msgstr ""
-"Igaz, hogy egy jól látható visszaszámlálót jelenítsen meg röviddel a szünet"
-" esedékessége előtt."
+"Igaz, hogy egy jól látható visszaszámlálót jelenítsen meg röviddel a szünet "
+"esedékessége előtt."
 
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:6
 msgid "Show the week date in the calendar"
@@ -941,6 +961,22 @@ msgstr "Hetek számának megjelenítése a naptárban"
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
 msgid "If true, display the ISO week date in the calendar."
 msgstr "Ha igazra van állítva, a naptárban megjelenik az ISO hétszám."
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "A hét első napja"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"A hét első napja. Az érvényes értékek: „default” (alapértelmezett), „monday” "
+"(hétfő), „tuesday” (kedd), „wednesday” (szerda), „thursday” (csütörtök), "
+"„friday” (péntek), „saturday” (szombat), „sunday” (vasárnap). A „default” "
+"(alapértelmezett) a rendszer területi beállításaira való tartalékként "
+"működik."
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
@@ -1581,31 +1617,28 @@ msgid ""
 "account. Possible values are: \"manual\" for respecting the low-level "
 "settings, or \"automatic\" for letting the toolkit make its own decisions."
 msgstr ""
-"Preferencia annak jelzésére, hogy a betűkészlet megjelenítésének az alacsony"
-" szintű „font-hinting”, „font-antialiasing” és „font-rgba-order”"
-" beállításokat kell-e követnie, vagy figyelembe kell-e vennie az olyan"
-" környezeti tényezőket, mint a képernyő felbontása és méretezése. A"
-" lehetséges értékek: „manual” (kézi) az alacsony szintű beállítások"
-" figyelembe vételéhez, vagy „automatic” (automatikus) az eszközkészlet saját"
-" döntéseire bízva."
+"Preferencia annak jelzésére, hogy a betűkészlet megjelenítésének az alacsony "
+"szintű „font-hinting”, „font-antialiasing” és „font-rgba-order” "
+"beállításokat kell-e követnie, vagy figyelembe kell-e vennie az olyan "
+"környezeti tényezőket, mint a képernyő felbontása és méretezése. A "
+"lehetséges értékek: „manual” (kézi) az alacsony szintű beállítások "
+"figyelembe vételéhez, vagy „automatic” (automatikus) az eszközkészlet saját "
+"döntéseire bízva."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:316
 msgid "Accent color"
 msgstr "Kiemelőszín"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:317
-#| msgid ""
-#| "The preferred color scheme for the user interface. Valid values are "
-#| "“default”, “prefer-dark”, “prefer-light”."
 msgid ""
 "The preferred accent color for the user interface. Valid values are "
 "\"blue\", \"teal\", \"green\", \"yellow\", \"orange\", \"red\", \"pink\", "
 "\"purple\", \"slate\"."
 msgstr ""
-"A felhasználói felület előnyben részesített kiemelőszíne. Az érvényes"
-" értékek: „blue” (kék), „teal” (kékeszöld), „green” (zöld), „yellow” (sárga),"
-" „orange” (narancssárga), „red” (piros), „pink” (rózsaszín), „purple” (lila),"
-" „slate” (palaszürke)."
+"A felhasználói felület előnyben részesített kiemelőszíne. Az érvényes "
+"értékek: „blue” (kék), „teal” (kékeszöld), „green” (zöld), „yellow” (sárga), "
+"„orange” (narancssárga), „red” (piros), „pink” (rózsaszín), „purple” (lila), "
+"„slate” (palaszürke)."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:6
 msgid "Disable command line"
@@ -1664,18 +1697,19 @@ msgstr "Felhasználóváltás letiltása"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
-"A felhasználó ne válthasson más fiókra, miközben saját munkamenete aktív."
+"A felhasználó megakadályozása egy másik fiókra váltásban, amíg a munkamenet "
+"aktív."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:47
 msgid "Disable lock screen"
 msgstr "Képernyő zárolásának letiltása"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
-msgstr "A felhasználó nem zárolhatja a képernyőjét."
+msgid "Prevent the user from locking their screen."
+msgstr "A felhasználó megakadályozása a képernyője zárolásában."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
 msgid "Disable URL and MIME type handlers"
@@ -1908,10 +1942,25 @@ msgstr ""
 "látható a zárolt képernyőn."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
+#| msgid "Touchpad enabled"
+msgid "Touchpad scroll speed"
+msgstr "Érintőtábla görgetési sebessége"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"Beállítja az érintőtáblán ujjal történő görgetés során előállított görgetési k"
+"ülönbséget. Az 1,0-nál kisebb értékek lassabbá teszik a görgetést, az 1,0-nál "
+"nagyobb értékek gyorsabbá teszik a görgetést."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
 msgid "Whether edge scrolling is enabled"
 msgstr "Engedélyezve van-e a széleken történő görgetés"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
@@ -1919,11 +1968,11 @@ msgstr ""
 "Ha engedélyezve van, akkor a széleken történő görgetést támogató "
 "érintőtábláknál engedélyezve lesz az a funkció."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
 msgstr "Engedélyezett-e a kétujjas görgetés"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
@@ -1931,32 +1980,46 @@ msgstr ""
 "Ha engedélyezve van, akkor a kétujjas görgetést támogató érintőtábláknál "
 "engedélyezve lesz az a funkció."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
 msgstr "Letiltsa-e az érintőtáblát gépelés közben"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr ""
 "Ha engedélyezve van, akkor az érintőtáblák letiltásra kerülnek a "
 "billentyűzeten gépelés közben."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr ""
+"Időkorlát ezredmásodpercben, amíg az érintőtábla engedélyezésre kerül "
+"gépelés után"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Az érintőtáblák le lesznek tiltva ennyi ezredmásodpercig a billentyűzeten "
+"történő gépelés után."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
 msgstr "Egérkattintások engedélyezése az érintőtáblán"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
 "Állítsa IGAZRA, hogy egérkattintásokat küldhessen az érintőtáblára "
 "koppintással."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
 msgstr "Koppintás gombokra történő leképezése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
@@ -1966,11 +2029,11 @@ msgstr ""
 "Az alapértelmezett az 1, 2 és 3 ujjas koppintás a bal, jobb és középső "
 "gombra („lmr”) történő leképezésre."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
 msgstr "„Koppintás és húzás” engedélyezése az érintőtáblán"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
@@ -1978,11 +2041,11 @@ msgstr ""
 "Állítsa IGAZRA, hogy koppintással és az ujj azonnali mozgatásával húzást "
 "kezdeményezhessen az érintőtáblán."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
 msgstr "„Koppintás és húzás” zárolásának engedélyezése az érintőtáblán"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
@@ -1991,19 +2054,19 @@ msgstr ""
 "a húzási folyamatot, ha felemeli az érintőtábláról az ujját és a koppintás "
 "és húzás engedélyezett."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "Érintőtábla engedélyezve"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "Meghatározza azt a helyzetet, amikor az érintőtábla engedélyezve van."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "Érintőtábla gombjának elhelyezkedése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -2012,38 +2075,91 @@ msgstr ""
 "jobbkezeshez a „right” értékkel. A „mouse” esetén az egérbeállításokat "
 "követi."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:279
-msgid "Acceleration profile"
-msgstr "Gyorsítási profil"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:394
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:457
+#| msgid "Acceleration profile"
+msgid "Pointer acceleration profile"
+msgstr "Mutató gyorsítási profilja"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:395
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:458
+#| msgid ""
+#| "Acceleration profile used for connected mice. The acceleration profile "
+#| "can be set to either default (“default”) which uses the default "
+#| "acceleration profile for each device, flat (“flat”), which accelerates by "
+#| "a device specific constant factor derived from the configured pointer "
+#| "speed, or adaptive (“adaptive”) which adapts the acceleration depending "
+#| "on the mouse movement. If a mouse doesn’t support the configured profile, "
+#| "“default” will be used."
 msgid ""
-"Acceleration profile used for connected touchpads. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a touchpad doesn’t support the configured profile, “default” "
-"will be used."
+"Acceleration profile used for the connected devices of this type's pointers. "
+"The pointer acceleration profile can be set to either: - default (“default”) "
+"which uses the default acceleration profile for each device. - flat "
+"(“flat”), which accelerates by a device specific constant factor derived "
+"from the configured pointer speed. - adaptive (“adaptive”) which adapts the "
+"acceleration depending on the mouse movement. - custom (\"custom\") which "
+"accelerates by a provided acceleration curve defined with `pointer-step` and "
+"`pointer-speeds` in `custom-accel-config`. If a device doesn’t support the "
+"configured profile, “default” will be used."
 msgstr ""
-"Csatlakoztatott érintőtábláknál használt gyorsítási profil. A gyorsítási "
-"profil beállítható alapértelmezettre („default”), amely az alapértelmezett "
-"gyorsítási profilt használja az egyes eszközöknél, simára („flat”), amely a "
-"beállított mutatósebességből származtatott, az eszközre jellemző állandó "
-"tényezővel gyorsít, vagy alkalmazkodóra („adaptive”), amely hozzáilleszti a "
-"gyorsítást az egér mozgásától függően. Ha egy érintőtábla nem támogatja a "
-"beállított profilt, akkor a „default” lesz használva."
+"Ezen típus mutatóinak csatlakoztatott eszközeinél használt gyorsítási profil. "
+"A mutató gyorsítási profilja beállítható alapértelmezettre („default”), amely "
+"az alapértelmezett gyorsítási profilt használja az egyes eszközöknél, simára ("
+"„flat”), amely a beállított mutatósebességből származtatott, az eszközre jelle"
+"mző állandó tényezővel gyorsít, alkalmazkodóra („adaptive”), amely hozzáillesz"
+"ti a gyorsítást az egér mozgásától függően, vagy egyénire („custom”), amely a "
+"„custom-accel-config” beállításban lévő „pointer-step” és „pointer-speeds” ért"
+"ékével meghatározott gyorsítási görbe által megadottan gyorsít. Ha egy eszköz "
+"nem támogatja a beállított profilt, akkor a „default” lesz használva."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:419
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:482
+#| msgid "Automatic proxy configuration URL"
+msgid "Custom acceleration configuration"
+msgstr "Egyéni gyorsítási beállítás"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:420
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:483
+msgid ""
+"A dictionary storing custom device acceleration settings. Currently, valid "
+"entries are as follows: - `pointer-step` (d): The increment of an \"x axis\" "
+"of the pointer acceleration curve, the \"input\" pointer speed, in device "
+"units per millisecond. - `pointer-speeds` (ad): Every increment (N) of "
+"`pointer-step`, the Nth value is selected from this array as that point on "
+"the \"y axis\" of the pointer acceleration curve, the \"output\" pointer "
+"speed in device units per ms. Where input pointer speed doesn't lie on any "
+"single point in `pointer-step` and `pointer-speeds`, a linear interpolation "
+"of the two closest points will be calculated. Additional details can be "
+"found in libinput documentation (\"The custom acceleration profile\"). More "
+"entries may be added later."
+msgstr ""
+"Egyéni eszközgyorsítási beállításokat tároló szótár. Jelenleg az érvényes beje"
+"gyzések a következők:  - `pointer-step` (d): a mutató gyorsítási görbéje „X-te"
+"ngelyének” növekménye, a „bemeneti” mutató sebessége eszközmértékegység per ez"
+"redmásodpercben. - `pointer-speeds` (ad): a `pointer-step` minden növekménye ("
+"N), az N. érték a mutató gyorsítási görbéjének „Y-tengelyén” lévő pontként ker"
+"ül kiválasztásra ebből a tömbből, a „kimeneti” mutató sebessége eszközmértékeg"
+"ység per ezredmásodpercben. Ahol a bemeneti mutató sebessége nem esik egyetlen"
+" pontra sem a `pointer-step` és a `pointer-speeds` értékeiben, akkor a két leg"
+"közelebbi pont lineáris interpolációja kerül kiszámításra. További részletek a"
+" libinput dokumentációjában találhatók („Az egyéni gyorsulási profil” című rés"
+"zben). Később további bejegyzések is hozzáadódhatnak."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:124
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:451
 msgid "Pointer speed"
 msgstr "Mutató sebessége"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:125
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2052,22 +2168,22 @@ msgstr ""
 "tartományban vannak (a „gyorsítatlantól” a „gyorsig”). A rendszer "
 "alapértelmezett értéke 0."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
 msgid "Natural scrolling"
 msgstr "Természetes görgetés"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
 "Állítsa IGAZRA a természetes (fordított) görgetés engedélyezéséhez az "
 "érintőtábláknál."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid "Click method"
 msgstr "Kattintási módszer"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
@@ -2077,15 +2193,15 @@ msgstr ""
 "adott területen keresztül („areas”), ujjak száma („fingers”), vagy hagyja a "
 "hardver alapértelmezettjén („default”)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:444
 msgid "Emulate middle click"
 msgstr "Középső kattintás utánzása"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:445
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
@@ -2093,35 +2209,35 @@ msgstr ""
 "Állítsa ezt IGAZ értékre a középső kattintás engedélyezéséhez az egyszerre "
 "történő bal és jobb kattintáskor."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Keyboard repeat"
 msgstr "Billentyűzetismétlés"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "Állítsa IGAZRA a billentyűzetismétlés engedélyezéséhez."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Key Repeat Interval"
 msgstr "Billentyűismétlés időköze"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Delay between repeats in milliseconds."
 msgstr "Az ismétlések közti késleltetés ezredmásodpercben."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:157
 msgid "Initial Key Repeat Delay"
 msgstr "Kezdeti billentyűismétlés késleltetése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Kezdeti billentyűismétlés késleltetése ezredmásodpercben."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:162
 msgid "Remember NumLock state"
 msgstr "NumLock állapotának megjegyzése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
@@ -2129,23 +2245,23 @@ msgstr ""
 "Ha igazra van állítva, akkor a GNOME megjegyzi a NumLock LED állapotát a "
 "munkamenetek között."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:167
 msgid "NumLock state"
 msgstr "NumLock állapota"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
 msgid "The remembered state of the NumLock LED."
 msgstr "A NumLock LED megjegyzett állapota."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Mouse button orientation"
 msgstr "Egérgomb elhelyezkedése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "A bal és jobb egérgombok felcserélése balkezes egerekhez."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2154,51 +2270,54 @@ msgstr ""
 "tartományban vannak (a „gyorsítatlantól” a „gyorsig”). A rendszer "
 "alapértelmezett értéke 0."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr ""
 "Állítsa IGAZRA a természetes (fordított) görgetés engedélyezéséhez az "
 "egereknél."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
-msgid ""
-"Acceleration profile used for connected mice. The acceleration profile can "
-"be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a mouse doesn’t support the configured profile, “default” will "
-"be used."
-msgstr ""
-"Csatlakoztatott egereknél használt gyorsítási profil. A gyorsítási profil "
-"beállítható alapértelmezettre („default”), amely az alapértelmezett "
-"gyorsítási profilt használja az egyes eszközöknél, simára („flat”), amely a "
-"beállított mutatósebességből származtatott, az eszközre jellemző állandó "
-"tényezővel gyorsít, vagy alkalmazkodóra („adaptive”), amely hozzáilleszti a "
-"gyorsítást az egér mozgásától függően. Ha egy egér nem támogatja a "
-"beállított profilt, akkor a „default” lesz használva."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
 msgid "Double click time"
 msgstr "Dupla kattintás ideje"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
 msgid "Length of a double click in milliseconds."
 msgstr "A dupla kattintás hossza ezredmásodpercben."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
 msgid "Drag threshold"
 msgstr "Húzási küszöb"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:251
 msgid "Distance before a drag is started."
 msgstr "Távolság a húzás elindítása előtt."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:385
+msgid "Mouse wheel emulation button. 0 to disable the feature."
+msgstr "Egérgörgő emulációs gomb. 0 értékkel letiltható a funkció."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:389
+msgid "Mouse wheel emulation button lock"
+msgstr "Egérgörgő emulációs gomb zárolása"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:390
+msgid ""
+"Set this to TRUE to enable button locking for the wheel emulation button. If "
+"enabled, the first click of the button enables scrolling, the second click "
+"disables scrolling again."
+msgstr ""
+"Állítsa IGAZ értékre, hogy engedélyezze az egérgörgő emulációs gomb "
+"zárolását. Ha engedélyezve van, akkor az első gombkattintás engedélyezi a "
+"görgetést, a második kattintás újra letiltja."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
 msgid "Drawing tablet mapping"
 msgstr "Rajzoló táblagép leképezése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:268
 msgid ""
 "EDID information of the output the tablet is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2208,19 +2327,19 @@ msgstr ""
 "termék, sorozatszám] formátumban kell lennie. A [\"\",\"\",\"\"] megbízik az "
 "automatikus leképzésben."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
 msgid "Tablet mapping"
 msgstr "Táblagép leképezése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
 msgid "How input affects the pointer on the screen"
 msgstr "Hogyan befolyásolja a bemenet a mutatót a képernyőn"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
 msgid "Tablet area"
 msgstr "Táblagép területe"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
 msgid ""
 "Dead area padding around the active area, in percentages. Respectively "
 "applied to left,right,top and bottom sides."
@@ -2228,11 +2347,11 @@ msgstr ""
 "Az aktív területet körbevevő halott terület százalékban megadva. Rendre a "
 "bal, jobb, fenti és lenti oldalakra alkalmazva."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
 msgid "Tablet aspect ratio"
 msgstr "Táblagép méretaránya"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
 msgid ""
 "Enable this to restrict the tablet area to match the aspect ratio of the "
 "output."
@@ -2240,72 +2359,105 @@ msgstr ""
 "Ha engedélyezett, a táblagép területe le lesz korlátozva, hogy megegyezzen a "
 "kimenet méretarányával."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
 msgid "Tablet left-handed mode"
 msgstr "Táblagép balkezes módja"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
 msgid ""
 "Enable this to allow physically rotating the tablet for left-handed setups"
 msgstr ""
 "Ha engedélyezett, akkor lehetővé teszi a táblagép fizikai elforgatását a "
 "balkezes beállításokhoz"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
 msgid "Stylus pressure curve"
 msgstr "Íróvessző nyomásgörbéje"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
 msgstr ""
-"Állítsa ezt az íróvesszőre alkalmazott nyomásgörbe x1, y1 és x2, y2"
-" koordinátáira."
+"Állítsa ezt az íróvesszőre alkalmazott nyomásgörbe x1, y1 és x2, y2 "
+"koordinátáira."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
-#| msgid "Stylus pressure curve"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:299
 msgid "Stylus pressure range"
 msgstr "Íróvessző nyomástartománya"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:310
 msgid ""
 "Set this to the percentage of the physical pressure range that should map to "
 "the logical range."
 msgstr ""
-"Állítsa ezt a fizikai nyomástartomány azon százalékos értékére, amelyet a"
-" logikai tartományra kell leképezni."
+"Állítsa ezt a fizikai nyomástartomány azon százalékos értékére, amelyet a "
+"logikai tartományra kell leképezni."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:304
 msgid "Eraser pressure curve"
 msgstr "Törlő nyomásgörbéje"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
 msgstr ""
 "Állítsa ezt a törlőre alkalmazott nyomásgörbe x1, y1 és x2, y2 koordinátáira."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
-#| msgid "Eraser pressure curve"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:309
 msgid "Eraser pressure range"
 msgstr "Törlő nyomástartománya"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:314
+msgid "Eraser button mode"
+msgstr "Törlő gomb módja"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:315
+msgid "Set this to change the behavior of the eraser button."
+msgstr "Állítsa ezt be a törlő gomb viselkedésének megváltoztatásához."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
+msgid "Eraser button action"
+msgstr "Törlő gomb művelete"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:320
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr ""
+"Állítsa ezt be arra a gombműveletre, amely akkor aktiválódik, ha a törlő "
+"gomb „gomb” módban van."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "A törlő gomb billentyűkombinációja, ha „gomb” módban van"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:325
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:345
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:350
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:355
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:367
+msgid ""
+"The keyboard shortcut generated when the button is pressed for custom "
+"actions."
+msgstr ""
+"Az egyéni műveletek gombjának megnyomásakor előállított billentyűkombináció."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:329
 msgid "Button action"
 msgstr "Gomb művelete"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:330
 msgid "Stylus button action, this button is located along the pen handle."
 msgstr ""
 "Az íróvessző gombjának művelete. Ez a gomb a toll fogantyúja mentén "
 "található."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:334
 msgid "Secondary button action"
 msgstr "Másodlagos gomb művelete"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:335
 msgid ""
 "Secondary stylus button action, this button is located along the pen handle "
 "on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
@@ -2316,11 +2468,11 @@ msgstr ""
 "íróvesszőknek (például Airbrush Pen vagy Inking Pen) csak egyetlen gombja "
 "van, ez a beállítás hatástalan azoknál."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:339
 msgid "Tertiary button action"
 msgstr "Harmadlagos gomb művelete"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:340
 msgid ""
 "Tertiary stylus button action, this button is located along the pen handle "
 "on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
@@ -2330,48 +2482,35 @@ msgstr ""
 "mentén található néhány íróvesszőn, mint például a 3D Pen. Más íróvesszőknek "
 "(például Grip Pen) csak két gombja van, ez a beállítás hatástalan azoknál."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
-#| msgid "Key combination for the custom action"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:344
 msgid "Key combination for the primary button"
 msgstr "Az elsődleges gomb billentyűkombinációja"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:238
-msgid ""
-"The keyboard shortcut generated when the button is pressed for custom "
-"actions."
-msgstr ""
-"Az egyéni műveletek gombjának megnyomásakor előállított billentyűkombináció."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
-#| msgid "Key combination for the custom action"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:349
 msgid "Key combination for the secondary button"
 msgstr "A másodlagos gomb billentyűkombinációja"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
-#| msgid "Key combination for the custom action"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:354
 msgid "Key combination for the tertiary button"
 msgstr "A harmadlagos gomb billentyűkombinációja"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:361
 msgid "Pad button action type"
 msgstr "Tábla gombjának művelettípusa"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:233
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:362
 msgid "The type of action triggered by the button being pressed."
 msgstr "A gomb lenyomása által kiváltott művelet."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:366
 msgid "Key combination for the custom action"
 msgstr "Az egyéni művelet billentyűkombinációja"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:373
 msgid "Touchscreen output mapping"
 msgstr "Érintőképernyő kimenet leképezése"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:374
 msgid ""
 "EDID information of the output the touchscreen is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2381,42 +2520,11 @@ msgstr ""
 "[szállító, termék, sorozatszám] formátumban kell lennie. A [\"\",\"\",\"\"] "
 "megbízik az automatikus leképzésben."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:252
-msgid "Mouse wheel emulation button. 0 to disable the feature."
-msgstr "Egérgörgő emulációs gomb. 0 értékkel letiltható a funkció."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:378
+msgid "Whether the tablet’s orientation is locked, or rotated automatically."
+msgstr "A táblagép tájolása zárolt-e vagy automatikusan elforgatott."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
-msgid "Mouse wheel emulation button lock"
-msgstr "Egérgörgő emulációs gomb zárolása"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:257
-msgid ""
-"Set this to TRUE to enable button locking for the wheel emulation button. If "
-"enabled, the first click of the button enables scrolling, the second click "
-"disables scrolling again."
-msgstr ""
-"Állítsa IGAZ értékre, hogy engedélyezze az egérgörgő emulációs gomb "
-"zárolását. Ha engedélyezve van, akkor az első gombkattintás engedélyezi a "
-"görgetést, a második kattintás újra letiltja."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:262
-msgid ""
-"Acceleration profile used for the trackball. The acceleration profile can be "
-"set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the trackball doesn’t "
-"support the configured profile, “default” will be used."
-msgstr ""
-"A hanyattegérnél használt gyorsítási profil. A gyorsítási profil beállítható "
-"alapértelmezettre („default”), amely az alapértelmezett gyorsítási profilt "
-"használja, simára („flat”), amely a beállított sebességből származtatott, az "
-"eszközre jellemző állandó tényezővel gyorsít, vagy alkalmazkodóra "
-"(„adaptive”), amely hozzáilleszti a gyorsítást a mozgástól függően. Ha a "
-"hanyattegér nem támogatja a beállított profilt, akkor a „default” lesz "
-"használva."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:274
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:452
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2425,28 +2533,11 @@ msgstr ""
 "tartományban vannak (a „gyorsítatlantól” a „gyorsig”). A rendszer "
 "alapértelmezett értéke 0."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:280
-msgid ""
-"Acceleration profile used for the pointing stick. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the pointing stick "
-"doesn’t support the configured profile, “default” will be used."
-msgstr ""
-"A mutatópálcánál használt gyorsítási profil. A gyorsítási profil beállítható "
-"alapértelmezettre („default”), amely az alapértelmezett gyorsítási profilt "
-"használja, simára („flat”), amely a beállított sebességből származtatott, az "
-"eszközre jellemző állandó tényezővel gyorsít, vagy alkalmazkodóra "
-"(„adaptive”), amely hozzáilleszti a gyorsítást a mozgástól függően. Ha a "
-"mutatópálca nem támogatja a beállított profilt, akkor a „default” lesz "
-"használva."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:507
 msgid "Scrolling method"
 msgstr "Görgetési módszer"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:285
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:508
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
@@ -2631,43 +2722,54 @@ msgstr ""
 "lesznek takarva az oldalnézet elől."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
+msgid "Enable restart/shutdown"
+msgstr "Újraindítás és leállítás engedélyezése"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr ""
+"Lehetővé teszi a leállítási és újraindítási műveleteket a zárolt képernyőről."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
 msgid "Activate when idle"
 msgstr "Aktiválás üresjáratban"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
 "Állítsa ezt IGAZRA a képernyővédő aktiválásához a munkamenet üresjáratában. "
-"ELAVULT: Ez a kulcs elavult és mellőzött. Állítsa az org.gnome.desktop."
-"session idle-delay értékét 0-ra, ha nem szeretné aktiválni a képernyővédőt."
+"ELAVULT: Ez a kulcs elavult és mellőzött. Állítsa az "
+"org.gnome.desktop.session idle-delay értékét 0-ra, ha nem szeretné aktiválni "
+"a képernyővédőt."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "Zárolás aktiváláskor"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr ""
 "Állítsa ezt igazra a képernyő zárolásához a képernyővédő aktiválásakor."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "A zárolásig eltelő idő"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr ""
 "A képernyővédő aktiválásától a képernyő zárolásáig eltelő másodpercek száma."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "Teljes név megjelenítése a zárolt képernyőn"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
@@ -2676,11 +2778,11 @@ msgstr ""
 "csak a képernyőpajzsot érinti, a név mindig megjelenik a feloldási "
 "párbeszédablakban."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Billentyűzet beágyazásának engedélyezése az ablakba"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
@@ -2690,11 +2792,11 @@ msgstr ""
 "kísérletkor. A „keyboard_command” kulcsot be kell állítani a megfelelő "
 "parancsra. ELAVULT: Ez a kulcs elavult és mellőzött."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Beágyazott billentyűzet parancs"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
@@ -2707,11 +2809,11 @@ msgstr ""
 "előállítania a szabványos kimenetre. ELAVULT: Ez a kulcs elavult és "
 "mellőzött."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Kijelentkezés engedélyezése"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
@@ -2721,11 +2823,11 @@ msgstr ""
 "tegye lehetővé a kijelentkezést. A késleltetés a „logout_delay” kulcsban "
 "adható meg. ELAVULT: Ez a kulcs elavult és mellőzött."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "A kijelentkezési lehetőség megjelenéséig eltelő idő"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
@@ -2737,11 +2839,11 @@ msgstr ""
 "csak akkor hatásos, ha a „logout_enable” kulcs értéke igaz. ELAVULT: Ez a "
 "kulcs elavult és mellőzött."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "Kijelentkezési parancs"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
@@ -2753,11 +2855,11 @@ msgstr ""
 "kulcs csak akkor hatásos, ha a „logout_enable” kulcs értéke igaz. ELAVULT: "
 "Ez a kulcs elavult és mellőzött."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "Felhasználóváltás engedélyezése"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2765,17 +2867,64 @@ msgstr ""
 "Állítsa ezt igazra, ha a zárolás feloldása párbeszédablak felajánlja a "
 "felhasználóváltás lehetőségét."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "A munkamenet állapotüzenete megjeleníthető"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
 "A munkamenet állapotüzenete megjeleníthető, ha a képernyő zárolva van. "
 "ELAVULT: Ez a kulcs elavult és mellőzött."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Képernyőidő előzményeinek engedélyezése"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Az alapvető képernyőidő-funkciók engedélyezése, a használati adatok "
+"rögzítése az előzmények megtekintéséhez."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Napi képernyőidő-korlát engedélyezése"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Képernyőidő-korlát előírásának engedélyezése a felhasználó számára, a „daily-"
+"limit-seconds” kulcsban beállítottak szerint."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Napi képernyőidő-korlát"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr ""
+"A felhasználó számára engedélyezett napi képernyőidő hosszának korlátja "
+"másodpercben."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Szürkeárnyalatossá tétel, ha a korlát elérve"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Legyen-e szürkeárnyalatos a képernyő, ha a felhasználó elérte a képernyőidő-"
+"korlátot."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2857,6 +3006,18 @@ msgstr "Munkamenettípus"
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "A használandó munkamenet neve. Az ismert érték a „gnome”."
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Munkamenet mentése és helyreállítása engedélyezve"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Ha igaz, akkor a futó alkalmazások el lesznek mentve a kijelentkezéskor, és "
+"helyreállításra kerülnek a következő bejelentkezéskor."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -3855,4 +4016,3 @@ msgid ""
 "The port on the machine defined by “/system/proxy/socks/host” that you proxy "
 "through."
 msgstr "A „/system/proxy/socks/host” kulcsban proxyként megadott gép portja."
-

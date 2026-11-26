@@ -1,20 +1,135 @@
-gsettings-desktop-schemas (48.Policorp-4) stable; urgency=medium
+gsettings-desktop-schemas (51.0-2) unstable; urgency=medium
 
-  * Alterado wallpapers padrao
+  [ Jeremy Bícha ]
+  * New upstream release
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Thu, 21 May 2026 12:05:10 +0000
+  [ Daniel van Vugt ]
+  * gsettings-desktop-schemas.install: Drop GConf files removed in 51.rc
 
-gsettings-desktop-schemas (48.Policorp-3) stable; urgency=medium
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sun, 13 Sep 2026 23:27:59 +0200
 
-  * Habilitado risize-with-right-button
+gsettings-desktop-schemas (51~beta-1) unstable; urgency=medium
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Wed, 26 Mar 2025 11:08:34 +0000
+  * New upstream release
+  * Remove obsolete Breaks
+  * Update debhelper compat to 14
 
-gsettings-desktop-schemas (48.Policorp-2) stable; urgency=medium
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Mon, 03 Aug 2026 12:44:27 +0200
 
-  * Fix to gnome 48 in Policorp
+gsettings-desktop-schemas (50.1-2) unstable; urgency=medium
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Tue, 11 Mar 2025 11:50:20 +0000
+  * Team upload
+  * Upload to unstable
+    - Please see debian/NEWS or the 50.0-1, 50.1-1 changelog entries
+      regarding upstream changes to middle-click paste behaviour
+  * Run settings migration on upgrade from versions < 50.0, not < 50.1.
+    This will avoid a double migration after this change gets merged
+    into Ubuntu.
+
+ -- Simon McVittie <smcv@debian.org>  Sat, 23 May 2026 14:58:52 +0100
+
+gsettings-desktop-schemas (50.1-1) experimental; urgency=medium
+
+  * Team upload
+  * New upstream release
+    - Translation updates
+  * Add user session migration for gtk-enable-primary-paste.
+    Instead of unconditionally changing the default during upgrades,
+    we can create a flag file indicating that the system was upgraded
+    from GNOME 49 or older, and use that to arrange for migration to be
+    carried out on upgraded systems but not on new installations.
+    This change made the debian/NEWS from 50.0-1 misleading, so replace
+    it with a new NEWS entry for this version.
+    Implementation based on a similar migration done in Ubuntu, but using
+    the maintainer scripts to distinguish between upgrades and new
+    installations, instead of using information recorded by the Ubuntu
+    installer.
+    Thanks to Alessandro Astone (Closes: #1132612) (LP: #2145179)
+  * d/watch: Switch to v5 format
+  * Standards-Version: 4.7.4 (no changes required)
+
+ -- Simon McVittie <smcv@debian.org>  Tue, 21 Apr 2026 16:06:03 +0100
+
+gsettings-desktop-schemas (50.0-1) experimental; urgency=medium
+
+  * Team upload
+  * New upstream release
+    - Since 50~beta upstream, middle click paste (primary selection paste)
+      in GTK is disabled by default. Please see NEWS.Debian.gz for details.
+    - d/p/schemas-update-the-deprecated-terminal-exec-arg-key-for-x.patch:
+      Drop patch, applied upstream
+    - Translation updates
+  * d/NEWS: Add a NEWS entry for the removal of middle click paste by default
+
+ -- Simon McVittie <smcv@debian.org>  Sun, 15 Mar 2026 12:21:57 +0000
+
+gsettings-desktop-schemas (50~alpha-1) unstable; urgency=medium
+
+  * New upstream release
+  * Add patch to fix default terminal exec-arg
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Mon, 05 Jan 2026 09:18:09 -0500
+
+gsettings-desktop-schemas (49.1-3) unstable; urgency=medium
+
+  * gsettings-override: Stop overriding terminal exec
+  * Bump Standards Version to 4.7.3
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Wed, 24 Dec 2025 08:54:07 -0500
+
+gsettings-desktop-schemas (49.1-2) unstable; urgency=medium
+
+  * gsettings-override: Stop overriding default font from Adwaita to Cantarell
+    but keep the Adwaita Mono to Monospace override
+  * gsettings-override: Remove obsolete panel-main-menu keyboard shortcut
+    override
+  * Remove unnecessary Priority: optional field
+
+ -- Jeremy Bícha <jbicha@debian.org>  Wed, 17 Dec 2025 17:12:28 -0500
+
+gsettings-desktop-schemas (49.1-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Mon, 13 Oct 2025 18:33:50 -0400
+
+gsettings-desktop-schemas (49.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Opt into Salsa CI
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sun, 14 Sep 2025 08:10:13 -0400
+
+gsettings-desktop-schemas (49~rc-1) unstable; urgency=medium
+
+  * New upstream release
+  * Remove obsolete Rules-Requires-Root field
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Mon, 01 Sep 2025 12:53:35 -0400
+
+gsettings-desktop-schemas (49~beta-1) unstable; urgency=medium
+
+  [ Jeremy Bícha ]
+  * New upstream release
+
+  [ Simon McVittie ]
+  * Build-depend on gobject-introspection instead of libgirepository1.0-dev
+  * Version a Breaks to stop Lintian warning about it
+  * Standards-Version: 4.7.2 (no changes required)
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Sat, 16 Aug 2025 10:33:07 -0400
+
+gsettings-desktop-schemas (48.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Mon, 17 Mar 2025 09:50:12 -0400
+
+gsettings-desktop-schemas (48~rc-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Alessandro Astone <alessandro.astone@canonical.com>  Thu, 13 Mar 2025 12:26:58 +0100
 
 gsettings-desktop-schemas (48~beta-1) unstable; urgency=medium
 

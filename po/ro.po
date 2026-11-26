@@ -2,27 +2,34 @@
 # Copyright (C) 2015 gsettings-desktop-schemas's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gsettings-desktop-schemas package.
 # Daniel Șerbănescu <daniel [at] serbanescu [dot] dk>, 2015, 2019.
+# Antonio Marin <gnmer.6qxyg@slmail.me>, 2025-2026.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-07-21 14:32+0000\n"
-"PO-Revision-Date: 2024-08-05 20:40+0300\n"
-"Last-Translator: Florentina Mușat <florentina [dot] musat [dot] 28 [at] "
-"gmail [dot] com>\n"
-"Language-Team: Gnome Romanian Translation Team\n"
+"POT-Creation-Date: 2026-09-01 21:27+0000\n"
+"PO-Revision-Date: 2026-08-17 18:56+0200\n"
+"Last-Translator: Antonio Marin <gnmer.6qxyg@slmail.me>\n"
+"Language-Team: Romanian <gnomero-list@lists.sourceforge.net>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n==0 || (n!=1 && n%100>=1 && "
-"n%100<=19) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2);\n"
 "n%100<=19) ? 1: 2);\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Gtranslator 50.0\n"
 "20)) ? 1: 2);;\n"
 "X-Project-Style: gnome\n"
 "X-Poedit-SourceCharset: UTF-8\n"
+"X-DL-VCS-Web: https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas\n"
+"X-DL-Lang: ro\n"
+"X-DL-Module: gsettings-desktop-schemas\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:6
 msgid "On-screen keyboard"
@@ -30,7 +37,7 @@ msgstr "Tastatură pe ecran"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:7
 msgid "Whether the on-screen keyboard is turned on."
-msgstr "Dacă tastatura pe ecran este pornită."
+msgstr "Activează tastatura pe ecran."
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:11
 msgid "Screen magnifier"
@@ -38,7 +45,7 @@ msgstr "Lupă pentru ecran"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:12
 msgid "Whether the screen magnifier is turned on."
-msgstr "Dacă lupa pentru ecran este pornită."
+msgstr "Activează lupa pentru ecran."
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:16
 msgid "Screen reader"
@@ -46,50 +53,72 @@ msgstr "Cititor de ecran"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:17
 msgid "Whether the screen reader is turned on."
-msgstr "Dacă cititorul de ecran este pornită."
+msgstr "Activează cititorul de ecran."
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:6
 msgid "Always show the Universal Access status icon"
-msgstr "Arată întotdeauna iconița de stare a accesului universal"
+msgstr "Arată mereu simbolul de Acces universal"
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:7
 msgid ""
 "This key overrides the automatic hiding of the Universal Access status icon "
 "when no accessibility features are enabled."
 msgstr ""
-"Această cheie înlocuiește ascunderea automată a iconiței de stare acces "
-"universal când nicio funcționalitate de accesibilitate nu este activată."
+"Această cheie face ca simbolul de Acces universal să apară mereu, chiar dacă "
+"nu sunt activate caracteristici de accesibilitate."
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:14
 msgid "Always show the text caret"
-msgstr "Arată întotdeauna cursorul de inserare al textului"
+msgstr "Arată mereu cursorul de text"
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:15
 msgid ""
 "This key overrides the hiding of the text caret in noneditable text in "
 "applications."
 msgstr ""
-"Această cheie suprascrie ascunderea caretului textului în textul non-"
-"editabil al aplicațiilor."
+"Această cheie face să apară mereu cursorul de text chiar dacă textul nu "
+"poate fi modificat."
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:6
 msgid "High contrast"
-msgstr "Contrast ridicat"
+msgstr "Contrast mărit"
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:7
 msgid "Whether to use the high contrast style."
-msgstr "Dacă se utilizează stilul de contrast ridicat."
+msgstr "Utilizează contrastul mărit."
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:13
 msgid "Show status shapes"
-msgstr "Arată formele stării"
+msgstr "Arată forme de stare"
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:14
 msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
 msgstr ""
-"Dacă să se utilizeze forme pentru a indica starea în plus sau în loc de "
-"culoare."
+"Utilizează forme vizuale pentru a indica starea, în plus față de culoare sau "
+"în locul culorii."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Mișcare redusă"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "Tipul de mișcare redusă."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:27
+msgid "Keyboard navigation focus timeout"
+msgstr "Durata evidențierii unui element cu tasta Tab"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:28
+msgid ""
+"How many seconds should the navigation focus remains visible when navigating "
+"with the keyboard. 0 means \"forever\", and a negative value means \"use the "
+"default toolkit value\"."
+msgstr ""
+"Câte secunde trebuie să rămână evidențiat elementul selecționat în timpul "
+"navigării cu tastatura. Valoarea 0 înseamnă „nelimitat”, iar o valoare "
+"negativă utilizează valoarea prestabilită a sistemului."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -97,16 +126,14 @@ msgstr "Activează scurtăturile de tastatură pentru accesibilitate"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:10
 msgid "Beep when a keyboard accessibility feature changes"
-msgstr ""
-"Redă un bip când o funcționalitate de accesibilitate pentru tastatură se "
-"modifică"
+msgstr "Emite un sunet când se schimbă o caracteristică pentru tastatură"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:11
 msgid ""
 "Whether to beep when a keyboard accessibility feature is enabled or disabled."
 msgstr ""
-"Dacă să se redea un bip când o funcționalitate de accesibilitate pentru "
-"tastatură este activată sau dezactivată."
+"Emite un sunet când o caracteristică de accesibilitate pentru tastatură este "
+"activată sau dezactivată."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:15
 msgid "Disable keyboard accessibility after a timeout"
@@ -117,28 +144,28 @@ msgid ""
 "Whether to disable keyboard accessibility after a timeout, useful for shared "
 "machines."
 msgstr ""
-"Dacă să se dezactiveze accesibilitatea pentru tastatură după o limită de "
-"timp, util pentru mașini partajate."
+"Dezactivează accesibilitatea pentru tastatură după o perioadă de timp, utilă "
+"dacă calculatorul este folosit de mai multe persoane."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:20
 msgid "Duration of the disabling timeout"
-msgstr "Durata limitei de timp pentru dezactivare"
+msgstr "Perioada de timp până la dezactivare"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:21
 msgid "Duration of the timeout before disabling the keyboard accessibility."
 msgstr ""
-"Durata limitei de timp dinaintea dezactivării accesibilității pentru "
+"Durata intervalului de timp dinaintea dezactivării accesibilității pentru "
 "tastatură."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:25
 msgid "Enable “Bounce Keys”"
-msgstr "Activează „taste fără repetiție”"
+msgstr "Activează „Taste cu întârziere”"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:26
 msgid "Whether the “Bounce Keys” keyboard accessibility feature is turned on."
 msgstr ""
-"Dacă funcționalitatea de accesibilitate pentru tastatură „taste fără "
-"repetiție” este pornită."
+"Activează caracteristica „Taste cu întârziere” pentru a preveni apăsările "
+"accidentale."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:30
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:65
@@ -152,28 +179,30 @@ msgstr "Ignoră apăsările multiple ale aceleiași taste în atâtea milisecund
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:35
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:80
 msgid "Beep when a key is rejected"
-msgstr "Redă un bip când o tastă este respinsă"
+msgstr "Emite un sunet când o tastă este respinsă"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:36
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:81
 msgid "Whether to beep when a key is rejected."
-msgstr "Dacă să se redea un bip când o tastă este respinsă."
+msgstr "Emite un semnal sonor când o tastă este respinsă."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:40
 msgid "Enable “Mouse Keys”"
-msgstr "Activează „taste maus”"
+msgstr "Activează „Taste pentru maus”"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:41
 msgid "Whether the “Mouse Keys” accessibility feature is turned on."
-msgstr "Dacă funcționalitatea de accesibilitate „taste maus” este pornită."
+msgstr ""
+"Activează caracteristica „Taste pentru mouse” pentru a controla cursorul "
+"folosind tastatura numerică."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:45
 msgid "Pixels per seconds"
-msgstr "Pixeli pe secunde"
+msgstr "Pixeli pe secundă"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:46
 msgid "How many pixels per second to move at the maximum speed."
-msgstr "Câți pixeli pe secundă să se mute la viteza maximă."
+msgstr "Cu câți pixeli pe secundă să se mute cursorul la viteza maximă."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:50
 msgid "How long to accelerate in milliseconds"
@@ -191,16 +220,18 @@ msgstr "Întârzierea inițială în milisecunde"
 msgid ""
 "How many milliseconds to wait before mouse movement keys start to operate."
 msgstr ""
-"Câte milisecunde să se aștepte înainte ca tastele de mișcare ale mausului să "
-"înceapă să opereze."
+"Câte milisecunde să se aștepte înainte ca tastele cu care se mișcă cursorul "
+"să înceapă să opereze."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:60
 msgid "Enable “Slow Keys”"
-msgstr "Activează „taste lente”"
+msgstr "Activează „Taste lente”"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:61
 msgid "Whether the “Slow Keys” accessibility feature is turned on."
-msgstr "Dacă funcționalitatea de accesibilitate „taste lente” este pornită."
+msgstr ""
+"Activează caracteristica „Taste lente” pentru a ignora tastele apăsate prea "
+"rapid sau accidental."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:66
 msgid ""
@@ -211,60 +242,60 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:70
 msgid "Beep when a key is first pressed"
-msgstr "Redă un bip când o tastă este apăsată mai întâi"
+msgstr "Emite un sunet la prima apăsare a unei taste"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:71
 msgid "Whether to beep when a key is first pressed."
-msgstr "Dacă să se redea un bip când o tastă este apăsată mai întâi."
+msgstr "Emite un sunet când o tastă este apăsată pentru prima dată."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:75
 msgid "Beep when a key is accepted"
-msgstr "Redă un bip când o tastă este acceptată"
+msgstr "Emite un sunet când o tastă este acceptată"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:76
 msgid "Whether to beep when a key is accepted."
-msgstr "Dacă să se redea un bip când o tastă este acceptată."
+msgstr "Emite un semnal sonor când o tastă este acceptată."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:85
 msgid "Enable sticky keys"
-msgstr "Activează tastele persistente"
+msgstr "Activează „Taste persistente”"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:86
 msgid "Whether the sticky keys accessibility feature is turned on."
-msgstr ""
-"Dacă funcționalitatea de accesibilitate „taste persistente” este pornită."
+msgstr "Activează caracteristica „Taste persistente”."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:90
 msgid "Disable when two keys are pressed at the same time"
-msgstr "Dezactivează când două taste sunt apăsate simultan"
+msgstr "Dezactivează la apăsarea simultană a două taste"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:91
 msgid ""
 "Whether to disable sticky keys if two keys are pressed at the same time."
 msgstr ""
-"Dacă să se dezactiveze „taste persistente” când două taste sunt apăsate "
+"Dezactivează caracteristica „Taste persistente” dacă două taste sunt apăsate "
 "simultan."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:95
 msgid "Beep when a modifier is pressed."
-msgstr "Redă un bip când un modificator este apăsat."
+msgstr "Emite un sunet la apăsarea unei taste modificatoare."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:96
 msgid "Whether to beep when a modifier key is pressed."
-msgstr "Dacă să se redea un bip când o tastă modificatoare este apăsată."
+msgstr "Emite un semnal sonor când o tastă modificatoare este apăsată."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:100
 msgid "Enable “Toggle Keys”"
-msgstr "Activează „taste de comutare”"
+msgstr "Activează „Taste de comutare”"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:101
 msgid "Whether the “Toggle Keys” accessibility feature is turned on."
 msgstr ""
-"Dacă funcționalitatea de accesibilitate „taste de comutare” este pornită."
+"Activează caracteristica „Taste de comutare” pentru a fi emis un sunet când "
+"este apăsată o tastă care schimbă starea tastaturii."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:8
 msgid "Mouse Tracking Mode"
-msgstr "Modul de urmărire a mausului"
+msgstr "Urmărirea indicatorului"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:9
 msgid ""
@@ -278,19 +309,19 @@ msgid ""
 "push: when the magnified mouse intersects a boundary of the zoom region, the "
 "contents are scrolled into view."
 msgstr ""
-"Determină poziția imaginii mausului mărite în cadrul vizualizării mărite și "
-"cum reacționează la mișcarea mausului sistemului. Valorile sunt • niciuna: "
-"fără monitorizare a mausului; • centrată: imaginea mausului este afișată în "
-"centru regiunii de zoom (care reprezintă de asemenea punctul de sub mausul "
-"sistemului) și conținutul mărit este derulat în timp ce mausul sistemului se "
-"mișcă; • proporțional: poziția mausului mărit în regiunea de zoom este "
-"proporțional la fel cu regiunea mausului sistemului pe ecran; • împinge: "
-"când mausul mărit intersectează limita regiunii de zoom, conținutul este "
-"derulat în spațiul vizual."
+"Stabilește poziția indicatorului mărit în cadrul zonei de mărire și modul în "
+"care aceasta reacționează la mișcările indicatorului sistemului. Valorile "
+"sunt: • « none » (niciunul): fără urmărire; • « centered » (centrat): "
+"indicatorul este afișat în centrul zonei de mărire (care coincide cu poziția "
+"indicatorului în sistem), iar conținutul mărit este deplasat pe măsură ce se "
+"mișcă indicatorul; • « proportional » (proporțional): poziția indicatorului "
+"în zona de mărire este proporțională cu poziția indicatorului sistemului pe "
+"ecran; • « push » (împingere): atunci când indicatorul atinge marginea zonei "
+"de mărire, o împinge pentru a mări ce este în afara ei."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:26
 msgid "Focus Tracking Mode"
-msgstr "Modul de urmărire a focusului"
+msgstr "Urmărirea elementului activ"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:27
 msgid ""
@@ -303,18 +334,19 @@ msgid ""
 "focus on screen • push: when the magnified focus intersects a boundary of "
 "the zoom region, the contents are scrolled into view"
 msgstr ""
-"Determină poziția widgetului focusat în cadrul vizualizării mărite. Valorile "
-"sunt: • niciuna: fără monitorizare focusului • centrată: imaginea focusată "
-"este afișată în centru regiunii de zoom (care reprezintă de asemenea punctul "
-"de sub focusul sistemului) și conținutul mărit este derulat în timp ce "
-"focusul sistemului se mișcă • proporționată: poziția focusului mărit în "
-"regiunea de zoom este proporțională la fel cu poziția focusului sistemului "
-"pe ecran • împinge: când focusul mărit intersectează limita regiunii de "
-"zoom, conținutul este derulat în spațiul vizual"
+"Stabilește poziția elementului activ în cadrul zonei de mărire. Valorile "
+"sunt: • « none » (niciunul): fără urmărire; • « centered » (centrat): "
+"imaginea elementului activ este afișată în centrul zonei de mărire (care "
+"coincide cu poziția elementului activ în sistem), iar conținutul mărit este "
+"deplasat pe măsură ce se schimbă elementul activ; • « proportional » "
+"(proporțional): poziția elementului activ în zona de mărire este "
+"proporțională cu poziția acestuia pe ecran; • « push » (împingere): atunci "
+"când elementul activ atinge marginea zonei de mărire, o împinge pentru a "
+"mări ce este în afara ei."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:46
 msgid "Caret Tracking Mode"
-msgstr "Modul de urmărire al caretului"
+msgstr "Urmărirea cursorului de text"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:47
 msgid ""
@@ -327,26 +359,27 @@ msgid ""
 "push: when the magnified caret intersects a boundary of the zoom region, the "
 "contents are scrolled into view"
 msgstr ""
-"Determină poziția caretului mărit în cadrul vizualizării mărite. Valorile "
-"sunt: • niciuna: fără monitorizare caretului • centrată: imaginea caretului "
-"este afișată în centru regiunii de zoom (care reprezintă de asemenea punctul "
-"de sub caretul sistemului) și conținutul mărit este derulat în timp ce "
-"caretul sistemului se mișcă • proporțional: poziția caretului mărit în "
-"regiunea de zoom este proporțional la fel cu poziția caretului sistemului pe "
-"ecran • împinge: când caretul mărit intersectează limita regiunii de zoom, "
-"conținutul este derulat în spațiul vizual"
+"Stabilește poziția cursorului de text în cadrul zonei de mărire. Valorile "
+"sunt: • « none » (niciunul): fără urmărire; • « centered » (centrat): "
+"imaginea cursorului de text este afișată în centrul zonei de mărire (care "
+"coincide cu poziția cursorului de text în sistem), iar conținutul mărit este "
+"deplasat pe măsură ce se mișcă cursorul de text; • « proportional » "
+"(proporțional): poziția cursorului de text în zona de mărire este "
+"proporțională cu poziția acestuia pe ecran; • « push » (împingere): atunci "
+"când cursorul de text atinge marginea zonei de mărire, o împinge pentru a "
+"mări ce este în afara ei."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:64
 msgid "Screen position"
-msgstr "Poziția ecranului"
+msgstr "Poziția pe ecran"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:65
 msgid ""
 "The magnified view either fills the entire screen, or occupies the top-half, "
 "bottom-half, left-half, or right-half of the screen."
 msgstr ""
-"Vizualizarea mărită fie umple întregul ecran, sau ocupă jumătatea de sus, "
-"jumătatea de jos, jumătatea stângă sau jumătatea dreaptă a ecranului."
+"Zona de mărire fie umple întregul ecran, fie ocupă jumătatea de sus, "
+"jumătatea de jos, jumătatea din stânga sau jumătatea din dreapta a ecranului."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:73
 msgid "Magnification factor"
@@ -369,12 +402,12 @@ msgid ""
 "Whether the magnified view should be centered over the location of the "
 "system mouse and move with it."
 msgstr ""
-"Dacă vizualizarea mărită ar trebui să fie centrată deasupra locației "
-"mausului sistemului și să se miște o dată cu ea."
+"Zona de mărire este centrată pe indicatorul mausului și se deplasează "
+"împreună cu acesta."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:89
 msgid "Scroll magnified contents beyond the edges of the desktop"
-msgstr "Derulează conținutul mărit în afara marginilor desktopului"
+msgstr "Permite vederea marginilor ecranului în zona de mărire"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:92
 msgid ""
@@ -382,70 +415,70 @@ msgid ""
 "of the screen, the magnified contents continue to scroll such that the "
 "screen edge moves into the magnified view."
 msgstr ""
-"Pentru urmărirea centrată a mausului, când cursorul sistemului este la "
-"marginea sau lângă marginea ecranului, conținutul mărit continuă să deruleze "
-"în așa fel încât marginea ecranului se mută o dată cu vizualizarea mărită."
+"În cazul urmăririi centrate a indicatorului, când acesta se află la marginea "
+"ecranului sau în apropierea acesteia, conținutul mărit continuă să fie "
+"derulat astfel încât marginea ecranului să intre în zona de mărire."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:102
 msgid "Show or hide crosshairs"
-msgstr "Arată sau ascunde reticulele"
+msgstr "Arată sau ascunde mira"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:103
 msgid ""
 "Enables/disables display of crosshairs centered on the magnified mouse "
 "sprite."
 msgstr ""
-"Activează/dezactivează afișajul reticulelor centrate pe sprite-ul mărit al "
-"mausului."
+"Activează sau dezactivează afișarea liniilor de centrare, poziționate în "
+"vârful indicatorului mărit."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:110
 msgid "Thickness of the crosshairs in pixels"
-msgstr "Grosimea reticulelor în pixeli"
+msgstr "Grosimea mirei în pixeli"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:111
 msgid ""
 "Width in pixels of the vertical and horizontal lines that make up the "
 "crosshairs."
 msgstr ""
-"Lățimea în pixeli a liniilor verticale și orizontale care alcătuiesc "
-"reticulele."
+"Lățimea, în pixeli, a liniei verticale și a celei orizontale care formează "
+"mira."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:117
 msgid "Color of the crosshairs"
-msgstr "Culoarea reticulelor"
+msgstr "Culoarea mirei"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:118
 msgid ""
 "The color of the the vertical and horizontal lines that make up the "
 "crosshairs."
-msgstr "Culoarea liniilor verticale și orizontale care alcătuiesc reticulele."
+msgstr "Culoarea liniei verticale și a celei orizontale care formează mira."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:126
 msgid "Opacity of the crosshairs"
-msgstr "Opacitatea reticulelor"
+msgstr "Opacitatea mirei"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:127
 msgid ""
 "Determines the transparency of the crosshairs, from fully opaque to fully "
 "transparent."
 msgstr ""
-"Determină transparența reticulelor, de la total opac la total transparent."
+"Determină transparența liniilor, de la total opac la total transparent."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:135
 msgid "Length of the crosshairs in pixels"
-msgstr "Lungimea reticulelor în pixeli"
+msgstr "Lungimea mirei în pixeli"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:136
 msgid ""
 "Determines the length in pixels of the vertical and horizontal lines that "
 "make up the crosshairs."
 msgstr ""
-"Determină lungimea în pixeli a liniilor verticale și orizontale care "
-"alcătuiesc reticulele."
+"Determină lungimea în pixeli a liniei verticale și a celei orizontale care "
+"formează mira."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:143
 msgid "Clip the crosshairs at the center"
-msgstr "Decupează reticulele la centru"
+msgstr "Decupează mira la centru"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:144
 msgid ""
@@ -453,21 +486,20 @@ msgid ""
 "are clipped such that the ends of the horizontal and vertical lines surround "
 "the mouse image."
 msgstr ""
-"Determină dacă reticulele intersectează sprite-ul mărit al mausului, sau "
-"sunt tăiate în așa fel încât sfârșiturile liniilor orizontale și verticale "
-"înconjoară imaginea mausului."
+"Liniile de centrare intersectează indicatorul mărit sau sunt întrerupte "
+"astfel încât capetele acestora să încadreze imaginea indicatorului."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:152
 msgid "Inverse lightness"
-msgstr "Inversează lumina"
+msgstr "Luminozitate inversă"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:153
 msgid ""
 "Determines whether the lightness values are inverted: darker colors become "
 "lighter and vice versa, and white and black are interchanged."
 msgstr ""
-"Determină dacă valorile luminii sunt inversate: culorile închise devin "
-"deschise și vice versa, și alb este interschimbat cu negru."
+"Stabilește dacă valorile lumininozității sunt inversate: culorile închise "
+"devin deschise și invers, iar albul este schimbat cu negrul și invers."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:161
 msgid "Color Saturation"
@@ -478,7 +510,7 @@ msgid ""
 "Represents a change to the color saturation, from 0.0 (grayscale) to 1.0 "
 "(full color)."
 msgstr ""
-"Reprezintă o modificare a saturației culorii, de la 0.0 (alb-negru) la 1.0 "
+"Reprezintă o schimbare a saturației culorii, de la 0.0 (alb-negru) la 1.0 "
 "(culori complete)"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:170
@@ -567,15 +599,17 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:6
 msgid "Dwell click time"
-msgstr "Timp clic staționar"
+msgstr "Timp de staționare pentru clic"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:7
 msgid "Time in seconds before a click is triggered."
-msgstr "Timp în secunde înainte ca un clic să fie declanșat."
+msgstr ""
+"Intervalul de timp în secunde în care cursorul trebuie menținut nemișcat "
+"pentru a declanșa un clic automat."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:11
 msgid "Movement threshold"
-msgstr "Pragul mutării"
+msgstr "Limita de mișcare"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:12
 msgid "Distance in pixels before movement will be recognized."
@@ -583,48 +617,54 @@ msgstr "Distanța în pixeli înainte ca mișcarea să fie recunoscută."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:16
 msgid "Gesture single click"
-msgstr "Gest clic simplu"
+msgstr "Clic prin gest"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:17
 msgid "Direction to perform a single click (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Direcția de a efectua un clic simplu („stânga”, „dreapta”, „sus”, „jos”)."
+"Direcția mișcării pentru efectuarea unui clic („stânga”, „dreapta”, „sus”, "
+"„jos”)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:21
 msgid "Gesture double click"
-msgstr "Gest dublu clic"
+msgstr "Gest pentru dublu-clic"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:22
 msgid "Direction to perform a double click (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Direcția de a efectua un clic dublu („stânga”, „dreapta”, „sus”, „jos”)."
+"Direcția mișcării pentru efectuarea unui clic dublu („stânga”, „dreapta”, "
+"„sus”, „jos”)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:26
 msgid "Gesture drag click"
-msgstr "Gest tragere clic"
+msgstr "Gest pentru tragerea cu clic"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:27
 msgid "Direction to perform dragging (“left”, “right”, “up”, “down”)."
-msgstr "Direcția de a efectua tragerea („stânga”, „dreapta”, „sus”, „jos”)."
+msgstr ""
+"Direcția mișcării pentru efectuarea tragerii cu clic („stânga”, „dreapta”, "
+"„sus”, „jos”)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:31
 msgid "Gesture secondary click"
-msgstr "Gest clic secundar"
+msgstr "Gest pentru clic-dreapta"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:32
 msgid "Direction to perform a secondary click (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Direcția de a efectua un clic secundar („stânga”, „dreapta”, „sus”, „jos”)."
+"Direcția mișcării pentru efectuarea unui clic-dreapta („stânga”, „dreapta”, "
+"„sus”, „jos”)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:36
 msgid "Dwell click mode"
-msgstr "Mod clic staționar"
+msgstr "Mod de staționare pentru clic"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:37
 msgid ""
 "The active dwell click mode. Possible values are “window” and “gesture”."
 msgstr ""
-"Modul clic staționar activ. Valorile posibile sunt „window” și „gesture”."
+"Modul activ de staționare pentru clic. Valorile posibile sunt „window” și "
+"„gesture”."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:41
 msgid "Show click type window"
@@ -636,43 +676,43 @@ msgstr "Arată fereastra tipului de clic."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:46
 msgid "Enable dwell clicks"
-msgstr "Activează clicurile staționare"
+msgstr "Activează staționarea pentru clic"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:47
 msgid "Enable dwell clicks."
-msgstr "Activează clicurile staționare."
+msgstr "Activează staționarea pentru clic."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:51
 msgid "Secondary click enabled"
-msgstr "Clic secundar activat"
+msgstr "Clic-dreapta activat"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:52
 msgid "Enable simulated secondary clicks"
-msgstr "Activează clicuri secundare simulate"
+msgstr "Activează clicuri-dreapta simulate"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:56
 msgid "Secondary click time"
-msgstr "Timp clic secundar"
+msgstr "Timpul pentru clic-dreapta"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:57
 msgid "Time in seconds before a simulated secondary click is triggered."
-msgstr "Timp în secunde până când un clic secundar simulat este declanșat."
+msgstr "Timpul în secunde înainte ca un clic-dreapta simulat să fie declanșat."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:6
 msgid "Folder children"
-msgstr "Copii din dosar"
+msgstr "Dosare copil"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:7
 msgid ""
 "List of relative settings paths at which app-folders are stored. Each folder "
 "uses the org.gnome.desktop.app-folders.folder schema."
 msgstr ""
-"Listă de configurări de căi relative unde dosarele aplicației sunt stocate. "
-"Fiecare dosar folosește schema org.gnome.desktop.app-folders.folder."
+"Lista căilor relative unde sunt stocate dosarele aplicației. Fiecare dosar "
+"utilizează structura org.gnome.desktop.app-folders.folder."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:15
 msgid "Folder name"
-msgstr "Nume dosar"
+msgstr "Numele dosarului"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:16
 msgid "The name of the application folder."
@@ -680,7 +720,7 @@ msgstr "Numele dosarului aplicației."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:20
 msgid "Translate the name"
-msgstr "Traduceți numele"
+msgstr "Traducerea numelui"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:21
 msgid ""
@@ -726,12 +766,12 @@ msgstr ""
 "categorie."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Opțiuni fotografie"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
@@ -742,65 +782,65 @@ msgstr ""
 "„scaled”, „stretched”, „zoom”, „spanned”."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "URI fotografie"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
 msgstr ""
-"URI de folosit pentru imaginea de fundal. Notați că backend-ul suportă numai "
-"URI-uri locale (file://)."
+"URI de folosit pentru imaginea de fundal. De reținut că backend-ul acceptă "
+"numai URI-uri locale (file://)."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:23
 msgid "Picture URI (dark)"
-msgstr "URI poză (întunecat)"
+msgstr "URI poză (întunecos)"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
-msgstr "Opacitate fotografie"
+msgstr "Opacitatea fotografiei"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
-msgstr "Opacitatea cu care se desenează imaginea de fundal."
+msgstr "Opacitatea cu care apare imaginea de fundal."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
-msgstr "Culoare primară"
+msgstr "Culoarea principală"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr ""
 "Culoarea din stânga sau sus când se desenează gradientele, sau culoarea "
 "solidă."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
-msgstr "Culoare secundară"
+msgstr "Culoarea secundară"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
 "Culoarea din dreapta sau jos când se desenează gradientele, nu este utilizat "
 "pentru culoare solidă."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "Tipul de umbrire a culorii"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
@@ -818,6 +858,118 @@ msgstr ""
 "Dacă este stabilit la adevărat, atunci gestionarul de fișiere va desena "
 "iconițe pe ecran."
 
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:10
+msgid "List of breaks that are currently enabled"
+msgstr "Lista pauzelor care sunt activate în prezent"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:22
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:87
+msgid "Time between breaks"
+msgstr "Timpul dintre pauze"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:23
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:88
+msgid "The time between rest breaks, in seconds."
+msgstr "Timpul dintre pauzele de odihnă, în secunde."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:29
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:94
+msgid "Duration of each break"
+msgstr "Durata fiecărei pauze"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:30
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:95
+msgid "The duration of each rest break, in seconds."
+msgstr "Durata fiecărei pauze de odihnă, în secunde."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:36
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:101
+msgid "Amount to delay break if requested"
+msgstr "Amânarea pauzei dacă este solicitată"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:37
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:102
+msgid ""
+"The amount to delay taking the break by, if the user requests a delay, in "
+"seconds."
+msgstr ""
+"Perioada de întârziere pentru luarea pauzei, dacă utilizatorul solicită o "
+"amânare, în secunde."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:43
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:108
+msgid "Fade screen during breaks"
+msgstr "Întunecă ecranul în timpul pauzelor"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:44
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:109
+msgid "True to fade the screen during rest breaks."
+msgstr ""
+"True (adevărat) pentru a întuneca ecranul în timpul pauzelor de odihnă."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:49
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:114
+msgid "Lock screen during breaks"
+msgstr "Blochează ecranul în timpul pauzelor"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:50
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:115
+msgid "True to lock the screen during rest breaks."
+msgstr "True (adevărat) pentru a bloca ecranul în timpul pauzelor de odihnă."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:55
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:120
+msgid "Play sound when a break finishes"
+msgstr "Emite un sunet când o pauză se termină"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:56
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:121
+msgid "True to play a sound when a break finishes."
+msgstr "True (adevărat) pentru a emite un sunet când o pauză se termină."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:61
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:79
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:126
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:144
+msgid "Notify when a break is due"
+msgstr "Notifică când o pauză este iminentă"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:62
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:127
+msgid "True to emit a notification when a break is due to start."
+msgstr ""
+"True (adevărat) pentru a emite o notificare când o pauză este gata să "
+"înceapă."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:67
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:132
+msgid "Notify when a break is upcoming"
+msgstr "Notifică când urmează o pauză"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:68
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:133
+msgid "True to emit a notification a few minutes before a break is due."
+msgstr ""
+"True (adevărat) pentru a emite o notificare cu câteva minute înainte de o "
+"pauză."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:73
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:138
+msgid "Notify when a break is overdue"
+msgstr "Notifică când o pauză este amânată"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:74
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:139
+msgid "True to emit a notification when a break is overdue."
+msgstr "True (adevărat) pentru a emite o notificare când o pauză este amânată."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:80
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:145
+msgid "True to show a prominent countdown shortly before a break is due."
+msgstr ""
+"True (adevărat) pentru a arăta o numărătoare inversă vizibilă cu puțin timp "
+"înainte de începerea unei pauze."
+
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:6
 msgid "Show the week date in the calendar"
 msgstr "Arată data săptămânii în calendar"
@@ -825,6 +977,22 @@ msgstr "Arată data săptămânii în calendar"
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
 msgid "If true, display the ISO week date in the calendar."
 msgstr "Dacă este adevărat, afișează data ISO a săptămânii în calendar."
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "Prima zi a săptămânii"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"Prima zi a săptămânii. Valorile admise sunt „default” (prestabilit), "
+"„monday” (luni), „tuesday” (marți), „wednesday” (miercuri), „thursday” "
+"(joi), „friday” (vineri), „saturday” (sâmbătă), „sunday” (duminică). "
+"Valoarea „default” (prestabilit) acționează ca o soluție de rezervă pentru "
+"preferința privind regiunea."
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
@@ -1242,11 +1410,11 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:187
 msgid "Cursor size"
-msgstr "Dimensiune cursor"
+msgstr "Mărimea cursorului"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:188
 msgid "Size of the cursor used as cursor theme."
-msgstr "Dimensiunea cursorului utilizat ca temă de cursor."
+msgstr "Mărimea cursorului utilizat ca temă de cursor."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:192
 msgid "Timeout before click repeat"
@@ -1364,7 +1532,7 @@ msgid ""
 "middle mouse button click."
 msgstr ""
 "Dacă este adevărat, gtk+ utilizează lipirea selecției principale, de obicei "
-"declanșată de un clic pe butonul din mijloc al mausului."
+"declanșată de o apăsare pe butonul din mijloc al mausului."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:263
 msgid "Allow overlay scrolling"
@@ -1452,15 +1620,48 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:300
 msgid "Color scheme"
-msgstr "Schemă de culoare"
+msgstr "Combinația de culori"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:301
 msgid ""
 "The preferred color scheme for the user interface. Valid values are "
 "“default”, “prefer-dark”, “prefer-light”."
 msgstr ""
-"Schema de culori preferată pentru interfața cu utilizatorul. Valorile valide "
-"sunt „default”, „prefer-dark”, „prefer-light”."
+"Combinația de culori pentru interfața grafică. Valorile posibile sunt "
+"„default”, „prefer-dark”, „prefer-light”."
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:307
+msgid "Font rendering"
+msgstr "Afișare tip de litere"
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:308
+msgid ""
+"Preference to indicate whether font rendering should follow the low-level "
+"`font-hinting` and `font-antialiasing` and `font-rgba-order` settings, or "
+"take environmental factors such as screen resolution and scaling into "
+"account. Possible values are: \"manual\" for respecting the low-level "
+"settings, or \"automatic\" for letting the toolkit make its own decisions."
+msgstr ""
+"Preferință pentru a indica dacă afișarea caracterelor ar trebui să urmeze "
+"reglările de bază „font-hinting”, „font-antialiasing” și „font-rgba-order” "
+"sau să ia în considerare alți factori precum rezoluția și mărimea ecranului. "
+"Valorile posibile sunt: „manual” pentru a respecta reglările de bază sau "
+"„automatic” pentru a se ține cont de rezoluția și mărimea ecranului."
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:316
+msgid "Accent color"
+msgstr "Culoare de evidențiere"
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:317
+msgid ""
+"The preferred accent color for the user interface. Valid values are "
+"\"blue\", \"teal\", \"green\", \"yellow\", \"orange\", \"red\", \"pink\", "
+"\"purple\", \"slate\"."
+msgstr ""
+"Culorile de evidențiere disponibile pentru interfața grafică. Valorile "
+"posibile sunt „blue” (albastru), „teal” (turcoaz), „green” (verde), „yellow” "
+"(galben), „orange” (portocaliu), „red” (roșu), „pink” (roz), „purple” (mov), "
+"„slate” (gri)."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:6
 msgid "Disable command line"
@@ -1515,23 +1716,22 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:39
 msgid "Disable user switching"
-msgstr "Dezactivează comutarea utilizatorilor"
+msgstr "Dezactivează schimbarea utilizatorului"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
-"Previne utilizatorul de la comutarea la alt cont când sesiunea lui este "
-"activă."
+"Împiedică utilizatorul să treacă la alt cont când sesiunea lui este activă."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:47
 msgid "Disable lock screen"
 msgstr "Dezactivează blocarea ecranului"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
-msgstr "Previne utilizatorul de la blocarea ecranului."
+msgid "Prevent the user from locking their screen."
+msgstr "Împiedică utilizatorul să-și blocheze ecranul."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
 msgid "Disable URL and MIME type handlers"
@@ -1736,91 +1936,119 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:72
 msgid "Show in the lock screen"
-msgstr "Arată la ecranul de blocare"
+msgstr "Arată pe ecranul blocat"
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:73
 msgid ""
 "Whether notifications from this application are shown when the screen is "
 "locked."
 msgstr ""
-"Dacă notificările acestei aplicații sunt arătate când ecranul este blocat."
+"Dacă notificările acestei aplicații să fie arătate când ecranul este blocat."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:80
 msgid "Show details in the lock screen"
-msgstr "Arată detaliile la ecranul de blocare"
+msgstr "Arată detalii pe ecranul blocat"
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:81
 msgid ""
 "Whether the summary and body of notifications from this application will be "
 "visible in the locked screen."
 msgstr ""
-"Dacă sumarul și corpul notificărilor din această aplicație vor fi vizibile "
-"pe ecranul blocat."
+"Dacă titlul și conținutul notificărilor acestei aplicații să fie vizibile pe "
+"ecranul blocat."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
-msgid "Whether edge scrolling is enabled"
-msgstr "Dacă derularea la margine este activată"
+msgid "Touchpad scroll speed"
+msgstr "Viteza de derulare a panoului tactil"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"Reglează sensibilitatea derulării generate de deplasarea degetelor pe panoul "
+"tactil. Valorile mai mici decât 1.0 fac derularea mai lentă, valorile mai "
+"mari decât 1.0 fac derularea mai rapidă."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
+msgid "Whether edge scrolling is enabled"
+msgstr "Dacă derularea la margine să fie activată"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
 msgstr ""
-"Când este activată, panourile tactile (touchpad-urile) care suportă "
-"derularea la marini vor avea această funcționalitate activată."
+"Când este activată, panourile tactile care acceptă derularea la margine vor "
+"avea activată această caracteristică."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
-msgstr "Dacă derularea cu două degete este activată"
+msgstr "Dacă derularea cu două degete să fie activată"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
 msgstr ""
-"Când este activată, panourile tactile (touchpad-urile) care suportă "
-"derularea cu două degete vor avea acea funcționalitate activată."
+"Când este activată, panourile tactile care acceptă derularea cu două degete "
+"vor avea activată această caracteristică."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
-msgstr "Dacă să se dezactiveze touchpad-ul în timpul tastării"
+msgstr "Dacă să se dezactiveze panoul tactil în timpul tastării"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr ""
-"Când este activată, panourile tactile (touchpad-urile) vor fi dezactivate "
-"când se tastează la tastatură."
+"Când este activată, panourile tactile vor fi dezactivate când se tastează la "
+"tastatură."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr ""
+"Timpul de așteptare în milisecunde până când panoul tactil este activat după "
+"tastare"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Panourile tactile vor fi dezactivate la câteva milisecunde după ce se apasă "
+"pe tastatură."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
-msgstr "Activează clicurile de maus cu panoul tactil (touchpad)"
+msgstr "Activează clicurile de maus cu panoul tactil"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
-"Stabiliți la adevărat pentru a putea trimite clicuri de maus atingând panoul "
-"tactil (touchpad-ul)."
+"Stabilește la TRUE (adevărat) pentru a putea trimite clicuri de maus "
+"atingând panoul tactil."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
-msgstr "Atinge harta butonului"
+msgstr "Atribuirea butoanelor la atingere"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
 "middle button (\"lrm\"), respectively."
 msgstr ""
-"Definește maparea între numărul de degete și butoanele de la touchpad. "
-"Implicit este să aveți 1, 2 și 3 atingeri de deget pentru a mapa la butonul "
-"din stânga, dreapta și respectiv, din mijloc („lrm”)."
+"Stabilește corespondența dintre numărul de degete și butoanele panoului "
+"tactil. Atingerea cu 1, 2 și 3 degete corespunde în mod prestabilit "
+"butonului din stânga, din dreapta și respectiv din mijloc („lrm”)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
-msgstr "Activează atinge-și-plasează cu panoul tactil (touchpad)"
+msgstr "Activează atinge-și-trage cu panoul tactil"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
@@ -1828,11 +2056,11 @@ msgstr ""
 "Stabiliți la adevărat pentru a putea începe o tragere prin atingerea și "
 "mutarea imediată a degetului care este apăsat pe panoul tactil (touchpad)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
 msgstr "Activează atinge-și-trage-lacătul cu touchpad-ul"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
@@ -1841,19 +2069,19 @@ msgstr ""
 "limită de timp scurtă când degetul este ridicat pe touchpad și configurarea "
 "atinge-și-trage este activată."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "Touchpad activat"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "Definește situațiile în care panoul tactil (touchpad-ul) este activat."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "Orientarea butonului de pe touchpad"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -1862,38 +2090,67 @@ msgstr ""
 "stângaci cu „stânga”, „dreapta” pentru dreptaci, „mouse” pentru a urma "
 "configurarea mausului."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:236
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:254
-msgid "Acceleration profile"
-msgstr "Profil de accelerare"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:394
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:457
+msgid "Pointer acceleration profile"
+msgstr "Profilul de accelerare al indicatorului"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:395
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:458
 msgid ""
-"Acceleration profile used for connected touchpads. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a touchpad doesn’t support the configured profile, “default” "
-"will be used."
+"Acceleration profile used for the connected devices of this type's pointers. "
+"The pointer acceleration profile can be set to either: - default (“default”) "
+"which uses the default acceleration profile for each device. - flat "
+"(“flat”), which accelerates by a device specific constant factor derived "
+"from the configured pointer speed. - adaptive (“adaptive”) which adapts the "
+"acceleration depending on the mouse movement. - custom (\"custom\") which "
+"accelerates by a provided acceleration curve defined with `pointer-step` and "
+"`pointer-speeds` in `custom-accel-config`. If a device doesn’t support the "
+"configured profile, “default” will be used."
 msgstr ""
-"Profilul de accelerare utilizat pentru touchpad-urile conectate. Profilul de "
-"accelerare poate fi stabilit fie la implicit („default”) care utilizează "
-"profilul de accelerare implicit pentru fiecare dispozitiv, plat („flat”), "
+"Profilul de accelerare utilizat pentru indicatorul dispozitivelor din această categorie. Profilul de "
+"accelerare poate fi stabilit ca: - prestabilit („default”) care folosește "
+"profilul de accelerare prestabilit pentru fiecare dispozitiv. - fără accelerare („flat”), "
 "care accelerează printr-un factor constant al dispozitivului derivat din "
-"viteza configurată a cursorului, sau adaptiv („adaptive”) care adaptează "
-"accelerația în funcție de mișcarea mausului. Dacă un touchpad nu suportă "
-"profilul configurat, va fi utilizat „default”."
+"viteza configurată a cursorului. -  adaptabil („adaptive”) care adaptează "
+"accelerația în funcție de mișcarea mausului. - personalizat („custom”), care accelerează conform unei curbe definite prin pointer-step și pointer-speeds în custom-accel-config. Dacă un dispozitiv nu acceptă profilul ales, se va folosi cel prestabilit „default”."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:248
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:419
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:482
+msgid "Custom acceleration configuration"
+msgstr "Personalizarea accelerării"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:420
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:483
+msgid ""
+"A dictionary storing custom device acceleration settings. Currently, valid "
+"entries are as follows: - `pointer-step` (d): The increment of an \"x axis\" "
+"of the pointer acceleration curve, the \"input\" pointer speed, in device "
+"units per millisecond. - `pointer-speeds` (ad): Every increment (N) of "
+"`pointer-step`, the Nth value is selected from this array as that point on "
+"the \"y axis\" of the pointer acceleration curve, the \"output\" pointer "
+"speed in device units per ms. Where input pointer speed doesn't lie on any "
+"single point in `pointer-step` and `pointer-speeds`, a linear interpolation "
+"of the two closest points will be calculated. Additional details can be "
+"found in libinput documentation (\"The custom acceleration profile\"). More "
+"entries may be added later."
+msgstr "Un dicționar care reține parametrii personalizați de accelerare pentru dispozitive. Momentan, cheile valabile sunt: - pointer-step (d): pasul axei „x” a curbei de accelerare (viteza de intrare), în unități ale dispozitivului pe milisecundă. - pointer-speeds (ad): pentru fiecare pas (N) din pointer-step, a N-a valoare din acest șir este punctul de pe axa „y” a curbei (viteza de ieșire), în unități ale dispozitivului pe ms. Dacă viteza de intrare nu cade exact pe un punct din pointer-step și pointer-speeds, se calculează o medie între cele două puncte cele mai apropiate. Detalii suplimentare se găsesc în documentația libinput („The custom acceleration profile”). Pot fi adăugați ulterior și alți parametri."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:124
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:451
 msgid "Pointer speed"
 msgstr "Viteza cursorului"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:125
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -1902,22 +2159,22 @@ msgstr ""
 "în intervalul [-1..1] (de la „unaccelerated” la „fast”). O valoare de 0 este "
 "implicita sistemului."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
 msgid "Natural scrolling"
 msgstr "Derulare naturală"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
 "Stabiliți la adevărat pentru a activa derularea naturală (inversă) pentru "
 "panouri tactile (touchpad-uri)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid "Click method"
 msgstr "Metodă de clic"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
@@ -1927,75 +2184,75 @@ msgstr ""
 "prin zone specifice („areas”), număr de degete („fingers”) sau lăsat ca "
 "implicitele hardware („default”)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:444
 msgid "Emulate middle click"
-msgstr "Emulează clic mijlociu"
+msgstr "Simulează clic-mijloc"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:242
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:445
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
 msgstr ""
-"Stabilește aceasta la ADEVĂRAT pentru a activa clic-ul mijlociu în timpul "
-"clic-urilor stânga și dreapta simultan."
+"Stabilește aceasta la ADEVĂRAT pentru a activa clic-mijloc cînd se face "
+"simultan clic-stânga și clic-dreapta."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Keyboard repeat"
 msgstr "Repetarea tastaturii"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "Stabiliți aceasta la adevărat pentru a activa repetarea tastelor."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Key Repeat Interval"
 msgstr "Intervalul de repetare a tastei"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Delay between repeats in milliseconds."
 msgstr "Întârziere între repetări în milisecunde."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:157
 msgid "Initial Key Repeat Delay"
 msgstr "Întârzierea inițială a repetării tastei"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Întârzierea inițială a repetării tastei în milisecunde."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:162
 msgid "Remember NumLock state"
 msgstr "Memorează starea NumLock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
 msgstr ""
 "Când este adevărat, GNOME va memora starea LED-ului NumLock între sesiuni."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:167
 msgid "NumLock state"
 msgstr "Stare NumLock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
 msgid "The remembered state of the NumLock LED."
 msgstr "Starea memorată a LED-ului NumLock."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Mouse button orientation"
 msgstr "Orientarea butoanelor mausului"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr ""
 "Interschimbă butoanele stânga cu dreapta pentru mausuri pentru stângaci."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2003,51 +2260,56 @@ msgstr ""
 "Viteza cursorului mausurilor. Valorile acceptate sunt în intervalul [-1..1] "
 "(de la „unaccelerated” la „fast”). O valoare de 0 este implicită în sistem."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr ""
 "Stabiliți la adevărat pentru a activa derularea naturală (inversă) pentru "
 "mausuri."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
-msgid ""
-"Acceleration profile used for connected mice. The acceleration profile can "
-"be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a mouse doesn’t support the configured profile, “default” will "
-"be used."
-msgstr ""
-"Profilul de accelerare utilizat pentru mausurile conectate. Profilul de "
-"accelerare poate fi stabilit fie la implicit („default”) care folosește "
-"profilul de accelerare implicit pentru fiecare dispozitiv, plat („flat”), "
-"care accelerează printr-un factor constant al dispozitivului derivat din "
-"viteza configurată a cursorului, sau adaptiv („adaptive”) care adaptează "
-"accelerația în funcție de mișcarea mausului. Dacă mausul nu suportă profilul "
-"de configurare, „default” va fi folosit."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
 msgid "Double click time"
-msgstr "Timp dublu clic"
+msgstr "Timp dublu-clic"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
 msgid "Length of a double click in milliseconds."
-msgstr "Durata unui dublu clic în milisecunde."
+msgstr "Durata unui dublu-clic în milisecunde."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
 msgid "Drag threshold"
 msgstr "Prag la tragere"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:251
 msgid "Distance before a drag is started."
 msgstr "Distanța până la începerea tragerii."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:385
+msgid "Mouse wheel emulation button. 0 to disable the feature."
+msgstr ""
+"Butonul de emulare al rotiței mausului. 0 pentru a dezactiva "
+"funcționalitatea."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:389
+msgid "Mouse wheel emulation button lock"
+msgstr "Blocarea butonului de emulare a rotiței mausului"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:390
+msgid ""
+"Set this to TRUE to enable button locking for the wheel emulation button. If "
+"enabled, the first click of the button enables scrolling, the second click "
+"disables scrolling again."
+msgstr ""
+"Stabiliți aceasta la ADEVĂRAT pentru a activa blocarea butonului pentru "
+"butonul de emulare a rotiței. Dacă este activată, primul clic al butonului "
+"activează derularea, al doilea clic dezactivează derularea din nou."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
 msgid "Drawing tablet mapping"
 msgstr "Se desenează maparea tabletei"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:268
 msgid ""
 "EDID information of the output the tablet is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2057,19 +2319,19 @@ msgstr ""
 "formatul [furnizor, produs, serie]. [\"\",\"\",\"\"] depinde de maparea "
 "automată."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
 msgid "Tablet mapping"
 msgstr "Mapare tabletă"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
 msgid "How input affects the pointer on the screen"
 msgstr "Cum intrarea afectează cursorului de pe ecran"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
 msgid "Tablet area"
 msgstr "Zonă tabletă"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
 msgid ""
 "Dead area padding around the active area, in percentages. Respectively "
 "applied to left,right,top and bottom sides."
@@ -2077,11 +2339,11 @@ msgstr ""
 "Zonă moartă de umplere în jurul zonei active, în procente. Aplicată "
 "respectiv marginilor stânga, dreapta, sus și jos."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
 msgid "Tablet aspect ratio"
 msgstr "Proporția aspectului tabletei"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
 msgid ""
 "Enable this to restrict the tablet area to match the aspect ratio of the "
 "output."
@@ -2089,54 +2351,110 @@ msgstr ""
 "Activați aceasta pentru a restricționa zona tabletei să se potrivească la "
 "raportul de aspect al ieșirii."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
 msgid "Tablet left-handed mode"
 msgstr "Modul de mâna-stângă al tabletei"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
 msgid ""
 "Enable this to allow physically rotating the tablet for left-handed setups"
 msgstr ""
 "Activați aceasta pentru a permite rotirea fizică a tabletei pentru instalări "
 "pentru stângaci"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
 msgid "Stylus pressure curve"
 msgstr "Curba de presiune a stiloului tactil (stylus)"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
 msgstr ""
 "Stabiliți aceasta la x1, y1 și x2, y2 din curba presiunii aplicate de stilou "
 "(stylus)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:299
+msgid "Stylus pressure range"
+msgstr "Intervalul de presiune a creionului electronic"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:310
+msgid ""
+"Set this to the percentage of the physical pressure range that should map to "
+"the logical range."
+msgstr ""
+"Stabilește această valoare la procentul de presiune fizică care ar trebui să "
+"corespundă cu presiunea recunoscută de sistem."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:304
 msgid "Eraser pressure curve"
 msgstr "Curba de presiune a gumei de șters"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
 msgstr ""
 "Stabiliți aceasta la x1, y1 și x2, y2 din curba presiunii aplicate de guma "
 "de șters."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
-msgid "Button action"
-msgstr "Acțiune buton"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:309
+msgid "Eraser pressure range"
+msgstr "Intervalul de presiune a gumei de șters"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:314
+msgid "Eraser button mode"
+msgstr "Modul buton gumă de șters"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:315
+msgid "Set this to change the behavior of the eraser button."
+msgstr ""
+"Stabilește această opțiune pentru a schimba comportamentul butonului gumei "
+"de șters."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
+msgid "Eraser button action"
+msgstr "Acțiunea butonului gumă de șters"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:320
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr ""
+"Stabilește acțiunea butonului care va fi declanșată atunci când butonul gumă "
+"de șters este în modul buton."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr ""
+"Combinația de taste pentru butonul gumă de șters dacă este în modul buton"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:325
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:345
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:350
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:355
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:367
+msgid ""
+"The keyboard shortcut generated when the button is pressed for custom "
+"actions."
+msgstr ""
+"Scurtătura de tastatură generată când butonul este apăsat pentru acțiuni "
+"personalizate."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:329
+msgid "Button action"
+msgstr "Acțiunea butonului"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:330
 msgid "Stylus button action, this button is located along the pen handle."
 msgstr ""
-"Buton de acțiune stilou (stylus), acest buton este localizat dea-lungul "
-"mânerului stiloului."
+"Acțiunea butonului creionului electronic; acest buton se află pe mânerul "
+"creionului."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:334
 msgid "Secondary button action"
 msgstr "Acțiune buton secundar"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:335
 msgid ""
 "Secondary stylus button action, this button is located along the pen handle "
 "on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
@@ -2147,11 +2465,11 @@ msgstr ""
 "stilouri cum ar fi stilouri Airbursh sau stilouri Inking care au numai un "
 "buton, această configurare este neefectivă pe acestea."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:339
 msgid "Tertiary button action"
 msgstr "Acțiune buton terțiar"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:340
 msgid ""
 "Tertiary stylus button action, this button is located along the pen handle "
 "on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
@@ -2162,31 +2480,35 @@ msgstr ""
 "cum ar fi Grip Pen au numai două butoane, această configurare este "
 "neefectivă pe acestea."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:207
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:344
+msgid "Key combination for the primary button"
+msgstr "Combinația de taste pentru butonul principal"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:349
+msgid "Key combination for the secondary button"
+msgstr "Combinația de taste pentru butonul secundar"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:354
+msgid "Key combination for the tertiary button"
+msgstr "Combinația de taste pentru butonul al treilea"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:361
 msgid "Pad button action type"
 msgstr "Tip de acțiune buton tabletă"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:208
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:362
 msgid "The type of action triggered by the button being pressed."
 msgstr "Tip de acțiune declanșată de butonul apăsat."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:212
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:366
 msgid "Key combination for the custom action"
 msgstr "Combinația de taste pentru acțiunea personalizată"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:213
-msgid ""
-"The keyboard shortcut generated when the button is pressed for custom "
-"actions."
-msgstr ""
-"Scurtătura de tastatură generată când butonul este apăsat pentru acțiuni "
-"personalizate."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:219
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:373
 msgid "Touchscreen output mapping"
 msgstr "Maparea ieșirii ecranului tactil"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:374
 msgid ""
 "EDID information of the output the touchscreen is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2196,43 +2518,11 @@ msgstr ""
 "fie în formatul [furnizor, produs, serie]. [\"\",\"\",\"\"] depinde de "
 "maparea automată."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:227
-msgid "Mouse wheel emulation button. 0 to disable the feature."
-msgstr ""
-"Butonul de emulare al rotiței mausului. 0 pentru a dezactiva "
-"funcționalitatea."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:378
+msgid "Whether the tablet’s orientation is locked, or rotated automatically."
+msgstr "Dacă orientarea tabletei să fie blocată sau să se schimbe automat."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:231
-msgid "Mouse wheel emulation button lock"
-msgstr "Blocarea butonului de emulare a rotiței mausului"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
-msgid ""
-"Set this to TRUE to enable button locking for the wheel emulation button. If "
-"enabled, the first click of the button enables scrolling, the second click "
-"disables scrolling again."
-msgstr ""
-"Stabiliți aceasta la ADEVĂRAT pentru a activa blocarea butonului pentru "
-"butonul de emulare a rotiței. Dacă este activată, primul clic al butonului "
-"activează derularea, al doilea clic dezactivează derularea din nou."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
-msgid ""
-"Acceleration profile used for the trackball. The acceleration profile can be "
-"set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the trackball doesn’t "
-"support the configured profile, “default” will be used."
-msgstr ""
-"Profilul de accelerare utilizat pentru trackball. Profilul de accelerare "
-"poate fi stabilit implicit („default”) care folosește profilul de accelerare "
-"implicit, plat („flat”), care accelerează cu un factor de constantă "
-"specifică dispozitivului derivată din viteza configurată, sau adaptivă "
-"(„adaptive”) care adaptează accelerația în funcție de mișcare. Dacă "
-"trackball-ul nu suportă profilul configurat, „default” va fi folosit."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:249
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:452
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2241,28 +2531,11 @@ msgstr ""
 "intervalul [-1..1] (de la „unaccelerated” la „fast”). O valoare de 0 este "
 "implicită în sistem."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:255
-msgid ""
-"Acceleration profile used for the pointing stick. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the pointing stick "
-"doesn’t support the configured profile, “default” will be used."
-msgstr ""
-"Profilul de accelerare utilizat pentru bastonul de indicare. Profilul de "
-"accelerare poate fi stabilit fie la implicit („default”) care folosește "
-"profilul de accelerare implicit, plat („flat”), care accelerează printr-un "
-"factor constant al dispozitivului derivat din viteza configurată, sau "
-"adaptiv („adaptive”) care adaptează accelerația în funcție de mișcare. Dacă "
-"bastonul de indicare nu suportă profilul configurat, va fi utilizat "
-"„default”."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:259
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:507
 msgid "Scrolling method"
-msgstr "Metodă de derulare"
+msgstr "Metoda de derulare"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:508
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
@@ -2288,25 +2561,26 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:12
 msgid "Show full name in the user menu"
-msgstr "Arată numele complet în meniul utilizatorului"
+msgstr "Afișează numele complet în bara de sus"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:13
 msgid "Whether the users full name is shown in the user menu or not."
 msgstr ""
-"Dacă se arată sau nu numele complet al utilizatorului în meniul "
-"utilizatorului."
+"Stabilește dacă numele complet al utilizatorului să fie afișat sau nu în "
+"bara de sus."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:17
 msgid "Whether to remove old files from the trash automatically"
-msgstr "Dacă să se elimine automat fișierele vechi de la coșul de gunoi"
+msgstr ""
+"Stabilește dacă să se elimine automat fișierele vechi din coșul de gunoi"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:18
 msgid ""
 "If TRUE, automatically remove files from the trash when they are older than "
 "“old-files-age” days."
 msgstr ""
-"Dacă este adevărat, elimină automat fișierele din coșul de gunoi când sunt "
-"mai vechi decât „old-files-age” zile."
+"Dacă este TRUE (adevărat), elimină automat fișierele din coșul de gunoi când "
+"sunt mai vechi decât „old-files-age” zile."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:23
 msgid "Whether to remove old temporary files automatically"
@@ -2447,46 +2721,55 @@ msgstr ""
 "vor fi ascunse din vederea laterală."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
+msgid "Enable restart/shutdown"
+msgstr "Activează repornirea/oprirea"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr "Permite oprirea și repornirea de pe ecranul blocat."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
 msgid "Activate when idle"
 msgstr "Activează când se află în așteptare"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
 "Stabiliți la adevărat pentru a activa protectorul de ecran când sesiunea "
 "este inactiv. ÎNVECHITĂ: Această cheie este învechită și ignorată. Stabiliți "
 "întârzierea de inactivitate la 0 pentru org.gnome.desktop.session dacă nu "
 "doriți să activați acest protector de ecran."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "Blochează la activare"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr ""
 "Stabiliți la adevărat pentru a bloca ecranul când protectorul de ecran se "
 "activează."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "Timp înainte de blocare"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr ""
 "Numărul de secunde după care activarea protectorului de ecran înainte de "
 "blocarea ecranului."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "Arată numele complet în ecranul de blocare"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
@@ -2495,11 +2778,11 @@ msgstr ""
 "nu. Aceasta afectează numai protectorul ecranului, numele este afișat "
 "întotdeauna în dialogul de deblocare."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Permite înglobarea unei tastaturi în fereastră"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
@@ -2510,11 +2793,11 @@ msgstr ""
 "fie stabilită cu comanda corespunzătoare. ÎNVECHITĂ: Această cheie este "
 "învechită și ignorată."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Comanda de înglobare a tastaturii"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
@@ -2527,11 +2810,11 @@ msgstr ""
 "XID de fereastră pe ieșirea standard. ÎNVECHITĂ: Această cheie este "
 "învechită și ignorată."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Permite deconectarea"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
@@ -2542,11 +2825,11 @@ msgstr ""
 "specificată în cheia „logout_delay”. ÎNVECHITĂ: Această cheie este învechită "
 "și ignorată."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "Timp înainte de opțiunea de deconectare"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
@@ -2558,11 +2841,11 @@ msgstr ""
 "numai dacă „logout_enable” este stabilită la adevărat. ÎNVECHITĂ: Această "
 "cheie este învechită și ignorată"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "Comandă de deconectare"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
@@ -2574,11 +2857,11 @@ msgstr ""
 "interacțiune. Această cheie are efect numai dacă cheia „logout_enable” este "
 "stabilită la adevărat. ÎNVECHITĂ: Această cheie este învechită și ignorată."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "Permite comutarea utilizatorului"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2586,17 +2869,63 @@ msgstr ""
 "Stabiliți la adevărat pentru a oferi o opțiune în dialogul de deblocare "
 "pentru a comuta la un cont de utilizator diferit."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "Permite ca mesajul de stare a sesiunii să fie afișat"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
 "Permite mesajul de stare al sesiunii să fie afișat când ecranul este blocat. "
 "ÎNVECHITĂ: Această cheie este învechită și ignorată."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Activează cronologia utilizării ecranului"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Activează caracteristica de bază a timpului petrecut la ecran, înregistrând "
+"datele de utilizare pentru a obține cronologia vizionării."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Activează limita zilnică de utilizare a ecranului"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Activează impunerea unei limite de timp pentru utilizarea ecranului, așa cum "
+"s-a stabilit în „daily-limit-seconds”."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Limita zilnică de utilizare a ecranului"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr ""
+"Limita zilnică de utilizare a ecranului permisă utilizatorului, în secunde."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Ecran alb-negru la atingerea limitei"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Dacă ecranul trebuie să devină alb-negru odată ce limita de utilizare a "
+"ecranului a fost atinsă."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2679,6 +3008,18 @@ msgstr "Tipul sesiunii"
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "Numele sesiunii de folosit. Valoarea cunoscută este „gnome”."
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Salvează/Recuperează sesiunea activă"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Dacă este „true” (adevărat) aplicațiile deschise vor fi salvate când se "
+"termină sesiunea și vor fi redeschise la următoarea autentificare"
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -2919,7 +3260,7 @@ msgstr "Maximizează fereastra"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:168
 msgid "Restore window"
-msgstr "Restaurează fereastra"
+msgstr "Restabilește fereastra"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:172
 msgid "Minimize window"
@@ -3221,7 +3562,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:82
 msgid "Action on title bar double-click"
-msgstr "Acțiune la dublu clic pe bara de titlu"
+msgstr "Acțiune la dublu-clic pe bara cu titlul"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:83
 msgid ""
@@ -3242,7 +3583,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:105
 msgid "Action on title bar middle-click"
-msgstr "Acțiune la clic mijloc pe bara de titlu"
+msgstr "Acțiune la clic-mijloc pe bara cu titlul"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:106
 msgid ""
@@ -3263,7 +3604,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:129
 msgid "Action on title bar right-click"
-msgstr "Acțiune la clic dreapta pe bara de titlu"
+msgstr "Acțiune la clic-dreapta pe bara cu titlul"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:130
 msgid ""
@@ -3389,9 +3730,9 @@ msgid ""
 "“bell” or “beep”; useful for the hard-of-hearing and for use in noisy "
 "environments."
 msgstr ""
-"Pornește o indicație vizuală când o aplicație sau sistemul emite un "
-"„clopoțel” sai „beep”; util pentru cei cu deficit de auz sau utilizarea în "
-"medii zgomotoase."
+"Pornește o indicație vizuală când o aplicație sau sistemul emite un „bell” "
+"sau „beep”; util pentru cei cu deficit de auz sau utilizarea în medii "
+"zgomotoase."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:228
 msgid "Visual Bell Type"
@@ -3407,13 +3748,13 @@ msgid ""
 "unknown (as is usually the case for the default “system beep”), the "
 "currently focused window’s titlebar is flashed."
 msgstr ""
-"Comunică WM-ului cum să implementeze indicarea vizuală pentru care "
-"clopoțelul sistemului sau o altă aplicație indicator „clopoțel” a sunat. "
-"Momentan sunt două valori valide, „fullscreen-flash”; care cauzează un bliț "
-"alb-negru pe tot ecranul, și „frame-flash” care cauzează bara de titlu a "
-"aplicației ce a trimis semnalul clopoțel să licăre. Dacă aplicația care a "
-"trimis clopoțelul este necunoscută (cum este în mod normal pentru „beep-ul "
-"implicit al sistemului”), titlul ferestrei focusate curent va licări."
+"Indică administratorului de ferestre (WM) cum să implementeze indicația "
+"vizuală că sistemul sau o altă aplicație a declanșat un semnal sonor. "
+"Momentan sunt două valori posibile, „fullscreen-flash”; care produce un bliț "
+"alb-negru pe tot ecranul, și „frame-flash” care face să pâlpâie partea de "
+"sus a aplicației care a trimis semnalul tip clopoțel. Dacă aplicația care a "
+"trimis semnalul este necunoscută (cum este în mod normal pentru „bipul "
+"sistemului”), partea de sus a ferestrei actuale din prim-plan va pâlpâi."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:250
 msgid "Disable misfeatures that are required by old or broken applications"
@@ -3685,18 +4026,5 @@ msgid ""
 "The port on the machine defined by “/system/proxy/socks/host” that you proxy "
 "through."
 msgstr ""
-"Portul mașinii definit de „/system/proxy/socks/host” prin care se deleghează "
+"Portul aparatului stabilit de „/system/proxy/socks/host” prin care se deleghează "
 "(proxy)."
-
-#~ msgid "'12h'"
-#~ msgstr "'24h'"
-
-#~ msgid "Toggle shaded state"
-#~ msgstr "Comută starea de umbrire"
-
-#~ msgid "This key is not used, and should not be read or modified."
-#~ msgstr ""
-#~ "Această cheie nu este folosită, și nu ar trebui citită sau modificată."
-
-#~ msgid "Show the activities overview"
-#~ msgstr "Arată prezentarea generală a activităților"

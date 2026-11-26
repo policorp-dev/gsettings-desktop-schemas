@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-02-19 13:18+0000\n"
+"POT-Creation-Date: 2026-01-09 10:47+0000\n"
 "PO-Revision-Date: 2024-05-07 22:32+0300\n"
 "Last-Translator: Efstathios Iosifidis <eiosifidis@gnome.org>\n"
 "Language-Team: Greek, Modern (1453-) <opensuse-translation-el@opensuse.org>\n"
@@ -76,7 +76,6 @@ msgid "High contrast"
 msgstr "Υψηλή αντίθεση"
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:7
-#| msgid "Whether to resize with the right button"
 msgid "Whether to use the high contrast style."
 msgstr "Εάν να χρησιμοποιήσετε το στυλ υψηλής αντίθεσης."
 
@@ -87,12 +86,19 @@ msgstr "Εμφάνιση σχημάτων κατάστασης"
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:14
 msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
-msgstr ""
-"Χρήση σχημάτων για την ένδειξη της κατάστασης ή αντί του χρώματος."
+msgstr "Χρήση σχημάτων για την ένδειξη της κατάστασης ή αντί του χρώματος."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Μειωμένη κίνηση"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "Ο τύπος της μειωμένης κίνησης."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
-msgstr "Ενεργοποίηση προσιτότητας συντομεύσεων πληκτρολογίου"
+msgstr "Ενεργοποίηση συντομεύσεων πληκτρολογίου προσβασιμότητας"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:10
 msgid "Beep when a keyboard accessibility feature changes"
@@ -128,16 +134,14 @@ msgstr ""
 "πληκτρολογίου."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:25
-#, fuzzy
-#| msgid "Enable 'Bounce Keys'"
 msgid "Enable “Bounce Keys”"
-msgstr "Ενεργοποίηση των 'πλήκτρων αναπήδησης'"
+msgstr "Ενεργοποίηση των «πλήκτρων αναπήδησης»"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:26
-#| msgid ""
-#| "Whether the 'Bounce Keys' keyboard accessibility feature is turned on."
 msgid "Whether the “Bounce Keys” keyboard accessibility feature is turned on."
-msgstr "Εάν η λειτουργία προσβασιμότητας πληκτρολογίου «Πλήκτρα αναπήδησης» είναι ενεργοποιημένη."
+msgstr ""
+"Εάν η λειτουργία προσβασιμότητας πληκτρολογίου «Πλήκτρα αναπήδησης» είναι "
+"ενεργοποιημένη."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:30
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:65
@@ -163,9 +167,9 @@ msgid "Enable “Mouse Keys”"
 msgstr "Ενεργοποίηση «πλήκτρων ποντικιού»"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:41
-#| msgid "Whether the 'Mouse Keys' accessibility feature is turned on."
 msgid "Whether the “Mouse Keys” accessibility feature is turned on."
-msgstr "Εάν η λειτουργία προσβασιμότητας «Πλήκτρα Ποντικιού» είναι ενεργοποιημένη."
+msgstr ""
+"Εάν η λειτουργία προσβασιμότητας «Πλήκτρα Ποντικιού» είναι ενεργοποιημένη."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:45
 msgid "Pixels per seconds"
@@ -203,7 +207,6 @@ msgid "Enable “Slow Keys”"
 msgstr "Ενεργοποίηση «αργών πλήκτρων»"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:61
-#| msgid "Whether the 'Slow Keys' accessibility feature is turned on."
 msgid "Whether the “Slow Keys” accessibility feature is turned on."
 msgstr "Εάν η λειτουργία προσβασιμότητας «Αργά Πλήκτρα» είναι ενεργοποιημένη."
 
@@ -262,25 +265,15 @@ msgid "Enable “Toggle Keys”"
 msgstr "Ενεργοποίηση «πλήκτρων εναλλαγής»"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:101
-#| msgid "Whether the 'Toggle Keys' accessibility feature is turned on."
 msgid "Whether the “Toggle Keys” accessibility feature is turned on."
-msgstr "Εάν η λειτουργία προσβασιμότητας «Εναλλαγή Πλήκτρων» είναι ενεργοποιημένη."
+msgstr ""
+"Εάν η λειτουργία προσβασιμότητας «Εναλλαγή Πλήκτρων» είναι ενεργοποιημένη."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:8
 msgid "Mouse Tracking Mode"
 msgstr "Λειτουργία εντοπισμού ποντικιού"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:9
-#| msgid ""
-#| "Determines the position of the magnified mouse image within the magnified "
-#| "view and how it reacts to system mouse movement. The values are - none: "
-#| "no mouse tracking; - centered: the mouse image is displayed at the center "
-#| "of the zoom region (which also represents the point under the system "
-#| "mouse) and the magnified contents are scrolled as the system mouse moves; "
-#| "- proportional: the position of the magnified mouse in the zoom region is "
-#| "proportionally the same as the position of the system mouse on screen; - "
-#| "push: when the magnified mouse intersects a boundary of the zoom region, "
-#| "the contents are scrolled into view."
 msgid ""
 "Determines the position of the magnified mouse image within the magnified "
 "view and how it reacts to system mouse movement. The values are • none: no "
@@ -292,38 +285,22 @@ msgid ""
 "push: when the magnified mouse intersects a boundary of the zoom region, the "
 "contents are scrolled into view."
 msgstr ""
-"Καθορίζει τη θέση της μεγεθυμένης εικόνας του ποντικιού εντός της μεγεθυμένης "
-"προβολής και πώς αντιδρά στην κίνηση του ποντικιού του συστήματος. Οι τιμές "
-"είναι • none: χωρίς εντοπισμό ποντικιού· • centered: η εικόνα του "
-"ποντικιού εμφανίζεται στο κέντρο της περιοχής εστίασης (που επίσης "
-"αναπαριστά το σημείο κάτω από το ποντίκι του συστήματος) και τα μεγεθυσμένα "
-"περιεχόμενα κυλούν καθώς το ποντίκι του συστήματος μετακινείται· • "
-"proportional: η θέση του μεγεθυσμένου ποντικιού στην περιοχή εστίασης είναι "
-"αναλογικά η ίδια όπως η θέση του ποντικιού του συστήματος στην οθόνη· • "
-"push: όταν το μεγεθυσμένο ποντίκι τέμνει ένα όριο της περιοχής εστίασης, τα "
-"περιεχόμενα κυλούν στην προβολή."
+"Καθορίζει τη θέση της μεγεθυμένης εικόνας του ποντικιού εντός της "
+"μεγεθυμένης προβολής και πώς αντιδρά στην κίνηση του ποντικιού του "
+"συστήματος. Οι τιμές είναι • none: χωρίς εντοπισμό ποντικιού· • centered: η "
+"εικόνα του ποντικιού εμφανίζεται στο κέντρο της περιοχής εστίασης (που "
+"επίσης αναπαριστά το σημείο κάτω από το ποντίκι του συστήματος) και τα "
+"μεγεθυσμένα περιεχόμενα κυλούν καθώς το ποντίκι του συστήματος μετακινείται· "
+"• proportional: η θέση του μεγεθυσμένου ποντικιού στην περιοχή εστίασης "
+"είναι αναλογικά η ίδια όπως η θέση του ποντικιού του συστήματος στην οθόνη· "
+"• push: όταν το μεγεθυσμένο ποντίκι τέμνει ένα όριο της περιοχής εστίασης, "
+"τα περιεχόμενα κυλούν στην προβολή."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:26
 msgid "Focus Tracking Mode"
 msgstr "Λειτουργία εντοπισμού εστίασης"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:27
-#| msgid ""
-#| "Determines the position of the focused widget within magnified view.\n"
-#| "\n"
-#| "The values are:\n"
-#| "\n"
-#| "- none: no focus tracking\n"
-#| "\n"
-#| "- centered: the focused image is displayed at the center of the zoom "
-#| "region (which also represents the point under the system focus) and the "
-#| "magnified contents are scrolled as the system focus moves\n"
-#| "\n"
-#| "- proportional: the position of the magnified focus in the zoom region is "
-#| "proportionally the same as the position of the system focus on screen\n"
-#| "\n"
-#| "- push: when the magnified focus intersects a boundary of the zoom "
-#| "region, the contents are scrolled into view"
 msgid ""
 "Determines the position of the focused widget within magnified view. The "
 "values are: • none: no focus tracking • centered: the focused image is "
@@ -334,8 +311,8 @@ msgid ""
 "focus on screen • push: when the magnified focus intersects a boundary of "
 "the zoom region, the contents are scrolled into view"
 msgstr ""
-"Καθορίζει τη θέση του εστιασμένου widget μέσα στη μεγεθυμένη προβολή. Οι τιμές "
-"είναι: • none: χωρίς εντοπισμό εστίασης • centered: η εστιασμένη "
+"Καθορίζει τη θέση του εστιασμένου widget μέσα στη μεγεθυμένη προβολή. Οι "
+"τιμές είναι: • none: χωρίς εντοπισμό εστίασης • centered: η εστιασμένη "
 "εικόνα εμφανίζεται στο κέντρο της περιοχής εστίασης (που επίσης "
 "αντιπροσωπεύει το σημείο κάτω από την εστίαση του συστήματος) και το "
 "μεγεθυμένο περιεχόμενο κυλάει καθώς η εστίαση του συστήματος κινείται • "
@@ -349,21 +326,6 @@ msgid "Caret Tracking Mode"
 msgstr "Λειτουργία εντοπισμού δρομέα"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:47
-#| msgid ""
-#| "Determines the position of the caret within magnified view. The values "
-#| "are:\n"
-#| "\n"
-#| "- none: no caret tracking\n"
-#| "\n"
-#| "- centered: the image of the caret is displayed at the center of the zoom "
-#| "region (which also represents the point under the system caret) and the "
-#| "magnified contents are scrolled as the system caret moves\n"
-#| "\n"
-#| "- proportional: the position of the magnified caret in the zoom region is "
-#| "proportionally the same as the position of the system caret on screen\n"
-#| "\n"
-#| "- push: when the magnified caret intersects a boundary of the zoom "
-#| "region, the contents are scrolled into view"
 msgid ""
 "Determines the position of the caret within magnified view. The values are: "
 "• none: no caret tracking • centered: the image of the caret is displayed at "
@@ -374,15 +336,14 @@ msgid ""
 "push: when the magnified caret intersects a boundary of the zoom region, the "
 "contents are scrolled into view"
 msgstr ""
-"Καθορίζει τη θέση του δρομέα μέσα στη μεγεθυμένη προβολή. Οι τιμές είναι: "
-"• none: καμία παρακολούθηση δρομέα • centered: η εικόνα του δρομέα "
-"εμφανίζεται στο κέντρο της περιοχής εστίασης (που επίσης αντιπροσωπεύει "
-"το σημείο κάτω από το δρομέα του συστήματος) και το μεγεθυμένο περιεχόμενο "
-"κυλάει καθώς ο δρομέας του συστήματος κινείται • proportional: η θέση του "
-"μεγεθυμένου δρομέα στην περιοχή μεγέθυνσης είναι αναλογικά η ίδια με τη θέση "
-"του δρομέα του συστήματος στην οθόνη • push: όταν ο μεγεθυσμένος δρομέας "
-"τέμνει ένα όριο της περιοχής μεγέθυνσης, τα περιεχόμενα κυλούνται στην "
-"προβολή"
+"Καθορίζει τη θέση του δρομέα μέσα στη μεγεθυμένη προβολή. Οι τιμές είναι: • "
+"none: καμία παρακολούθηση δρομέα • centered: η εικόνα του δρομέα εμφανίζεται "
+"στο κέντρο της περιοχής εστίασης (που επίσης αντιπροσωπεύει το σημείο κάτω "
+"από το δρομέα του συστήματος) και το μεγεθυμένο περιεχόμενο κυλάει καθώς ο "
+"δρομέας του συστήματος κινείται • proportional: η θέση του μεγεθυμένου "
+"δρομέα στην περιοχή μεγέθυνσης είναι αναλογικά η ίδια με τη θέση του δρομέα "
+"του συστήματος στην οθόνη • push: όταν ο μεγεθυσμένος δρομέας τέμνει ένα "
+"όριο της περιοχής μεγέθυνσης, τα περιεχόμενα κυλούνται στην προβολή"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:64
 msgid "Screen position"
@@ -636,46 +597,46 @@ msgid "Gesture single click"
 msgstr "Κίνηση μονού κλικ"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:17
-#| msgid "Direction to perform a single click ('left', 'right', 'up', 'down')."
 msgid "Direction to perform a single click (“left”, “right”, “up”, “down”)."
-msgstr "Κατεύθυνση για να πραγματοποιήσετε μονό κλικ («αριστερά», «δεξιά», «πάνω», «κάτω»)."
+msgstr ""
+"Κατεύθυνση για να πραγματοποιήσετε μονό κλικ («αριστερά», «δεξιά», «πάνω», "
+"«κάτω»)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:21
 msgid "Gesture double click"
 msgstr "Κίνηση διπλού κλικ"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:22
-#| msgid "Direction to perform a double click ('left', 'right', 'up', 'down')."
 msgid "Direction to perform a double click (“left”, “right”, “up”, “down”)."
-msgstr "Κατεύθυνση για να πραγματοποιήσετε διπλό κλικ («αριστερά», «δεξιά», «πάνω», «κάτω»)."
+msgstr ""
+"Κατεύθυνση για να πραγματοποιήσετε διπλό κλικ («αριστερά», «δεξιά», «πάνω», "
+"«κάτω»)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:26
 msgid "Gesture drag click"
 msgstr "Κίνηση κλικ συρσίματος"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:27
-#| msgid "Direction to perform dragging ('left', 'right', 'up', 'down')."
 msgid "Direction to perform dragging (“left”, “right”, “up”, “down”)."
-msgstr "Κατεύθυνση για να πραγματοποιήσετε σύρσιμο («αριστερά», «δεξιά», «πάνω», «κάτω»)."
+msgstr ""
+"Κατεύθυνση για να πραγματοποιήσετε σύρσιμο («αριστερά», «δεξιά», «πάνω», "
+"«κάτω»)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:31
 msgid "Gesture secondary click"
 msgstr "Κίνηση δευτερεύοντος κλικ"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:32
-#| msgid ""
-#| "Direction to perform a secondary click ('left', 'right', 'up', 'down')."
 msgid "Direction to perform a secondary click (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Κατεύθυνση για να πραγματοποιήσετε δευτερεύον κλικ («αριστερά», «δεξιά», «πάνω», «κάτω»)."
+"Κατεύθυνση για να πραγματοποιήσετε δευτερεύον κλικ («αριστερά», «δεξιά», "
+"«πάνω», «κάτω»)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:36
 msgid "Dwell click mode"
 msgstr "Λειτουργία κρατήματος κλικ"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:37
-#| msgid ""
-#| "The active dwell click mode. Possible values are 'window' and 'gesture'."
 msgid ""
 "The active dwell click mode. Possible values are “window” and “gesture”."
 msgstr ""
@@ -725,8 +686,8 @@ msgid ""
 "uses the org.gnome.desktop.app-folders.folder schema."
 msgstr ""
 "Κατάλογος των σχετικών διαδρομών ρυθμίσεων στις οποίες αποθηκεύονται φάκελοι "
-"εφαρμογών. Κάθε φάκελος χρησιμοποιεί το σχήμα org.gnome.desktop.app-folders."
-"folder."
+"εφαρμογών. Κάθε φάκελος χρησιμοποιεί το σχήμα org.gnome.desktop.app-"
+"folders.folder."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:15
 msgid "Folder name"
@@ -786,34 +747,29 @@ msgstr ""
 "διαφορετικά θα συμπεριλαμβανόταν ανά κατηγορία."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Επιλογές εικόνας"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
-#, fuzzy
-#| msgid ""
-#| "Determines how the image set by wallpaper_filename is rendered. Possible "
-#| "values are \"none\", \"wallpaper\", \"centered\", \"scaled\", "
-#| "\"stretched\", \"zoom\", \"spanned\"."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
 "“spanned”."
 msgstr ""
-"Καθορίζει τον τρόπο απόδοσης της συγκεκριμένης εικόνας από το "
-"wallpaper_filename. Οι πιθανές τιμές είναι \"none\", \"wallpaper\", "
-"\"centered\", \"scaled\", \"stretched\", \"zoom\", \"spanned\"."
+"Καθορίζει πώς αποδίδεται η εικόνα που ορίζεται από το wallpaper_filename. "
+"Πιθανές τιμές είναι «none», «wallpaper», «centered», «scaled», «stretched», "
+"«zoom», «spanned»."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "URI εικόνας"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
@@ -822,60 +778,56 @@ msgstr ""
 "συστήματος υποστηρίζει μόνο τοπικά (αρχείο://) URIs."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:23
-#| msgid "Picture URI"
 msgid "Picture URI (dark)"
 msgstr "URI εικόνας (σκούρη)"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "Αδιαφάνεια εικόνας"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "Αδιαφάνεια με την οποία θα σχεδιάζεται η εικόνα παρασκηνίου."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "Κύριο χρώμα"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr ""
 "Αριστερό ή πάνω χρώμα κατά τη σχεδίαση διαβαθμίσεων, ή το συμπαγές χρώμα."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "Δευτερεύον χρώμα"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
 "Δεξιό ή κάτω χρώμα κατά τη σχεδίαση διαβαθμίσεων, δε χρησιμοποιείται για "
 "συμπαγές χρώμα."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "Τύπος σκίασης χρώματος"
-####################################################################################################
+
+# ###################################################################################################
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
-#, fuzzy
-#| msgid ""
-#| "How to shade the background color. Possible values are \"horizontal\", "
-#| "\"vertical\", and \"solid\"."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
 msgstr ""
-"Πώς να σκιάζεται το χρώμα παρασκηνίου. Οι πιθανές τιμές είναι "
-"\"horizontal\", \"vertical\", και \"solid\"."
+"Πώς να σκιαγραφηθεί το χρώμα φόντου. Πιθανές τιμές είναι «horizontal», "
+"«vertical» και «solid»."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:61
 msgid "Have file manager handle the desktop"
@@ -887,72 +839,179 @@ msgstr ""
 "Αν οριστεί σε αληθές, τότε ο διαχειριστής αρχείου θα σχεδιάζει τα εικονίδια "
 "στην επιφάνεια εργασίας."
 
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:10
+msgid "List of breaks that are currently enabled"
+msgstr "Λίστα των διαλειμμάτων που είναι τρέχοντα ενεργοποιημένα"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:22
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:87
+msgid "Time between breaks"
+msgstr "Χρόνος μεταξύ διαλειμμάτων"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:23
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:88
+msgid "The time between rest breaks, in seconds."
+msgstr "Ο χρόνος μεταξύ των διαλειμμάτων ανάπαυσης, σε δευτερόλεπτα."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:29
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:94
+msgid "Duration of each break"
+msgstr "Διάρκεια κάθε διαλείμματος"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:30
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:95
+msgid "The duration of each rest break, in seconds."
+msgstr "Η διάρκεια κάθε διαλείμματος ανάπαυσης, σε δευτερόλεπτα."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:36
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:101
+msgid "Amount to delay break if requested"
+msgstr "Ποσό καθυστέρησης διαλείμματος εάν ζητηθεί"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:37
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:102
+msgid ""
+"The amount to delay taking the break by, if the user requests a delay, in "
+"seconds."
+msgstr ""
+"Το ποσό καθυστέρησης για τη λήψη του διαλείμματος, εάν ο χρήστης ζητήσει "
+"καθυστέρηση, σε δευτερόλεπτα."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:43
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:108
+msgid "Fade screen during breaks"
+msgstr "Σβήσιμο οθόνης κατά τη διάρκεια διαλειμμάτων"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:44
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:109
+msgid "True to fade the screen during rest breaks."
+msgstr "True για σβήσιμο της οθόνης κατά τη διάρκεια διαλειμμάτων ανάπαυσης."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:49
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:114
+msgid "Lock screen during breaks"
+msgstr "Κλείδωμα οθόνης κατά τη διάρκεια διαλειμμάτων"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:50
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:115
+msgid "True to lock the screen during rest breaks."
+msgstr "True για κλείδωμα της οθόνης κατά τη διάρκεια διαλειμμάτων ανάπαυσης."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:55
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:120
+msgid "Play sound when a break finishes"
+msgstr "Αναπαραγωγή ήχου όταν ολοκληρώνεται ένα διάλειμμα"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:56
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:121
+msgid "True to play a sound when a break finishes."
+msgstr "True για αναπαραγωγή ήχου όταν ολοκληρώνεται ένα διάλειμμα."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:61
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:79
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:126
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:144
+msgid "Notify when a break is due"
+msgstr "Ειδοποίηση όταν ένα διάλειμμα είναι προγραμματισμένο"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:62
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:127
+msgid "True to emit a notification when a break is due to start."
+msgstr ""
+"True για αποστολή ειδοποίησης όταν ένα διάλειμμα πρόκειται να ξεκινήσει."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:67
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:132
+msgid "Notify when a break is upcoming"
+msgstr "Ειδοποίηση όταν ένα διάλειμμα πλησιάζει"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:68
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:133
+msgid "True to emit a notification a few minutes before a break is due."
+msgstr ""
+"True για αποστολή ειδοποίησης λίγα λεπτά πριν από ένα προγραμματισμένο "
+"διάλειμμα."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:73
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:138
+msgid "Notify when a break is overdue"
+msgstr "Ειδοποίηση όταν ένα διάλειμμα έχει καθυστερήσει"
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:74
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:139
+msgid "True to emit a notification when a break is overdue."
+msgstr "True για αποστολή ειδοποίησης όταν ένα διάλειμμα έχει καθυστερήσει."
+
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:80
+#: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:145
+msgid "True to show a prominent countdown shortly before a break is due."
+msgstr ""
+"True για εμφάνιση ενός εντυπωτικού αντίστροφου μετρητή λίγο πριν από ένα "
+"προγραμματισμένο διάλειμμα."
+
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:6
 msgid "Show the week date in the calendar"
 msgstr "Εμφάνιση της ημερομηνίας της εβδομάδας στο ημερολόγιο"
 
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
-#, fuzzy
-#| msgid "If true, display seconds in the clock."
 msgid "If true, display the ISO week date in the calendar."
-msgstr "Αν αληθές, εμφάνιση δευτερολέπτων στο ρολόι."
+msgstr "Αν αληθές, εμφάνιση της ημερομηνίας εβδομάδας ISO στο ημερολόγιο."
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "Πρώτη ημέρα της εβδομάδας"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"Η πρώτη ημέρα της εβδομάδας. Έγκυρες τιμές είναι \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". Το \"default\" λειτουργεί ως εφεδρική επιλογή στις ρυθμίσεις "
+"τοπικής προσαρμογής του συστήματος."
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
-msgstr "Αυτόματη ενημέρωση ζώνη ώρας"
+msgstr "Αυτόματη ενημέρωση ζώνης ώρας"
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:7
 msgid "Whether to automatically update the timezone using geolocation."
 msgstr ""
-"Εάν θα γίνεται αυτόματη ενημέρωση της ζώνη ώρας χρησιμοποιώντας γεωεντοπισμό."
+"Εάν θα γίνεται αυτόματη ενημέρωση της ζώνης ώρας χρησιμοποιώντας "
+"γεωεντοπισμό."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:14
 msgid "Default calendar"
 msgstr "Προεπιλεγμένο ημερολόγιο"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:15
-#, fuzzy
-#| msgid ""
-#| "Default calendar application\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored. The preferred calendar "
-#| "application is the application handling the text/calendar mime type."
 msgid ""
 "Default calendar application DEPRECATED: This key is deprecated and ignored. "
 "The preferred calendar application is the application handling the text/"
 "calendar mime type."
 msgstr ""
-"Η προεπιλεγμένη εφαρμογή ημερολογίου\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι ξεπερασμένο και αγνοείται. Η προτιμώμενη "
-"εφαρμογή ημερολογίου είναι η εφαρμογή χειρισμού κειμένου/ημερολογίου τύπου "
-"mime."
+"Προεπιλεγμένη εφαρμογή ημερολογίου ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι "
+"παρωχημένο και αγνοείται. Η προτιμώμενη εφαρμογή ημερολογίου είναι η "
+"εφαρμογή που χειρίζεται τον τύπο mime text/calendar."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:24
 msgid "Calendar needs terminal"
 msgstr "Το ημερολόγιο χρειάζεται τερματικό"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:25
-#, fuzzy
-#| msgid ""
-#| "Whether the default calendar application needs a terminal to run.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored. The preferred calendar "
-#| "application is the application handling the text/calendar mime type, "
-#| "whether it needs a terminal is taken from its desktop file."
 msgid ""
 "Whether the default calendar application needs a terminal to run. "
 "DEPRECATED: This key is deprecated and ignored. The preferred calendar "
 "application is the application handling the text/calendar mime type, whether "
 "it needs a terminal is taken from its desktop file."
 msgstr ""
-"Εάν η προεπιλεγμένη εφαρμογή ημερολογίου χρειάζεται ένα τερματικό για να "
-"εκτελεστεί.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΗ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται. Η προτιμώμενη "
-"εφαρμογή ημερολογίου είναι η εφαρμογή που χειρίζεται το κείμενο/ημερολόγιο "
-"τύπου mime, εάν χρειάζεται ένα τερματικό παίρνεται από το αρχείο της "
-"επιφάνειας εργασίας του."
+"Εάν η προεπιλεγμένη εφαρμογή ημερολογίου χρειάζεται τερματικό για να "
+"εκτελεστεί. ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται. Η "
+"προτιμώμενη εφαρμογή ημερολογίου είναι η εφαρμογή που χειρίζεται τον τύπο "
+"mime text/calendar, και το αν χρειάζεται τερματικό προέρχεται από το αρχείο "
+"επιφάνειας εργασίας της."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:37
 msgid "Default tasks"
@@ -976,81 +1035,51 @@ msgid "Terminal application"
 msgstr "Εφαρμογή τερματικού"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:54
-#, fuzzy
-#| msgid ""
-#| "Terminal program to use when starting applications that require one.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored. The default terminal is "
-#| "handled in GIO."
 msgid ""
 "Terminal program to use when starting applications that require one. "
 "DEPRECATED: This key is deprecated and ignored. The default terminal is "
 "handled in GIO."
 msgstr ""
 "Πρόγραμμα τερματικού που χρησιμοποιείται κατά την εκκίνηση εφαρμογών που το "
-"απαιτούν.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι ξεπερασμένο και αγνοείται. Το προεπιλεγμένο "
-"τερματικό χειρίζεται σε GIO."
+"απαιτούν. ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται. Το "
+"προεπιλεγμένο τερματικό χειρίζεται στο GIO."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:63
 msgid "Exec Arguments"
 msgstr "Ορίσματα εκτέλεσης"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:64
-#, fuzzy
-#| msgid ""
-#| "Argument used to execute programs in the terminal defined by the 'exec' "
-#| "key.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored. The default terminal and "
-#| "how to invoke it is handled in GIO."
 msgid ""
 "Argument used to execute programs in the terminal defined by the “exec” key. "
 "DEPRECATED: This key is deprecated and ignored. The default terminal and how "
 "to invoke it is handled in GIO."
 msgstr ""
-"Το χρησιμοποιούμενο όρισμα για εκτέλεση προγραμμάτων στον τερματικό που "
-"ορίζεται από το κλειδί 'exec'.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι ξεπερασμένο και αγνοείται. Το προεπιλεγμένο "
-"τερματικό και πώς καλείται χειρίζεται στο GIO."
+"Όρισμα που χρησιμοποιείται για εκτέλεση προγραμμάτων στο τερματικό που "
+"ορίζεται από το κλειδί \"exec\". ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο "
+"και αγνοείται. Το προεπιλεγμένο τερματικό και ο τρόπος κλήσης του χειρίζεται "
+"στο GIO."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:7
 msgid "Current input source"
 msgstr "Tρέχουσα πηγή εισόδου"
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:8
-#, fuzzy
-#| msgid ""
-#| "The zero-based index into the input sources list specifying the current "
-#| "one in effect. The value is automatically capped to remain in the range "
-#| "[0, sources_length) as long as the sources list isn't empty."
 msgid ""
 "The zero-based index into the input sources list specifying the current one "
 "in effect. The value is automatically capped to remain in the range [0, "
 "sources_length) as long as the sources list isn’t empty. DEPRECATED: This "
 "key is deprecated and ignored."
 msgstr ""
-"Ο δείκτης, που ξεκινά από μηδέν, στη λίστα πηγών εισόδου καθορίζει τον "
-"τρέχοντα δείκτη στην πραγματικότητα. Η τιμή περιορίζεται αυτόματα για να "
-"παραμείνει στην περιοχή [0, sources_length) όσο δεν είναι άδεια η λίστα "
-"πηγών."
+"Ο δείκτης, που ξεκινά από το μηδέν, στη λίστα πηγών εισόδου που καθορίζει "
+"την τρέχουσα ενεργή πηγή. Η τιμή περιορίζεται αυτόματα για να παραμείνει "
+"στην περιοχή [0, sources_length) όσο η λίστα πηγών δεν είναι άδεια. "
+"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:19
 msgid "List of input sources"
 msgstr "Λίστα των πηγών εισόδου"
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:20
-#, fuzzy
-#| msgid ""
-#| "List of input source identifiers available. Each source is specified as a "
-#| "tuple of 2 strings. The first string is the type and can be one of 'xkb' "
-#| "or 'ibus'. For 'xkb' sources the second string is "
-#| "'xkb_layout+xkb_variant' or just 'xkb_layout' if a XKB variant isn't "
-#| "needed. For 'ibus' sources the second string is the IBus engine name. An "
-#| "empty list means that the X server's current XKB layout and variant won't "
-#| "be touched and IBus won't be used."
 msgid ""
 "List of input source identifiers available. Each source is specified as a "
 "tuple of 2 strings. The first string is the type and can be one of “xkb” or "
@@ -1062,55 +1091,47 @@ msgid ""
 msgstr ""
 "Λίστα των διαθέσιμων ταυτοποιητών πηγών εισόδου. Κάθε πηγή ορίζεται ως μια "
 "πλειάδα 2 συμβολοσειρών. Η πρώτη συμβολοσειρά είναι ο τύπος και μπορεί να "
-"είναι ένα από τα 'xkb' ή 'ibus'. Για πηγές 'xkb' η δεύτερη συμβολοσειρά "
-"είναι 'xkb_layout+xkb_variant' ή απλά 'xkb_layout' εάν η παραλλαγή XKB δεν "
-"χρειάζεται. Για πηγές 'ibus' η δεύτερη συμβολοσειρά είναι το όνομα μηχανής "
-"IBus. Μια άδεια λίστα σημαίνει πως η τωρινή διάταξη και παραλλαγή XKB του "
-"διακομιστή X δεν θα αγγιχτεί και το IBus δεν θα χρησιμοποιηθεί."
+"είναι ένα από τα «xkb» ή «ibus». Για πηγές «xkb» η δεύτερη συμβολοσειρά "
+"είναι «xkb_layout+xkb_variant» ή απλά «xkb_layout» εάν δεν απαιτείται "
+"παραλλαγή XKB. Για πηγές «ibus» η δεύτερη συμβολοσειρά είναι το όνομα "
+"μηχανής IBus. Μια άδεια λίστα σημαίνει ότι η τρέχουσα διάταξη και παραλλαγή "
+"XKB του διακομιστή X δεν θα αλλάξει και το IBus δεν θα χρησιμοποιηθεί."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:33
-#, fuzzy
-#| msgid "List of input sources"
 msgid "List of most recently used input sources"
-msgstr "Λίστα των πηγών εισόδου"
+msgstr "Λίστα των πιο πρόσφατα χρησιμοποιημένων πηγών εισόδου"
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:34
 msgid ""
 "List of most recently used input sources. The value is in the same format as "
 "the available sources list."
 msgstr ""
+"Λίστα των πιο πρόσφατα χρησιμοποιημένων πηγών εισόδου. Η τιμή είναι στην "
+"ίδια μορφή με τη λίστα διαθέσιμων πηγών."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:41
 msgid "List of XKB options"
 msgstr "Λίστα επιλογών XKB"
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:42
-#, fuzzy
-#| msgid ""
-#| "List of XKB options. Each option is an XKB option string as defined by "
-#| "xkeyboard-config's rules files."
 msgid ""
 "List of XKB options. Each option is an XKB option string as defined by "
 "xkeyboard-config’s rules files."
 msgstr ""
-"Λίστα επιλογών XKB. Κάθε επιλογή είναι μια επιλογή συμβολοσειράς XKB όπως "
-"καθορίζεται από τα αρχεία κανόνων του xkeyboard-config."
+"Λίστα επιλογών XKB. Κάθε επιλογή είναι μια συμβολοσειρά επιλογής XKB όπως "
+"ορίζεται από τα αρχεία κανόνων του xkeyboard-config."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:49
 msgid "XKB model to use"
-msgstr ""
+msgstr "Μοντέλο XKB προς χρήση"
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:50
-#, fuzzy
-#| msgid ""
-#| "List of XKB options. Each option is an XKB option string as defined by "
-#| "xkeyboard-config's rules files."
 msgid ""
 "The XKB model to use. The value is the same identifier as defined by "
 "xkeyboard-config’s geometry files."
 msgstr ""
-"Λίστα επιλογών XKB. Κάθε επιλογή είναι μια επιλογή συμβολοσειράς XKB όπως "
-"καθορίζεται από τα αρχεία κανόνων του xkeyboard-config."
+"Το μοντέλο XKB προς χρήση. Η τιμή είναι το ίδιο αναγνωριστικό όπως ορίζεται "
+"από τα αρχεία γεωμετρίας του xkeyboard-config."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:57
 msgid "Show all installed input sources"
@@ -1181,15 +1202,11 @@ msgid "Toolbar Style"
 msgstr "Στυλ εργαλειοθήκης"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:37
-#, fuzzy
-#| msgid ""
-#| "Toolbar Style. Valid values are \"both\", \"both-horiz\", \"icons\", and "
-#| "\"text\"."
 msgid ""
 "Toolbar Style. Valid values are “both”, “both-horiz”, “icons”, and “text”."
 msgstr ""
-"Στυλ εργαλειοθήκης. Οι έγκυρες τιμές είναι \"both\", \"both-horiz\", "
-"\"icons\", και \"text\"."
+"Στυλ Γραμμής Εργαλείων. Έγκυρες τιμές είναι «both», «both-horiz», «icons» "
+"και «text»."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:44
 msgid "Menubar Detachable"
@@ -1216,15 +1233,13 @@ msgid "Toolbar Icon Size"
 msgstr "Μέγεθος εικονιδίων εργαλειοθηκών"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:59
-#, fuzzy
-#| msgid "Size of icons in toolbars, either \"small\" or \"large\"."
 msgid "Size of icons in toolbars, either “small” or “large”."
 msgstr ""
-"Μέγεθος των εικονιδίων στις εργαλειοθήκες, είτε \"μικρό\" ή \"μεγάλο\"."
+"Μέγεθος των εικονιδίων στις εργαλειοθήκες, είτε «μικρό» είτε «μεγάλο»."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:65
 msgid "Cursor Blink"
-msgstr "Τρέμουλο δρομέα"
+msgstr "Αναβόσβησμα δρομέα"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:66
 msgid "Whether the cursor should blink."
@@ -1284,13 +1299,15 @@ msgstr "Όνομα της προεπιλεγμένης γραμματοσειρ�
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:116
 msgid "Directories with avatar faces"
-msgstr ""
+msgstr "Κατάλογοι με πρόσωπα αβατάρ"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:117
 msgid ""
 "Directories to override the default avatar faces installed by gnome-control-"
 "center."
 msgstr ""
+"Κατάλογοι για αντικατάσταση των προεπιλεγμένων προσώπων αβατάρ που είναι "
+"εγκατεστημένα από το gnome-control-center."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:124
 msgid "Text scaling factor"
@@ -1419,37 +1436,29 @@ msgid "Palette used in the color selector"
 msgstr "Η χρησιμοποιούμενη παλέτα στον επιλογέα χρώματος"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:203
-#, fuzzy
-#| msgid ""
-#| "Palette used in the color selector as defined by the 'gtk-color-palette' "
-#| "setting"
 msgid ""
 "Palette used in the color selector as defined by the “gtk-color-palette” "
 "setting"
 msgstr ""
-"Η χρησιμοποιούμενη παλέτα στον επιλογέα χρώματος ορίζεται από τη ρύθμιση "
-"'gtk-color-palette'"
+"Παλέτα που χρησιμοποιείται στον επιλογέα χρώματος όπως ορίζεται από τη "
+"ρύθμιση «gtk-color-palette»"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:207
 msgid "List of symbolic names and color equivalents"
 msgstr "Λίστα των συμβολικών ονομάτων και ισοδύναμων χρωμάτων"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:208
-#, fuzzy
-#| msgid ""
-#| "A '\\n' separated list of \"name:color\" as defined by the 'gtk-color-"
-#| "scheme' setting"
 msgid ""
 "A “\\n” separated list of “name:color” as defined by the “gtk-color-scheme” "
 "setting"
 msgstr ""
-"Μια λίστα που διαχωρίζει με '\\n' το \"name:color\" όπως ορίζεται από τη "
-"ρύθμιση 'gtk-color-scheme'"
+"Μια λίστα που διαχωρίζει με «\\n» το «name:color» όπως ορίζεται από τη "
+"ρύθμιση «gtk-color-scheme»"
 
 #. TRANSLATORS: select your locale's default clock format, this should be '12h' or '24h' (with the quotes!)
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:212
 msgid "'24h'"
-msgstr ""
+msgstr "'24h'"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:213
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:214
@@ -1473,28 +1482,24 @@ msgid "If true, display date in the clock, in addition to time."
 msgstr "Αν αληθές, εμφανίζει εκτός από την ώρα και την ημερομηνία στο ρολόι."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:234
-#, fuzzy
-#| msgid "Show date in clock"
 msgid "Show weekday in clock"
-msgstr "Εμφάνιση ημερομηνίας στο ρολόι"
+msgstr "Εμφάνιση ημέρας εβδομάδας στο ρολόι"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:235
-#, fuzzy
-#| msgid "If true, display date in the clock, in addition to time."
 msgid "If true, display weekday in the clock, in addition to time."
-msgstr "Αν αληθές, εμφανίζει εκτός από την ώρα και την ημερομηνία στο ρολόι."
+msgstr "Αν αληθές, εμφάνιση ημέρας εβδομάδας στο ρολόι, εκτός από την ώρα."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:241
-#, fuzzy
-#| msgid "Enable notifications"
 msgid "Enable hot corners"
-msgstr "Ενεργοποίηση ειδοποιήσεων"
+msgstr "Ενεργοποίηση ζεστών γωνιών"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:242
 msgid ""
 "If true, the activities overview can be accessed by moving the mouse to the "
 "top-left corner."
 msgstr ""
+"Αν αληθές, η επισκόπηση δραστηριοτήτων μπορεί να προσεγγιστεί μετακινώντας "
+"το ποντίκι στην πάνω αριστερή γωνία."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:249
 msgid "Show battery percentage"
@@ -1517,18 +1522,21 @@ msgid ""
 "If true, gtk+ uses the primary paste selection, usually triggered by a "
 "middle mouse button click."
 msgstr ""
+"Αν αληθές, το gtk+ χρησιμοποιεί την κύρια επιλογή επικόλλησης, που συνήθως "
+"ενεργοποιείται με κλικ στο μεσαίο κουμπί του ποντικιού."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:263
-#, fuzzy
-#| msgid "Allow user switching"
 msgid "Allow overlay scrolling"
-msgstr "Να επιτρέπεται η αλλαγή χρήστη"
+msgstr "Να επιτρέπεται η επικάλυψη κύλισης"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:264
 msgid ""
 "Whether scrollbars should be overlayed as indicators. Depending on input "
 "devices in use, permanent scrollbars may still be displayed."
 msgstr ""
+"Εάν οι γραμμές κύλισης θα πρέπει να επικαλύπτονται ως δείκτες. Ανάλογα με "
+"τις συσκευές εισόδου που χρησιμοποιούνται, ενδέχεται να εμφανίζονται ακόμα "
+"μόνιμες γραμμές κύλισης."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:272
 msgid "Highlights the current location of the pointer."
@@ -1539,6 +1547,8 @@ msgid ""
 "If true, pressing a key will highlight the current pointer location on "
 "screen."
 msgstr ""
+"Αν αληθές, το πάτημα ενός πλήκτρου θα επισημάνει την τρέχουσα θέση του "
+"δρομέα στην οθόνη."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:279
 msgid "Antialiasing"
@@ -1551,8 +1561,8 @@ msgid ""
 "and “rgba” for subpixel antialiasing (LCD screens only)."
 msgstr ""
 "Ο τύπος της εξομάλυνσης που χρησιμοποιείται για την εμφάνιση των "
-"γραμματοσειρών. Οι πιθανές τιμές είναι: \"none\" για καθόλου εξομάλυνση, "
-"\"grayscale\" για κανονική κλίμακα του γκρι, και \"rgba\" για εξομάλυνση "
+"γραμματοσειρών. Οι πιθανές τιμές είναι: «none» για καθόλου εξομάλυνση, "
+"«grayscale» για κανονική κλίμακα του γκρι, και «rgba» για εξομάλυνση "
 "υποεικονοστοιχείων (μόνο για οθόνες LCD)."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:286
@@ -1573,12 +1583,12 @@ msgid ""
 "state of FreeType’s font engines."
 msgstr ""
 "Ο τύπος της εξομάλυνσης που χρησιμοποιείται κατά την απεικόνιση "
-"γραμματοσειρών. Οι πιθανές τιμές είναι: \"none\" για καμία εξομάλυνση και "
-"\"slight\" κατάλληλο μόνο για τον άξονα Y όπως τις Microsoft ClearType, "
+"γραμματοσειρών. Οι πιθανές τιμές είναι: «none» για καμία εξομάλυνση και "
+"«slight» κατάλληλο μόνο για τον άξονα Y όπως τις Microsoft ClearType, "
 "DirectWrite και την ιδιοταγή μηχανή απεικόνισης γραμματοσειρών της Adobe. "
 "Αγνοεί εγγενή εξομάλυνση εντός της γραμματοσειράς, δημιουργώντας αλγοριθμικά "
 "υποδείξεις. Χρησιμοποιήθηκαν από προεπιλογή στο Ubuntu και συνιστάται. Η "
-"έννοια του \"medium\" και \"full\" εξαρτάται από τη μορφή της γραμματοσειράς "
+"έννοια του «medium» και «full» εξαρτάται από τη μορφή της γραμματοσειράς "
 "(.ttf, .otf, .pfa /.pfb) και την εγκατεστημένη έκδοση της FreeType. Συνήθως "
 "προσπαθούν να ταιριάξουν τα στοιχεία τόσο στον άξονα Χ όσο και τον άξονα Υ "
 "(εκτός από τα .otf: μόνο στον άξονα Y). Αυτό μπορεί να οδηγήσει σε "
@@ -1597,9 +1607,9 @@ msgid ""
 "“bgr” for blue on left, “vrgb” for red on top, “vbgr” for red on bottom."
 msgstr ""
 "Η σειρά των στοιχείων υποεικονοστοιχείων σε μια οθόνη LCD· χρησιμοποιείται "
-"μόνο όταν η εξομάλυνση έχει ορισθεί σε \"rgba\". Οι πιθανές τιμές είναι: "
-"\"rgb\" για κόκκινο στα αριστερά (το πιο κοινό), \"bgr\" για γαλάζιο στα "
-"αριστερά, \"vrgb\" για κόκκινο στο άνω μέρος, \"vbgr\" για κόκκινο κάτω."
+"μόνο όταν η εξομάλυνση έχει ορισθεί σε «rgba». Οι πιθανές τιμές είναι: «rgb» "
+"για κόκκινο στα αριστερά (το πιο κοινό), «bgr» για γαλάζιο στα αριστερά, "
+"«vrgb» για κόκκινο στο άνω μέρος, «vbgr» για κόκκινο κάτω."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:300
 msgid "Color scheme"
@@ -1610,75 +1620,94 @@ msgid ""
 "The preferred color scheme for the user interface. Valid values are "
 "“default”, “prefer-dark”, “prefer-light”."
 msgstr ""
+"Η προτιμώμενη χρωματική παλέτα για τη διεπαφή χρήστη. Έγκυρες τιμές είναι "
+"«default», «prefer-dark», «prefer-light»."
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:307
+msgid "Font rendering"
+msgstr "Απόδοση γραμματοσειράς"
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:308
+msgid ""
+"Preference to indicate whether font rendering should follow the low-level "
+"`font-hinting` and `font-antialiasing` and `font-rgba-order` settings, or "
+"take environmental factors such as screen resolution and scaling into "
+"account. Possible values are: \"manual\" for respecting the low-level "
+"settings, or \"automatic\" for letting the toolkit make its own decisions."
+msgstr ""
+"Προτίμηση για το αν η απόδοση γραμματοσειράς θα πρέπει να ακολουθεί τις "
+"χαμηλού επιπέδου ρυθμίσεις `font-hinting`, `font-antialiasing` και `font-"
+"rgba-order`, ή να λαμβάνει υπόψη περιβαλλοντικούς παράγοντες όπως η ανάλυση "
+"οθόνης και η κλίμακα. Πιθανές τιμές είναι: «manual» για σεβασμό των χαμηλού "
+"επιπέδου ρυθμίσεων, ή «automatic» για να επιτρέπει στο εργαλείο να παίρνει "
+"τις δικές του αποφάσεις."
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:316
+msgid "Accent color"
+msgstr "Χρώμα έμφασης"
+
+#: schemas/org.gnome.desktop.interface.gschema.xml.in:317
+msgid ""
+"The preferred accent color for the user interface. Valid values are "
+"\"blue\", \"teal\", \"green\", \"yellow\", \"orange\", \"red\", \"pink\", "
+"\"purple\", \"slate\"."
+msgstr ""
+"Το προτιμώμενο χρώμα έμφασης για τη διεπαφή χρήστη. Έγκυρες τιμές είναι "
+"\"blue\", \"teal\", \"green\", \"yellow\", \"orange\", \"red\", \"pink\", "
+"\"purple\", \"slate\"."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:6
 msgid "Disable command line"
 msgstr "Απενεργοποίηση γραμμής εντολών"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:7
-#, fuzzy
-#| msgid ""
-#| "Prevent the user from accessing the terminal or specifying a command line "
-#| "to be executed. For example, this would disable access to the panel's "
-#| "\"Run Application\" dialog."
 msgid ""
 "Prevent the user from accessing the terminal or specifying a command line to "
 "be executed. For example, this would disable access to the panel’s “Run "
 "Application” dialog."
 msgstr ""
-"Αποτρέπει την πρόσβαση του χρήστη στον τερματικό ή καθορίζει την εκτέλεση "
-"μιας γραμμής εντολής. Για παράδειγμα, αυτό δεν θα επιτρέπει την πρόσβαση στο "
-"διάλογο του πίνακα εφαρμογών \"Εκτέλεση εφαρμογής\"."
+"Αποτρέπει τον χρήστη από την πρόσβαση στο τερματικό ή τον καθορισμό γραμμής "
+"εντολών για εκτέλεση. Για παράδειγμα, αυτό θα απενεργοποιούσε την πρόσβαση "
+"στον διάλογο «Εκτέλεση εφαρμογής» του πίνακα."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:15
 msgid "Disable saving files to disk"
-msgstr "Απενεργοποίηση αποθήκευσης αρχείων στο δίσκο"
+msgstr "Απενεργοποίηση αποθήκευσης αρχείων στον δίσκο"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:16
-#, fuzzy
-#| msgid ""
-#| "Prevent the user from saving files to disk. For example, this would "
-#| "disable access to all applications' \"Save as\" dialogs."
 msgid ""
 "Prevent the user from saving files to disk. For example, this would disable "
 "access to all applications’ “Save as” dialogs."
 msgstr ""
-"Αποτρέπει τον χρήστη από την αποθήκευση αρχείων στο δίσκο. Για παράδειγμα "
-"αυτό θα απενεργοποιήσει την πρόσβαση στους διαλόγους \"αποθήκευση ως\" σε "
-"όλες τις εφαρμογές."
+"Αποτρέπει τον χρήστη από την αποθήκευση αρχείων στον δίσκο. Για παράδειγμα, "
+"αυτό θα απενεργοποιούσε την πρόσβαση στους διαλόγους «Αποθήκευση ως» σε όλες "
+"τις εφαρμογές."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:23
 msgid "Disable printing"
 msgstr "Απενεργοποίηση εκτύπωσης"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:24
-#, fuzzy
-#| msgid ""
-#| "Prevent the user from printing. For example, this would disable access to "
-#| "all applications' \"Print\" dialogs."
 msgid ""
 "Prevent the user from printing. For example, this would disable access to "
 "all applications’ “Print” dialogs."
 msgstr ""
-"Αποτρέπει τον χρήστη από εκτύπωση. Για παράδειγμα, αυτό θα απενεργοποιήσει "
-"την πρόσβαση στους διαλόγους \"εκτύπωση\" σε όλες τις εφαρμογές."
+"Αποτρέπει τον χρήστη από την εκτύπωση. Για παράδειγμα, αυτό θα "
+"απενεργοποιούσε την πρόσβαση στους διαλόγους «Εκτύπωση» σε όλες τις "
+"εφαρμογές."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:31
 msgid "Disable print setup"
-msgstr "Απενεργοποίηση διαμόρφωσης εκτυπωτή"
+msgstr "Απενεργοποίηση διαμόρφωσης εκτύπωσης"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:32
-#, fuzzy
-#| msgid ""
-#| "Prevent the user from modifying print settings. For example, this would "
-#| "disable access to all applications' \"Print Setup\" dialogs."
 msgid ""
 "Prevent the user from modifying print settings. For example, this would "
 "disable access to all applications’ “Print Setup” dialogs."
 msgstr ""
-"Αποτρέπει τον χρήστη από τροποποίηση ρυθμίσεων εκτύπωσης. Για παράδειγμα, "
-"αυτό θα απενεργοποιήσει την πρόσβαση στους διαλόγους \"διαμόρφωση "
-"εκτύπωσης\" σε όλες τις εφαρμογές."
+"Αποτρέπει τον χρήστη από την τροποποίηση ρυθμίσεων εκτύπωσης. Για "
+"παράδειγμα, αυτό θα απενεργοποιούσε την πρόσβαση στους διαλόγους «Διαμόρφωση "
+"εκτύπωσης» σε όλες τις εφαρμογές."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:39
 msgid "Disable user switching"
@@ -1686,18 +1715,19 @@ msgstr "Απενεργοποίηση εναλλαγής χρήστη"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
-"Αποτρέπει τον χρήστη από εναλλαγή σε άλλο λογαριασμό όταν έχει ενεργή σύνοδο."
+"Αποτρέπει τον χρήστη από την εναλλαγή σε άλλο λογαριασμό ενώ η συνεδρία του "
+"είναι ενεργή."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:47
 msgid "Disable lock screen"
 msgstr "Απενεργοποίηση κλειδώματος οθόνης"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
-msgstr "Αποτρέπει τον χρήστη από κλείδωμα της οθόνης του."
+msgid "Prevent the user from locking their screen."
+msgstr "Αποτρέπει τον χρήστη από το κλείδωμα της οθόνης του."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
 msgid "Disable URL and MIME type handlers"
@@ -1730,23 +1760,26 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:76
 msgid "Mount removable storage devices as read-only"
-msgstr ""
+msgstr "Προσάρτηση αφαιρούμενων συσκευών αποθήκευσης μόνο για ανάγνωση"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:77
 msgid ""
 "Prevent users from writing or modifying files on removable storage devices "
 "(i.e. flash disks, mobile phones, cameras)."
 msgstr ""
+"Αποτροπή των χρηστών από την εγγραφή ή την τροποποίηση αρχείων σε "
+"αφαιρούμενες συσκευές αποθήκευσης (π.χ. δίσκοι flash, κινητά τηλέφωνα, "
+"φωτογραφικές μηχανές)."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:84
-#, fuzzy
-#| msgid "Disable user switching"
 msgid "Disable password showing"
-msgstr "Απενεργοποίηση εναλλαγής χρήστη"
+msgstr "Απενεργοποίηση εμφάνισης κωδικού πρόσβασης"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:85
 msgid "Disable the \"Show Password\" menu item in password entries."
 msgstr ""
+"Απενεργοποίηση του στοιχείου μενού «Εμφάνιση κωδικού πρόσβασης» στα πεδία "
+"εισαγωγής κωδικών πρόσβασης."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:6
 msgid "Whether to automatically mount media"
@@ -1809,47 +1842,33 @@ msgstr ""
 "τύπων."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:26
-#, fuzzy
-#| msgid "List of x-content/* types set to \"Do Nothing\""
 msgid "List of x-content/* types set to “Do Nothing”"
-msgstr "Μια λίστα από τύπους x-content/* ορισμένων σε \"καμία ενέργεια\""
+msgstr "Λίστα τύπων x-content/* που έχουν οριστεί σε «Καμία ενέργεια»"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:27
-#, fuzzy
-#| msgid ""
-#| "List of x-content/* types for which the user have chosen \"Do Nothing\" "
-#| "in the preference capplet. No prompt will be shown nor will any matching "
-#| "application be started on insertion of media matching these types."
 msgid ""
 "List of x-content/* types for which the user have chosen “Do Nothing” in the "
 "preference capplet. No prompt will be shown nor will any matching "
 "application be started on insertion of media matching these types."
 msgstr ""
-"Μια λίστα από τύπους x-content/* για τους οποίους ο χρήστης έχει επιλέξει "
-"\"καμία ενέργεια\" στη μικροεφαρμογή προτιμήσεων. Καμία προτροπή δεν θα "
-"εμφανιστεί ούτε θα ξεκινήσει καμιά εφαρμογή που ταιριάζει με την εισαγωγή "
-"μέσων που ταιριάζουν αυτούς τους τύπους."
+"Λίστα τύπων x-content/* για τους οποίους ο χρήστης έχει επιλέξει «Καμία "
+"ενέργεια» στη μικροεφαρμογή προτιμήσεων. Δεν θα εμφανιστεί καμία προτροπή "
+"ούτε θα ξεκινήσει κάποια αντίστοιχη εφαρμογή κατά την εισαγωγή μέσων που "
+"ταιριάζουν με αυτούς τους τύπους."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:31
-#, fuzzy
-#| msgid "List of x-content/* types set to \"Open Folder\""
 msgid "List of x-content/* types set to “Open Folder”"
-msgstr "Μια λίστα από τύπους x-content/* ορισμένων σε \"άνοιγμα φακέλου\""
+msgstr "Λίστα τύπων x-content/* που έχουν οριστεί σε «Άνοιγμα φακέλου»"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:32
-#, fuzzy
-#| msgid ""
-#| "List of x-content/* types for which the user have chosen \"Open Folder\" "
-#| "in the preferences capplet. A folder window will be opened on insertion "
-#| "of media matching these types."
 msgid ""
 "List of x-content/* types for which the user have chosen “Open Folder” in "
 "the preferences capplet. A folder window will be opened on insertion of "
 "media matching these types."
 msgstr ""
-"Μια λίστα από τύπους x-content/* για τους οποίους ο χρήστης έχει επιλέξει "
-"\"άνοιγμα φακέλου\" στη μικροεφαρμογή προτιμήσεων. Ένα παράθυρο φακέλου θα "
-"ανοίξει με την εισαγωγή μέσων που ταιριάζουν με αυτούς τους τύπους."
+"Λίστα τύπων x-content/* για τους οποίους ο χρήστης έχει επιλέξει «Άνοιγμα "
+"φακέλου» στη μικροεφαρμογή προτιμήσεων. Ένα παράθυρο φακέλου θα ανοίξει κατά "
+"την εισαγωγή μέσων που ταιριάζουν με αυτούς τους τύπους."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:6
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:55
@@ -1941,128 +1960,129 @@ msgid "Whether edge scrolling is enabled"
 msgstr "Αν είναι ενεργοποιημένη η κύλιση άκρου"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
-#, fuzzy
-#| msgid ""
-#| "When disabled, touchpads that only support edge scrolling (and not 2-"
-#| "finger scrolling) will have that feature disabled."
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
 msgstr ""
-"Όταν είναι απενεργοποιημένη, οι πινακίδες αφής που υποστηρίζουν κύλιση άκρου "
-"(και όχι κύλιση με 2 δάκτυλα) θα έχουν αυτή τη λειτουργία απενεργοποιημένη."
+"Όταν είναι ενεργοποιημένη, οι πινακίδες αφής που υποστηρίζουν κύλιση άκρου "
+"θα έχουν αυτή τη λειτουργία ενεργοποιημένη."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
-#, fuzzy
-#| msgid "Whether edge scrolling is enabled"
 msgid "Whether two-finger scrolling is enabled"
-msgstr "Αν είναι ενεργοποιημένη η κύλιση άκρου"
+msgstr "Αν είναι ενεργοποιημένη η κύλιση με δύο δάκτυλα"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
-#, fuzzy
-#| msgid ""
-#| "When disabled, touchpads that only support edge scrolling (and not 2-"
-#| "finger scrolling) will have that feature disabled."
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
 msgstr ""
-"Όταν είναι απενεργοποιημένη, οι πινακίδες αφής που υποστηρίζουν κύλιση άκρου "
-"(και όχι κύλιση με 2 δάκτυλα) θα έχουν αυτή τη λειτουργία απενεργοποιημένη."
+"Όταν είναι ενεργοποιημένη, οι πινακίδες αφής που υποστηρίζουν κύλιση με δύο "
+"δάκτυλα θα έχουν αυτή τη λειτουργία ενεργοποιημένη."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
 msgid "Whether to disable the touchpad while typing"
-msgstr ""
+msgstr "Αν θα απενεργοποιείται η πινακίδα αφής κατά την πληκτρολόγηση"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr ""
+"Όταν είναι ενεργοποιημένη, οι πινακίδες αφής θα απενεργοποιούνται κατά την "
+"πληκτρολόγηση στο πληκτρολόγιο."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr ""
+"Χρονικό όριο σε χιλιοστά του δευτερολέπτου μέχρι την ενεργοποίηση της "
+"πινακίδας αφής μετά την πληκτρολόγηση"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Οι πινακίδες αφής θα απενεργοποιούνται για τόσα χιλιοστά του δευτερολέπτου "
+"μετά την πληκτρολόγηση στο πληκτρολόγιο."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
 msgid "Enable mouse clicks with touchpad"
 msgstr "Ενεργοποίηση πατημάτων ποντικιού με πινακίδα αφής"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:37
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
 "Ορίστε αυτό σε ΑΛΗΘΕΣ (TRUE) για να μπορείτε να στέλνετε πατήματα ποντικιού "
 "πιέζοντας την πινακίδα αφής."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
 msgid "Tap Button Map"
-msgstr ""
+msgstr "Χαρτογράφηση κουμπιών χτυπήματος"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:42
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
 "middle button (\"lrm\"), respectively."
 msgstr ""
+"Καθορίζει την αντιστοίχιση μεταξύ του αριθμού των δακτύλων και των κουμπιών "
+"της πινακίδας αφής. Η προεπιλογή είναι το χτύπημα με 1, 2 και 3 δάκτυλα να "
+"αντιστοιχεί στο αριστερό, δεξί και μεσαίο κουμπί («lrm»), αντίστοιχα."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
-#, fuzzy
-#| msgid "Enable mouse clicks with touchpad"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
 msgid "Enable tap-and-drag with touchpad"
-msgstr "Ενεργοποίηση πατημάτων ποντικιού με πινακίδα αφής"
+msgstr "Ενεργοποίηση χτυπήματος και σύρσιματος με την πινακίδα αφής"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
-#, fuzzy
-#| msgid ""
-#| "Set this to TRUE to be able to send mouse clicks by tapping on the "
-#| "touchpad."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:47
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
 msgstr ""
-"Ορίστε αυτό σε ΑΛΗΘΕΣ (TRUE) για να μπορείτε να στέλνετε πατήματα ποντικιού "
-"πιέζοντας την πινακίδα αφής."
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να μπορείτε να ξεκινήσετε ένα σύρσιμο, "
+"χτυπώντας και μετακινώντας αμέσως το δάκτυλο που είναι πατημένο στην "
+"πινακίδας αφής."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
-#, fuzzy
-#| msgid "Enable mouse clicks with touchpad"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
 msgid "Enable tap-and-drag-lock with touchpad"
-msgstr "Ενεργοποίηση πατημάτων ποντικιού με πινακίδα αφής"
+msgstr "Ενεργοποίηση tap-and-drag-lock με την πινακίδας αφής"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:52
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
 msgstr ""
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να κλειδώσετε τη διαδικασία συρσίματος για "
+"ένα σύντομο χρονικό διάστημα, όταν το δάκτυλο σηκώνεται από την πινακίδα "
+"αφής και η ρύθμιση «χτύπημα και σύρσιμο» είναι ενεργοποιημένη."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
 msgid "Touchpad enabled"
 msgstr "Ενεργοποιημένη η πινακίδα αφής"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:57
 msgid "Defines the situations in which the touchpad is enabled."
-msgstr "Ορίζει τις περιπτώσεις στις οποίες είναι ενεργή η πινακίδα αφής."
+msgstr "Ορίζει τις περιπτώσεις στις οποίες η πινακίδα αφής είναι ενεργοποιημένη."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
 msgid "Touchpad button orientation"
 msgstr "Προσανατολισμός κουμπιού πινακίδας αφής"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
-#, fuzzy
-#| msgid ""
-#| "Swap left and right mouse buttons for left-handed mice with 'left', "
-#| "'right' for right-handed, 'mouse' to follow the mouse setting."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:62
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
 msgstr ""
-"Αντιμετάθεση αριστερού και δεξιού πλήκτρου του ποντικιού για αριστερόχειρα "
-"ποντίκια με 'αριστερό', 'δεξιό' για δεξιόχειρα και 'ποντίκι' για "
-"παρακολούθηση ορισμού του ποντικιού."
+"Αντιμετάθεση αριστερού και δεξιού κουμπιού για αριστερόχειρα ποντίκια με "
+"«left» (αριστερά), «right» (δεξιά) για δεξιόχειρα, και «mouse» (ποντίκι) για "
+"να ακολουθείται η ρύθμιση του ποντικιού."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:236
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:254
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
 msgid "Acceleration profile"
 msgstr "Προφίλ επιτάχυνσης"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:67
 msgid ""
 "Acceleration profile used for connected touchpads. The acceleration profile "
 "can be set to either default (“default”) which uses the default acceleration "
@@ -2072,102 +2092,102 @@ msgid ""
 "movement. If a touchpad doesn’t support the configured profile, “default” "
 "will be used."
 msgstr ""
+"Προφίλ επιτάχυνσης που χρησιμοποιείται για τις συνδεδεμένες πινακίδες αφής. "
+"Το προφίλ επιτάχυνσης μπορεί να οριστεί είτε σε προεπιλογή («default»), το "
+"οποίο χρησιμοποιεί το προεπιλεγμένο προφίλ επιτάχυνσης για κάθε συσκευή, "
+"επίπεδο («flat»), το οποίο επιταχύνει κατά έναν σταθερό παράγοντα ανάλογα με "
+"τη συσκευή που προκύπτει από τη ρυθμισμένη ταχύτητα του δείκτη, είτε "
+"προσαρμοστικό («adaptive»), το οποίο προσαρμόζει την επιτάχυνση ανάλογα με "
+"την κίνηση του ποντικιού. Αν μια πινακίδα αφής δεν υποστηρίζει το ρυθμισμένο "
+"προφίλ, θα χρησιμοποιηθεί το «default»."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:248
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
 msgid "Pointer speed"
 msgstr "Ταχύτητα δείκτη"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
-#, fuzzy
-#| msgid ""
-#| "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
-#| "(from \"unaccelerated\" to \"fast\"). A value of 0 is the system default."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
 msgstr ""
-"Η ταχύτητα δείκτη για την πινακίδα αφής. Αποδεκτές τιμές είναι στην περιοχή "
-"[-1..1] (από \"χωρίς επιτάχυνση\" μέχρι \"γρήγορη\"). Η τιμή 0 είναι η "
-"προεπιλογή του συστήματος."
+"Η ταχύτητα δείκτη για την πινακίδα αφής. Οι αποδεκτές τιμές είναι στο εύρος "
+"[-1..1] (από «χωρίς επιτάχυνση» έως «γρήγορη»). Η τιμή 0 είναι η προεπιλογή "
+"του συστήματος."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
 msgid "Natural scrolling"
 msgstr "Φυσική κύλιση"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:78
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
 "Ορίστε αυτό σε ΑΛΗΘΕΣ (TRUE) για να ενεργοποιήσετε φυσική (αντίστροφη) "
 "κύλιση για πινακίδες αφής."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
 msgid "Click method"
 msgstr "Μέθοδος κλικ"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
-#, fuzzy
-#| msgid ""
-#| "How to generate software-emulated buttons, either disabled ('none'), "
-#| "through specific areas ('areas'), number of fingers ('fingers') or left "
-#| "as hardware default ('default')."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:83
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
 "default (“default”)."
 msgstr ""
-"Πως να δημιουργήσετε προσομοιωμένα κουμπιά, είτε απενεργοποιημένα ('none'), "
-"μέσω συγκεκριμένων περιοχών ('areas'), αριθμός δακτύλων ('fingers') ή η "
-"προεπιλεγμένη επιλογή ως υλικό ('default')."
+"Πώς να δημιουργηθούν τα προσομοιωμένα κουμπιά λογισμικού, είτε "
+"απενεργοποιημένα («none»), μέσω συγκεκριμένων περιοχών («areas»), μέσω "
+"αριθμού δακτύλων («fingers») ή αφήνοντας την προεπιλογή του υλικού "
+"(«default»)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
-#, fuzzy
-#| msgid "Enable dwell clicks"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:87
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
 msgid "Emulate middle click"
-msgstr "Ενεργοποίηση κρατήματος κλικ"
+msgstr "Προσομοίωση μεσαίου κλικ"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:242
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:143
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
 msgstr ""
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να ενεργοποιήσετε το μεσαίο κλικ κατά το "
+"ταυτόχρονο αριστερό και δεξί κλικ."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
 msgid "Keyboard repeat"
 msgstr "Επανάληψη πληκτρολογίου"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:95
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr ""
 "Ορίστε το σε TRUE (αληθές) για να ενεργοποιήσετε επανάληψη πληκτρολογίου."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
 msgid "Key Repeat Interval"
 msgstr "Διάστημα επανάληψης πλήκτρου"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
 msgid "Delay between repeats in milliseconds."
 msgstr "Καθυστέρηση μεταξύ των επαναλήψεων σε χιλιοστά δευτερολέπτου."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
 msgid "Initial Key Repeat Delay"
 msgstr "Αρχική καθυστέρηση επανάληψης πλήκτρου"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:105
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Αρχική καθυστέρηση επανάληψης πλήκτρου σε χιλιοστά του δευτερολέπτου."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
 msgid "Remember NumLock state"
 msgstr "Απομνημόνευση κατάστασης NumLock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:110
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
@@ -2175,44 +2195,40 @@ msgstr ""
 "Όταν έχει οριστεί αληθές, το GNOME θα θυμάται την κατάσταση του LED NumLock "
 "μεταξύ των συνεδριών."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:114
 msgid "NumLock state"
 msgstr "Κατάσταση NumLock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
 msgid "The remembered state of the NumLock LED."
 msgstr "Η κατάσταση απομνημόνευσης του LED του NumLock."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
 msgid "Mouse button orientation"
 msgstr "Προσανατολισμός πλήκτρου του ποντικιού"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:122
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr ""
 "Εναλλαγή αριστερού και δεξιού πλήκτρου του ποντικιού για αριστερόχειρα "
 "ποντίκια."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
-#, fuzzy
-#| msgid ""
-#| "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
-#| "\"unaccelerated\" to \"fast\"). A value of 0 is the system default."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
 msgstr ""
-"Η ταχύτητα δείκτη για τα ποντίκια. Αποδεκτές τιμές είναι στην περιοχή "
-"[-1..1] (από \"χωρίς επιτάχυνση\" μέχρι \"γρήγορη\"). Η τιμή 0 είναι η "
-"προεπιλογή του συστήματος."
+"Η ταχύτητα δείκτη για τα ποντίκια. Οι αποδεκτές τιμές είναι στο εύρος "
+"[-1..1] (από «χωρίς επιτάχυνση» έως «γρήγορη»). Η τιμή 0 είναι η προεπιλογή "
+"του συστήματος."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:133
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr ""
-"Ορίστε αυτό σε ΑΛΗΘΕΣ (TRUE) για να ενεργοποιήσετε τη φυσική (αντίστροφη) "
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να ενεργοποιήσετε τη φυσική (αντίστροφη) "
 "κύλιση για ποντίκια."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:138
 msgid ""
 "Acceleration profile used for connected mice. The acceleration profile can "
 "be set to either default (“default”) which uses the default acceleration "
@@ -2222,155 +2238,156 @@ msgid ""
 "movement. If a mouse doesn’t support the configured profile, “default” will "
 "be used."
 msgstr ""
+"Προφίλ επιτάχυνσης που χρησιμοποιείται για τα συνδεδεμένα ποντίκια. Το "
+"προφίλ επιτάχυνσης μπορεί να οριστεί είτε σε προεπιλογή («default»), το "
+"οποίο χρησιμοποιεί το προεπιλεγμένο προφίλ επιτάχυνσης για κάθε συσκευή, "
+"επίπεδο («flat»), το οποίο επιταχύνει κατά έναν σταθερό παράγοντα ανάλογα με "
+"τη συσκευή που προκύπτει από τη ρυθμισμένη ταχύτητα του δείκτη, είτε "
+"προσαρμοστικό («adaptive»), το οποίο προσαρμόζει την επιτάχυνση ανάλογα με "
+"την κίνηση του ποντικιού. Αν ένα ποντίκι δεν υποστηρίζει το ρυθμισμένο "
+"προφίλ, θα χρησιμοποιηθεί το «default»."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Double click time"
 msgstr "Χρόνος διπλού κλικ"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Length of a double click in milliseconds."
 msgstr "Διάρκεια του διπλού κλικ σε χιλιοστά δευτερολέπτου."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Drag threshold"
 msgstr "Κατώφλι συρσίματος"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Distance before a drag is started."
 msgstr "Απόσταση πριν από την έναρξη συρσίματος."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
 msgid "Drawing tablet mapping"
 msgstr "Απεικόνιση πινακίδας σχεδίασης"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
-#, fuzzy
-#| msgid ""
-#| "EDID information of the monitor the tablet is mapped to. Must be in the "
-#| "format [vendor, product, serial]. [\"\",\"\",\"\"] disables mapping."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:160
 msgid ""
 "EDID information of the output the tablet is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
 "mapping."
 msgstr ""
-"Πληροφορίες EDID της οθόνης στην οποία αντιστοιχίζεται η πινακίδα. Πρέπει να "
-"είναι στη μορφή [πωλητής, προϊόν, σειριακός]. Το [\"\",\"\",\"\"] "
-"απενεργοποιεί την αντιστοίχιση."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
-#, fuzzy
-#| msgid "Drawing tablet mapping"
-msgid "Tablet mapping"
-msgstr "Απεικόνιση πινακίδας σχεδίασης"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
-msgid "How input affects the pointer on the screen"
-msgstr ""
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
-msgid "Tablet area"
-msgstr ""
+"Πληροφορίες EDID της εξόδου στην οποία αντιστοιχίζεται η πινακίδα. Πρέπει να "
+"είναι στη μορφή [κατασκευαστής, προϊόν, σειριακός]. Το [\"\",\"\",\"\"] "
+"βασίζεται στην αυτόματη αντιστοίχιση."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
+msgid "Tablet mapping"
+msgstr "Αντιστοίχιση πινακίδας"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:165
+msgid "How input affects the pointer on the screen"
+msgstr "Πώς η είσοδος επηρεάζει τον δείκτη στην οθόνη"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+msgid "Tablet area"
+msgstr "Περιοχή πινακίδας"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:170
 msgid ""
 "Dead area padding around the active area, in percentages. Respectively "
 "applied to left,right,top and bottom sides."
 msgstr ""
+"Γέμισμα νεκρής περιοχής γύρω από την ενεργή περιοχή, σε ποσοστά. Εφαρμόζεται "
+"αντίστοιχα στην αριστερή, δεξιά, επάνω και κάτω πλευρά."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Tablet aspect ratio"
-msgstr ""
+msgstr "Λόγος διαστάσεων πινακίδας"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid ""
 "Enable this to restrict the tablet area to match the aspect ratio of the "
 "output."
 msgstr ""
+"Ενεργοποιήστε το για να περιορίσετε την περιοχή της πινακίδας ώστε να "
+"ταιριάζει με τον λόγο διαστάσεων της εξόδου."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
-#, fuzzy
-#| msgid "Enable lens mode"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
 msgid "Tablet left-handed mode"
-msgstr "Ενεργοποίηση λειτουργίας φακών"
+msgstr "Λειτουργία αριστερόχειρα πινακίδας"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Enable this to allow physically rotating the tablet for left-handed setups"
 msgstr ""
+"Ενεργοποιήστε το για να επιτρέψετε τη φυσική περιστροφή της πινακίδας για "
+"διατάξεις αριστερόχειρων"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Stylus pressure curve"
-msgstr ""
+msgstr "Καμπύλη πίεσης γραφίδας"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:187
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
 msgstr ""
 "Ορίστε αυτό σε x1, y1 και x2, y2 της καμπύλης πίεσης που εφαρμόζεται στη "
 "γραφίδα."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
-msgid "Eraser pressure curve"
-msgstr ""
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+msgid "Stylus pressure range"
+msgstr "Εύρος πίεσης γραφίδας"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:192
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:202
+msgid ""
+"Set this to the percentage of the physical pressure range that should map to "
+"the logical range."
+msgstr ""
+"Ορίστε το στο ποσοστό του φυσικού εύρους πίεσης που θα πρέπει να αντιστοιχεί "
+"στο λογικό εύρος."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
+msgid "Eraser pressure curve"
+msgstr "Καμπύλη πίεσης γόμας"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:197
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
 msgstr ""
 "Ορίστε αυτό σε x1, y1 και x2, y2 της καμπύλης πίεσης που εφαρμόζεται στη "
 "γόμα."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
-#, fuzzy
-#| msgid "Buttons Have Icons"
-msgid "Button action"
-msgstr "Τα κουμπιά έχουν εικονίδια"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
-msgid "Stylus button action, this button is located along the pen handle."
-msgstr ""
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
-#, fuzzy
-#| msgid "Secondary Color"
-msgid "Secondary button action"
-msgstr "Δευτερεύον χρώμα"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
-msgid ""
-"Secondary stylus button action, this button is located along the pen handle "
-"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
-"Inking Pen only have one button, this setting is ineffective on those."
-msgstr ""
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
-#, fuzzy
-#| msgid "Touchpad button orientation"
-msgid "Tertiary button action"
-msgstr "Προσανατολισμός κουμπιού πινακίδας αφής"
-
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
-msgid ""
-"Tertiary stylus button action, this button is located along the pen handle "
-"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
-"buttons, this setting is ineffective on those."
-msgstr ""
+msgid "Eraser pressure range"
+msgstr "Εύρος πίεσης γόμας"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
+msgid "Eraser button mode"
+msgstr "Λειτουργία κουμπιού γόμας"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:207
-#, fuzzy
-#| msgid "Touchpad button orientation"
-msgid "Pad button action type"
-msgstr "Προσανατολισμός κουμπιού πινακίδας αφής"
+msgid "Set this to change the behavior of the eraser button."
+msgstr "Ορίστε το για να αλλάξετε τη συμπεριφορά του κουμπιού γόμας."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:208
-msgid "The type of action triggered by the button being pressed."
-msgstr "Το είδος της δράσης που ενεργοποιείται από το κουμπί που πιέζεται."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
+msgid "Eraser button action"
+msgstr "Ενέργεια κουμπιού γόμας"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:212
-msgid "Key combination for the custom action"
-msgstr "Ο συνδυασμός πλήκτρων για την προσαρμοσμένη ενέργεια"
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr ""
+"Ορίστε το στην ενέργεια κουμπιού που ενεργοποιείται εάν το κουμπί γόμας "
+"είναι σε λειτουργία «κουμπιού»."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:213
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "Συνδυασμός πλήκτρων για το κουμπί γόμας εάν είναι σε λειτουργία «κουμπιού»"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:217
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:242
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:247
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:259
 msgid ""
 "The keyboard shortcut generated when the button is pressed for custom "
 "actions."
@@ -2378,46 +2395,104 @@ msgstr ""
 "Η συντόμευση πληκτρολογίου που παράγεται όταν πατηθεί το κουμπί για τις "
 "προσαρμοσμένες ενέργειες."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:219
-#, fuzzy
-#| msgid "Touchscreen display mapping"
-msgid "Touchscreen output mapping"
-msgstr "Χαρτογράφηση εμφάνισης οθόνης επαφής"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
+msgid "Button action"
+msgstr "Ενέργεια κουμπιού"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
-#, fuzzy
-#| msgid ""
-#| "EDID information of the monitor the touchscreen is mapped to. Must be in "
-#| "the format [vendor, product, serial]. [\"\",\"\",\"\"] disables mapping."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:222
+msgid "Stylus button action, this button is located along the pen handle."
+msgstr ""
+"Ενέργεια κουμπιού γραφίδας, αυτό το κουμπί βρίσκεται κατά μήκος της λαβής "
+"της γραφίδας."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
+msgid "Secondary button action"
+msgstr "Ενέργεια δευτερεύοντος κουμπιού"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:227
+msgid ""
+"Secondary stylus button action, this button is located along the pen handle "
+"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
+"Inking Pen only have one button, this setting is ineffective on those."
+msgstr ""
+"Ενέργεια δευτερεύοντος κουμπιού γραφίδας, αυτό το κουμπί βρίσκεται κατά "
+"μήκος της λαβής της γραφίδας σε ορισμένες γραφίδες όπως το Grip Pen. Άλλες "
+"γραφίδες όπως το Airbrush Pen ή το Inking Pen έχουν μόνο ένα κουμπί, αυτή η "
+"ρύθμιση δεν έχει αποτέλεσμα σε αυτές."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:231
+msgid "Tertiary button action"
+msgstr "Ενέργεια τριτεύοντος κουμπιού"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
+msgid ""
+"Tertiary stylus button action, this button is located along the pen handle "
+"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
+"buttons, this setting is ineffective on those."
+msgstr ""
+"Ενέργεια τριτεύοντος κουμπιού γραφίδας, αυτό το κουμπί βρίσκεται κατά μήκος "
+"της λαβής της γραφίδας σε ορισμένες γραφίδες όπως το 3D Pen. Άλλες γραφίδες "
+"όπως το Grip Pen έχουν μόνο δύο κουμπιά, αυτή η ρύθμιση δεν έχει αποτέλεσμα "
+"σε αυτές."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:236
+msgid "Key combination for the primary button"
+msgstr "Συνδυασμός πλήκτρων για το πρωτεύον κουμπί"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+msgid "Key combination for the secondary button"
+msgstr "Συνδυασμός πλήκτρων για το δευτερεύον κουμπί"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
+msgid "Key combination for the tertiary button"
+msgstr "Συνδυασμός πλήκτρων για το τριτεύον κουμπί"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:253
+msgid "Pad button action type"
+msgstr "Τύπος ενέργειας κουμπιού pad"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:254
+msgid "The type of action triggered by the button being pressed."
+msgstr "Το είδος της ενέργειας που ενεργοποιείται από το πάτημα του κουμπιού."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:258
+msgid "Key combination for the custom action"
+msgstr "Ο συνδυασμός πλήκτρων για την προσαρμοσμένη ενέργεια"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:265
+msgid "Touchscreen output mapping"
+msgstr "Αντιστοίχιση εξόδου οθόνης αφής"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
 msgid ""
 "EDID information of the output the touchscreen is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
 "mapping."
 msgstr ""
-"Πληροφορίες EDID της οθόνης στην οποία αντιστοιχίζεται η οθόνη αφής. Πρέπει "
-"να είναι στη μορφή [πωλητής, προϊόν, σειριακός]. Το [\"\",\"\",\"\"] "
-"απενεργοποιεί την αντιστοίχιση."
+"Πληροφορίες EDID της εξόδου στην οποία αντιστοιχίζεται η οθόνη αφής. Πρέπει "
+"να είναι στη μορφή [κατασκευαστής, προϊόν, σειριακός]. Το [\"\",\"\",\"\"] "
+"βασίζεται στην αυτόματη αντιστοίχιση."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:227
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
 msgid "Mouse wheel emulation button. 0 to disable the feature."
 msgstr ""
-"Πλήκτρο προσομοίωσης τροχού του ποντικιού. Το 0 απενεργοποιεί το γνώρισμα."
+"Κουμπί προσομοίωσης τροχού του ποντικιού. Το 0 απενεργοποιεί τη λειτουργία."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:231
-#, fuzzy
-#| msgid "Mouse wheel emulation button. 0 to disable the feature."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
 msgid "Mouse wheel emulation button lock"
-msgstr ""
-"Πλήκτρο προσομοίωσης τροχού του ποντικιού. Το 0 απενεργοποιεί το γνώρισμα."
+msgstr "Κλείδωμα κουμπιού προσομοίωσης τροχού ποντικιού"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
 msgid ""
 "Set this to TRUE to enable button locking for the wheel emulation button. If "
 "enabled, the first click of the button enables scrolling, the second click "
 "disables scrolling again."
 msgstr ""
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να ενεργοποιήσετε το κλείδωμα κουμπιού για το "
+"κουμπί προσομοίωσης τροχού. Εάν ενεργοποιηθεί, το πρώτο κλικ του κουμπιού "
+"ενεργοποιεί την κύλιση, το δεύτερο κλικ απενεργοποιεί την κύλιση ξανά."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
 msgid ""
 "Acceleration profile used for the trackball. The acceleration profile can be "
 "set to either default (“default”) which uses the default acceleration "
@@ -2426,21 +2501,24 @@ msgid ""
 "adapts the acceleration depending on the movement. If the trackball doesn’t "
 "support the configured profile, “default” will be used."
 msgstr ""
+"Προφίλ επιτάχυνσης που χρησιμοποιείται για το trackball. Το προφίλ "
+"επιτάχυνσης μπορεί να οριστεί είτε σε προεπιλογή («default»), το οποίο "
+"χρησιμοποιεί το προεπιλεγμένο προφίλ επιτάχυνσης, επίπεδο («flat»), το οποίο "
+"επιταχύνει κατά έναν σταθερό παράγοντα ανάλογα με τη συσκευή που προκύπτει "
+"από τη ρυθμισμένη ταχύτητα, είτε προσαρμοστικό («adaptive»), το οποίο "
+"προσαρμόζει την επιτάχυνση ανάλογα με την κίνηση. Αν το trackball δεν "
+"υποστηρίζει το ρυθμισμένο προφίλ, θα χρησιμοποιηθεί το «default»."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:249
-#, fuzzy
-#| msgid ""
-#| "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
-#| "\"unaccelerated\" to \"fast\"). A value of 0 is the system default."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
 msgstr ""
-"Η ταχύτητα δείκτη για τα ποντίκια. Αποδεκτές τιμές είναι στην περιοχή "
-"[-1..1] (από \"χωρίς επιτάχυνση\" μέχρι \"γρήγορη\"). Η τιμή 0 είναι η "
-"προεπιλογή του συστήματος."
+"Η ταχύτητα δείκτη για τους μοχλούς κατάδειξης (pointing sticks). Οι "
+"αποδεκτές τιμές είναι στο εύρος [-1..1] (από «χωρίς επιτάχυνση» έως "
+"«γρήγορη»). Η τιμή 0 είναι η προεπιλογή του συστήματος."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:255
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:301
 msgid ""
 "Acceleration profile used for the pointing stick. The acceleration profile "
 "can be set to either default (“default”) which uses the default acceleration "
@@ -2449,30 +2527,37 @@ msgid ""
 "adapts the acceleration depending on the movement. If the pointing stick "
 "doesn’t support the configured profile, “default” will be used."
 msgstr ""
+"Προφίλ επιτάχυνσης που χρησιμοποιείται για τον μοχλό κατάδειξης (pointing "
+"stick). Το προφίλ επιτάχυνσης μπορεί να οριστεί είτε σε προεπιλογή "
+"(«default»), το οποίο χρησιμοποιεί το προεπιλεγμένο προφίλ επιτάχυνσης, "
+"επίπεδο («flat»), το οποίο επιταχύνει κατά έναν σταθερό παράγοντα ανάλογα με "
+"τη συσκευή που προκύπτει από τη ρυθμισμένη ταχύτητα, είτε προσαρμοστικό "
+"(«adaptive»), το οποίο προσαρμόζει την επιτάχυνση ανάλογα με την κίνηση. Αν "
+"ο μοχλός κατάδειξης δεν υποστηρίζει το ρυθμισμένο προφίλ, θα χρησιμοποιηθεί "
+"το «default»."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:259
-#, fuzzy
-#| msgid "Click method"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid "Scrolling method"
-msgstr "Μέθοδος κλικ"
+msgstr "Μέθοδος κύλισης"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:306
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
 "which disables scrolling, or middle-button (“on-button-down”) which enables "
 "scrolling whilst the middle button is held down."
 msgstr ""
+"Μέθοδος κύλισης που χρησιμοποιείται για τους μοχλούς κατάδειξης. Η μέθοδος "
+"κύλισης μπορεί να οριστεί είτε σε προεπιλογή («default»), που χρησιμοποιεί "
+"την προεπιλεγμένη μέθοδο, καμία («none»), που απενεργοποιεί την κύλιση, "
+"είτε σε μεσαίο κουμπί («on-button-down»), που ενεργοποιεί την κύλιση ενώ το "
+"μεσαίο κουμπί είναι πατημένο."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:6
 msgid "Controls visibility of personal information"
 msgstr "Ελέγχει την ορατότητα των προσωπικών πληροφοριών"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:7
-#, fuzzy
-#| msgid ""
-#| "If set to true, the system will make an effort to not divulge the user's "
-#| "identity on screen or on the network."
 msgid ""
 "If set to true, the system will make an effort to not divulge the user’s "
 "identity on screen or on the network."
@@ -2493,32 +2578,24 @@ msgid "Whether to remove old files from the trash automatically"
 msgstr "Εάν θα αφαιρούνται τα παλιά αρχεία από τα απορρίμματα αυτόματα"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:18
-#, fuzzy
-#| msgid ""
-#| "If TRUE, automatically remove files from the trash when they are older "
-#| "than 'old-files-age' days."
 msgid ""
 "If TRUE, automatically remove files from the trash when they are older than "
 "“old-files-age” days."
 msgstr ""
-"Εάν είναι ΑΛΗΘΕΣ, αφαιρούνται αυτόματα τα αρχεία από τα απορρίμματα όταν "
-"είναι παλιότερα από την 'ηλικία των παλιών αρχείων' σε ημέρες."
+"Εάν είναι ΑΛΗΘΕΣ (TRUE), αφαιρούνται αυτόματα τα αρχεία από τα απορρίμματα "
+"όταν είναι παλαιότερα από «old-files-age» ημέρες."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:23
 msgid "Whether to remove old temporary files automatically"
-msgstr "Εάν θα αφαιρούνται τα παλιά προσωρινά αρχεία αυτόματα"
+msgstr "Εάν θα αφαιρούνται αυτόματα τα παλιά προσωρινά αρχεία"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:24
-#, fuzzy
-#| msgid ""
-#| "If TRUE, automatically remove temporary files when they are older than "
-#| "'old-files-age' days."
 msgid ""
 "If TRUE, automatically remove temporary files when they are older than “old-"
 "files-age” days."
 msgstr ""
-"Εάν είναι ΑΛΗΘΕΣ, αφαιρούνται αυτόματα τα προσωρινά αρχεία, όταν είναι "
-"παλιότερα από την 'ηλικία των παλιών αρχείων' σε ημέρες."
+"Εάν είναι ΑΛΗΘΕΣ (TRUE), αφαιρούνται αυτόματα τα προσωρινά αρχεία όταν είναι "
+"παλαιότερα από «old-files-age» ημέρες."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:29
 msgid "Number of days to keep trash and temporary files"
@@ -2545,29 +2622,24 @@ msgid "Number of days to remember recently used files for"
 msgstr "Τα πρόσφατα χρησιμοποιημένα αρχεία θα κρατιούνται για τόσες ημέρες"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:42
-#, fuzzy
-#| msgid ""
-#| "Recently used files will be remembered for this many days. If set to 0, "
-#| "recent files will not be remembered; if set to -1, they will be retained "
-#| "indefinitively."
 msgid ""
 "Recently used files will be remembered for this many days. If set to 0, "
 "recent files will not be remembered; if set to -1, they will be retained "
 "indefinitely."
 msgstr ""
-"Πρόσφατα χρησιμοποιημένα αρχεία διατηρούνται για τόσες ημέρες. Εάν οριστεί "
-"σε 0, τα πρόσφατα αρχεία δεν διατηρούνται· εάν οριστεί σε -1, θα "
-"διατηρούνται απεριόριστα."
+"Τα πρόσφατα χρησιμοποιημένα αρχεία θα διατηρούνται για τόσες ημέρες. Εάν "
+"οριστεί σε 0, τα πρόσφατα αρχεία δεν θα διατηρούνται· εάν οριστεί σε -1, θα "
+"διατηρούνται επ' αόριστον."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:48
 msgid "Whether to remember application usage"
-msgstr "Εάν θα θυμάται την χρήση της εφαρμογής"
+msgstr "Εάν θα απομνημονεύεται η χρήση των εφαρμογών"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:49
 msgid "If FALSE, application usage will not be monitored and recorded."
 msgstr ""
-"Εάν είναι ΨΕΥΔΕΣ, η χρήση της εφαρμογής δεν θα παρακολουθείται και δεν θα "
-"καταγράφεται."
+"Εάν είναι ΨΕΥΔΕΣ (FALSE), η χρήση της εφαρμογής δεν θα παρακολουθείται και "
+"δεν θα καταγράφεται."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:54
 msgid "Send statistics when applications are removed or installed"
@@ -2578,8 +2650,8 @@ msgid ""
 "If FALSE, no anonymous installation or removal information will be sent to "
 "the vendor."
 msgstr ""
-"Αν είναι ΨΕΥΔΕΣ, δεν θα σταλεί καμία ανώνυμη εγκατάσταση ή απομάκρυνση "
-"πληροφοριών προς τον πωλητή."
+"Αν είναι ΨΕΥΔΕΣ (FALSE), δεν θα αποστέλλονται ανώνυμες πληροφορίες "
+"εγκατάστασης ή αφαίρεσης στον πωλητή."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:59
 msgid "Send reports of technical problems to the vendor"
@@ -2587,49 +2659,54 @@ msgstr "Αποστολή αναφορών τεχνικών προβλημάτω�
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:60
 msgid "If TRUE, anonymized reports will be sent automatically to the vendor."
-msgstr "Αν είναι ΑΛΗΘΕΣ, θα σταλούν αυτόματα ανώνυμες αναφορές στον πωλητή."
+msgstr ""
+"Αν είναι ΑΛΗΘΕΣ (TRUE), θα στέλνονται αυτόματα ανωνυμοποιημένες αναφορές "
+"στον πωλητή."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:64
 msgid "Don’t allow applications to access the microphone"
-msgstr ""
+msgstr "Να μην επιτρέπεται στις εφαρμογές η πρόσβαση στο μικρόφωνο"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:65
 msgid "If TRUE, applications should not use the microphone."
 msgstr ""
+"Αν είναι ΑΛΗΘΕΣ (TRUE), οι εφαρμογές δεν θα πρέπει να χρησιμοποιούν το "
+"μικρόφωνο."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:69
 msgid "Don’t allow applications to access the camera"
-msgstr ""
+msgstr "Να μην επιτρέπεται στις εφαρμογές η πρόσβαση στην κάμερα"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:70
-#, fuzzy
-#| msgid "If FALSE, application usage will not be monitored and recorded."
 msgid "If TRUE, applications should not use the camera."
 msgstr ""
-"Εάν είναι ΨΕΥΔΕΣ, η χρήση της εφαρμογής δεν θα παρακολουθείται και δεν θα "
-"καταγράφεται."
+"Αν είναι ΑΛΗΘΕΣ (TRUE), οι εφαρμογές δεν θα πρέπει να χρησιμοποιούν την "
+"κάμερα."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:74
 msgid "Don’t allow applications to output sound"
-msgstr ""
+msgstr "Να μην επιτρέπεται στις εφαρμογές η αναπαραγωγή ήχου"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:75
 msgid "If TRUE, applications should not make sound."
-msgstr ""
+msgstr "Αν είναι ΑΛΗΘΕΣ (TRUE), οι εφαρμογές δεν θα πρέπει να παράγουν ήχο."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:79
 msgid "Whether to protect USB devices"
-msgstr ""
+msgstr "Εάν θα προστατεύονται οι συσκευές USB"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:80
 msgid ""
 "If the USBGuard service is present and this setting is enabled, USB devices "
 "will be protected as configured in the usb-protection-level setting."
 msgstr ""
+"Εάν η υπηρεσία USBGuard είναι παρούσα και αυτή η ρύθμιση είναι "
+"ενεργοποιημένη, οι συσκευές USB θα προστατεύονται όπως έχει διαμορφωθεί στη "
+"ρύθμιση usb-protection-level."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:87
 msgid "When USB devices should be rejected"
-msgstr ""
+msgstr "Πότε θα πρέπει να απορρίπτονται οι συσκευές USB"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:88
 msgid ""
@@ -2637,12 +2714,13 @@ msgid ""
 "will be rejected; if set to “always”, all new USB devices will always be "
 "rejected."
 msgstr ""
+"Εάν οριστεί σε «lockscreen», οι νέες συσκευές USB θα απορρίπτονται μόνο όταν "
+"εμφανίζεται η οθόνη κλειδώματος· εάν οριστεί σε «always», όλες οι νέες "
+"συσκευές USB θα απορρίπτονται πάντα."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:95
-#, fuzzy
-#| msgid "Whether edge scrolling is enabled"
 msgid "Whether the privacy screen is enabled"
-msgstr "Αν είναι ενεργοποιημένη η κύλιση άκρου"
+msgstr "Εάν είναι ενεργοποιημένη η οθόνη απορρήτου"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:96
 msgid ""
@@ -2650,194 +2728,154 @@ msgid ""
 "enabled, the panels supporting this technology will be obscured from lateral "
 "view."
 msgstr ""
+"Εάν το υποκείμενο υλικό διαθέτει υποστήριξη οθόνης απορρήτου και αυτή η "
+"ρύθμιση είναι ενεργοποιημένη, τα πάνελ που υποστηρίζουν αυτήν την τεχνολογία "
+"θα είναι δυσδιάκριτα από πλάγια θέαση."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
-msgid "Activate when idle"
-msgstr "Ενεργοποίηση όταν είναι αδρανές"
+msgid "Enable restart/shutdown"
+msgstr "Ενεργοποίηση επανεκκίνησης/τερματισμού"
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
-#, fuzzy
-#| msgid ""
-#| "Set this to TRUE to activate the screensaver when the session is idle.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-#| "session idle-delay to 0 if you do not want to activate the screensaver."
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr ""
+"Να επιτρέπονται οι ενέργειες τερματισμού και επανεκκίνησης από την οθόνη "
+"κλειδώματος."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
+msgid "Activate when idle"
+msgstr "Ενεργοποίηση κατά την αδράνεια"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
-"Ορισμός αυτού σε ΑΛΗΘΕΣ για να ενεργοποιήσετε την προφύλαξη οθόνης, όταν η "
-"συνεδρία είναι αδρανής.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται. Ορίστε την org."
-"gnome.session idle-delay σε 0 εάν δεν θέλετε να ενεργοποιήσετε την προφύλαξη "
-"οθόνης."
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να ενεργοποιήσετε την προφύλαξη οθόνης, όταν "
+"η συνεδρία είναι αδρανής. ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και "
+"αγνοείται. Ορίστε το org.gnome.desktop.session idle-delay σε 0 εάν δεν "
+"θέλετε να ενεργοποιήσετε την προφύλαξη οθόνης."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "Κλείδωμα στην ενεργοποίηση"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr ""
 "Ορισμός αυτού σε ΑΛΗΘΕΣ για να κλειδώνει η οθόνη όταν ενεργοποιείται η "
 "προστασία οθόνης."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "Χρόνος πριν το κλείδωμα"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr ""
 "Ο αριθμός των δευτερολέπτων αφού ενεργοποιηθεί η προστασίας οθόνης πριν το "
 "κλείδωμα της οθόνης."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "Εμφάνιση πλήρους ονόματος στο κλείδωμα οθόνης"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
-#, fuzzy
-#| msgid ""
-#| "Whether the user's full name is shown in the lock screen or not. This "
-#| "only affects the screen shield, the name is always shown in the unlock "
-#| "dialog."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
 msgstr ""
-"Εάν θα εμφανίζεται το πλήρες όνομα του χρήστη στο κλείδωμα της οθόνης ή όχι. "
-"Αυτό επηρεάζει μόνο την θωράκιση της οθόνης, το όνομα εμφανίζεται πάντα στον "
-"ξεκλείδωτο διάλογο."
+"Εάν θα εμφανίζεται το πλήρες όνομα του χρήστη στην οθόνη κλειδώματος ή όχι. "
+"Αυτό επηρεάζει μόνο τη θωράκιση της οθόνης, το όνομα εμφανίζεται πάντα στον "
+"διάλογο ξεκλειδώματος."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Να επιτρέπεται η ενσωμάτωση πληκτρολογίου στο παράθυρο"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
-#, fuzzy
-#| msgid ""
-#| "Set this to TRUE to allow embedding a keyboard into the window when "
-#| "trying to unlock. The \"keyboard_command\" key must be set with the "
-#| "appropriate command.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
 "command. DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Ορισμός αυτού σε ΑΛΗΘΕΣ για να επιτρέπεται η ενσωμάτωση πληκτρολογίου στο "
-"παράθυρο κατά την προσπάθεια ξεκλειδώματος. Το κλειδί \"keyboard_command\" "
-"πρέπει να οριστεί με την κατάλληλη εντολή.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το πλήκτρο είναι παρωχημένο και αγνοείται."
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να επιτρέπεται η ενσωμάτωση πληκτρολογίου στο "
+"παράθυρο κατά την προσπάθεια ξεκλειδώματος. Το κλειδί «keyboard_command» "
+"πρέπει να οριστεί με την κατάλληλη εντολή. ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι "
+"παρωχημένο και αγνοείται."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Εντολή ενσωματωμένου πληκτρολογίου"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
-#, fuzzy
-#| msgid ""
-#| "The command that will be run, if the \"embedded_keyboard_enabled\" key is "
-#| "set to TRUE, to embed a keyboard widget into the window. This command "
-#| "should implement an XEMBED plug interface and output a window XID on the "
-#| "standard output.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
 "implement an XEMBED plug interface and output a window XID on the standard "
 "output. DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Αυτή η εντολή θα εκτελείται αν το κλειδί \"embedded_keyboard_enabled\" έχει "
-"οριστεί σε ΑΛΗΘΕΣ, ώστε να ενσωματωθεί το γραφικό συστατικό του "
-"πληκτρολογίου στο παράθυρο. Αυτή η εντολή θα πρέπει να εφαρμόζει μια διεπαφή "
-"προσθέτου XEMBED και να εξάγει ένα παράθυρο XID στην τυπική έξοδο.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το πλήκτρο είναι παρωχημένο και αγνοείται."
+"Η εντολή που θα εκτελεστεί, αν το κλειδί «embedded_keyboard_enabled» έχει "
+"οριστεί σε ΑΛΗΘΕΣ (TRUE), για την ενσωμάτωση ενός γραφικού στοιχείου "
+"πληκτρολογίου στο παράθυρο. Αυτή η εντολή θα πρέπει να υλοποιεί μια διεπαφή "
+"προσθέτου XEMBED και να εξάγει ένα XID παραθύρου στην τυπική έξοδο. "
+"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Να επιτρέπεται η αποσύνδεση"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
-#, fuzzy
-#| msgid ""
-#| "Set this to TRUE to offer an option in the unlock dialog to allow logging "
-#| "out after a delay. The delay is specified in the \"logout_delay\" key.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Ορισμός αυτού σε ΑΛΗΘΕΣ για να προσφέρεται μια επιλογή στο διάλογο "
-"ξεκλειδώματος για αποσύνδεση μετά από κάποια καθυστέρηση. Η καθυστέρηση "
-"καθορίζεται στο κλειδί \"logout_delay\".\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το πλήκτρο είναι παρωχημένο και αγνοείται."
+"Ορίστε το σε ΑΛΗΘΕΣ (TRUE) για να προσφέρεται μια επιλογή στον διάλογο "
+"ξεκλειδώματος για αποσύνδεση μετά από μια καθυστέρηση. Η καθυστέρηση "
+"καθορίζεται στο κλειδί «logout_delay». ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι "
+"παρωχημένο και αγνοείται."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "Χρόνος πριν την επιλογή αποσύνδεσης"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
-#, fuzzy
-#| msgid ""
-#| "The number of seconds after the screensaver activation before a logout "
-#| "option will appear in the unlock dialog. This key has effect only if the "
-#| "\"logout_enable\" key is set to TRUE.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored"
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
 "“logout_enable” key is set to TRUE. DEPRECATED: This key is deprecated and "
 "ignored"
 msgstr ""
-"Ο αριθμός των δευτερολέπτων αφού ενεργοποιηθεί η προστασία οθόνης, πριν να "
-"εμφανιστεί η επιλογή αποσύνδεσης στο διάλογο ξεκλειδώματος. Αυτό το κλειδί "
-"επιδρά μόνο αν το κλειδί \"logout_enable\" έχει ορισθεί σε ΑΛΗΘΕΣ.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται"
+"Ο αριθμός των δευτερολέπτων μετά την ενεργοποίηση της προφύλαξης οθόνης, "
+"πριν εμφανιστεί η επιλογή αποσύνδεσης στον διάλογο ξεκλειδώματος. Αυτό το "
+"κλειδί έχει ισχύ μόνο αν το κλειδί «logout_enable» έχει οριστεί σε ΑΛΗΘΕΣ "
+"(TRUE). ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "Εντολή αποσύνδεσης"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
-#, fuzzy
-#| msgid ""
-#| "The command to invoke when the logout button is clicked. This command "
-#| "should simply log the user out without any interaction. This key has "
-#| "effect only if the \"logout_enable\" key is set to TRUE.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
 "the “logout_enable” key is set to TRUE. DEPRECATED: This key is deprecated "
 "and ignored."
 msgstr ""
-"Η εντολή που θα κληθεί όταν πατιέται το κουμπί της αποσύνδεσης. Αυτή η "
-"εντολή θα πρέπει απλά να αποσυνδέει τον χρήστη χωρίς καμία άλλη "
-"αλληλεπίδραση. Αυτό το κλειδί δρα μόνο αν το κλειδί \"logout_enable\" "
-"ορισθεί σε ΑΛΗΘΕΣ.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι ξεπερασμένο και αγνοείται."
+"Η εντολή που θα κληθεί όταν πατηθεί το κουμπί της αποσύνδεσης. Αυτή η εντολή "
+"θα πρέπει απλά να αποσυνδέει τον χρήστη χωρίς καμία αλληλεπίδραση. Αυτό το "
+"κλειδί έχει ισχύ μόνο αν το κλειδί «logout_enable» έχει οριστεί σε ΑΛΗΘΕΣ "
+"(TRUE). ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "Να επιτρέπεται η αλλαγή χρήστη"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2845,25 +2883,64 @@ msgstr ""
 "Ορισμός αυτού σε ΑΛΗΘΕΣ για να προσφέρεται η επιλογή του διαλόγου "
 "ξεκλειδώματος στην αλλαγή σε διαφορετικό λογαριασμό χρήστη."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "Να επιτρέπεται η εμφάνιση του μηνύματος κατάστασης συνεδρίας"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
-#, fuzzy
-#| msgid ""
-#| "Allow the session status message to be displayed when the screen is "
-#| "locked.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored."
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
 "Να επιτρέπεται η εμφάνιση του μηνύματος κατάστασης συνεδρίας, όταν η οθόνη "
-"είναι κλειδωμένη.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι ξεπερασμένο και αγνοείται."
+"είναι κλειδωμένη. ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Ενεργοποίηση ιστορικού χρόνου οθόνης"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Ενεργοποίηση βασικής λειτουργικότητας χρόνου οθόνης, με καταγραφή δεδομένων "
+"χρήσης για προβολή ιστορικού."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Ενεργοποίηση ημερήσιου ορίου χρόνου οθόνης"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Ενεργοποίηση επιβολής ορίου χρόνου οθόνης στον χρήστη, όπως ορίζεται στο "
+"«daily-limit-seconds»."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Ημερήσιο όριο χρόνου οθόνης"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr ""
+"Το όριο του ημερήσιου χρόνου οθόνης που επιτρέπεται στον χρήστη, σε "
+"δευτερόλεπτα."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Κλίμακα του γκρι μόλις συμπληρωθεί το όριο"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Εάν θα μετατρέπεται η οθόνη σε κλίμακα του γκρι μόλις συμπληρωθεί το όριο "
+"χρόνου οθόνης του χρήστη."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2945,14 +3022,21 @@ msgid "Session type"
 msgstr "Τύπος συνεδρίας"
 
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
-#, fuzzy
-#| msgid ""
-#| "The name of the session to use. Known values are \"gnome\" and \"gnome-"
-#| "fallback\"."
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr ""
-"Το όνομα της συνεδρίας που θα χρησιμοποιηθεί. Γνωστές τιμές είναι \"gnome\" "
-"και \"gnome-fallback\"."
+"Το όνομα της συνεδρίας που θα χρησιμοποιηθεί. Γνωστή τιμή είναι η «gnome»."
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Ενεργοποίηση αποθήκευσης/επαναφοράς συνεδρίας"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Όταν είναι αληθές, οι εκτελούμενες εφαρμογές θα αποθηκεύονται κατά την "
+"αποσύνδεση και θα επαναφέρονται στην επόμενη σύνδεση."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -2985,6 +3069,8 @@ msgstr "Να επιτρέπεται η ένταση μεγαλύτερη από 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:22
 msgid "Whether volume can be set above 100%, using software amplification."
 msgstr ""
+"Εάν η ένταση μπορεί να οριστεί πάνω από το 100%, χρησιμοποιώντας ενίσχυση "
+"λογισμικού."
 
 #: schemas/org.gnome.desktop.thumbnail-cache.gschema.xml.in:6
 msgid ""
@@ -3160,15 +3246,13 @@ msgstr "Απόκρυψη όλων των κανονικών παραθύρων"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:136
 msgid "DEPRECATED: This key is deprecated and ignored."
-msgstr ""
+msgstr "ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και αγνοείται."
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:140
 msgid "Show the run command prompt"
 msgstr "Εμφάνιση προτροπής εντολής εκτέλεσης"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:144
-#, fuzzy
-#| msgid "Don't use"
 msgid "Don’t use"
 msgstr "Μην χρησιμοποιείτε"
 
@@ -3386,13 +3470,6 @@ msgstr ""
 "Μετατροπέας για χρήση στις τροποποιημένες ενέργειες πατήματος παραθύρων"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:9
-#, fuzzy
-#| msgid ""
-#| "Clicking a window while holding down this modifier key will move the "
-#| "window (left click), resize the window (middle click), or show the window "
-#| "menu (right click). The middle and right click operations may be swapped "
-#| "using the \"resize-with-right-button\" key. Modifier is expressed as <!"
-#| "[CDATA[\"<Alt>\"]]> or <![CDATA[\"<Super>\"]]> for example."
 msgid ""
 "Clicking a window while holding down this modifier key will move the window "
 "(left click), resize the window (middle click), or show the window menu "
@@ -3401,45 +3478,32 @@ msgid ""
 "“<Super>” for example."
 msgstr ""
 "Κάνοντας κλικ σε ένα παράθυρο ενώ κρατάτε πατημένο αυτό το τροποποιητικό "
-"πλήκτρο θα μετακινήσει το παράθυρο (αριστερό πάτημα), θα αυξομειώσει το "
-"παράθυρο (μεσαίο πάτημα) ή θα εμφανιστεί το μενού παραθύρου (δεξί πάτημα). "
-"Οι λειτουργίες για το μεσαίο και το δεξί πλήκτρο μπορούν να αντιμετατεθούν "
-"με χρήση του κλειδιού \"resize-with-right-button\". Ο μετατροπέας εκφράζεται "
-"για παράδειγμα ως <![CDATA[\"<Alt>\"]]> ή <![CDATA[\"<Super>\"]]>."
+"πλήκτρο θα μετακινήσει το παράθυρο (αριστερό κλικ), θα αυξομειώσει το "
+"παράθυρο (μεσαίο κλικ) ή θα εμφανίσει το μενού παραθύρου (δεξί κλικ). Οι "
+"λειτουργίες για το μεσαίο και το δεξί πλήκτρο μπορούν να αντιμετατεθούν με "
+"χρήση του κλειδιού «resize-with-right-button». Ο τροποποιητής εκφράζεται για "
+"παράδειγμα ως «<Alt>» ή «<Super>»."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:19
 msgid "Whether to resize with the right button"
 msgstr "Εάν θα αυξομειώνεται με το δεξί κουμπί"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:20
-#, fuzzy
-#| msgid ""
-#| "Set this to true to resize with the right button and show a menu with the "
-#| "middle button while holding down the key given in \"mouse-button-"
-#| "modifier\"; set it to false to make it work the opposite way around."
 msgid ""
 "Set this to true to resize with the right button and show a menu with the "
 "middle button while holding down the key given in “mouse-button-modifier”; "
 "set it to false to make it work the opposite way around."
 msgstr ""
-"Καθορίστε ως αληθές για αυξομείωση με το δεξί πλήκτρο και για εμφάνιση μενού "
-"με το μεσαίο πλήκτρο ενώ έχετε πατημένο το δοσμένο πλήκτρο στο \"mouse-"
-"button-modifier\"· ορίστε το σε ψευδές για να έχετε την αντίθετη συμπεριφορά."
+"Ορίστε το σε αληθές (true) για αυξομείωση με το δεξί κουμπί και για εμφάνιση "
+"μενού με το μεσαίο κουμπί ενώ έχετε πατημένο το πλήκτρο που δίνεται στο "
+"«mouse-button-modifier»· ορίστε το σε ψευδές (false) για να έχετε την "
+"αντίθετη συμπεριφορά."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:29
 msgid "Arrangement of buttons on the titlebar"
 msgstr "Διάταξη των κουμπιών στη γραμμή τίτλου"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:30
-#, fuzzy
-#| msgid ""
-#| "Arrangement of buttons on the titlebar. The value should be a string, "
-#| "such as \"menu:minimize,maximize,spacer,close\"; the colon separates the "
-#| "left corner of the window from the right corner, and the button names are "
-#| "comma-separated. Duplicate buttons are not allowed. Unknown button names "
-#| "are silently ignored so that buttons can be added in future metacity "
-#| "versions without breaking older versions. A special spacer tag can be "
-#| "used to insert some space between two adjacent buttons."
 msgid ""
 "Arrangement of buttons on the titlebar. The value should be a string, such "
 "as “menu:minimize,maximize,spacer,close”; the colon separates the left "
@@ -3450,26 +3514,19 @@ msgid ""
 "some space between two adjacent buttons."
 msgstr ""
 "Διάταξη των κουμπιών στη γραμμή τίτλου. Η τιμή θα πρέπει να είναι "
-"συμβολοσειρά, όπως \"menu:minimize,maximize, spacer, close\"· η άνω κάτω "
-"τελεία χωρίζει την αριστερή γωνία του παραθύρου από τη δεξιά γωνία και τα "
-"ονόματα κουμπιών χωρίζονται με κόμμα. Δεν επιτρέπονται διπλά κουμπιά. "
-"Άγνωστα ονόματα κουμπιών αγνοούνται σιωπηλά έτσι ώστε να μπορούν να "
-"προστεθούν κουμπιά σε μελλοντικές εκδόσεις του metacity, χωρίς να χαλάνε οι "
-"προηγούμενες εκδόσεις. Μια ειδική ετικέτα χώρου μπορεί να χρησιμοποιηθεί για "
-"να εισάγει κενό ανάμεσα σε δύο γειτονικά κουμπιά."
+"συμβολοσειρά, όπως «menu:minimize,maximize,spacer,close»· η άνω κάτω τελεία "
+"χωρίζει την αριστερή γωνία του παραθύρου από τη δεξιά γωνία και τα ονόματα "
+"κουμπιών χωρίζονται με κόμμα. Δεν επιτρέπονται διπλά κουμπιά. Άγνωστα "
+"ονόματα κουμπιών αγνοούνται σιωπηλά έτσι ώστε να μπορούν να προστεθούν "
+"κουμπιά σε μελλοντικές εκδόσεις του metacity, χωρίς να χαλάνε οι "
+"προηγούμενες εκδόσεις. Μια ειδική ετικέτα χώρου (spacer) μπορεί να "
+"χρησιμοποιηθεί για να εισάγει κενό ανάμεσα σε δύο γειτονικά κουμπιά."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:43
 msgid "Window focus mode"
 msgstr "Λειτουργία εστίασης παραθύρου"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:44
-#, fuzzy
-#| msgid ""
-#| "The window focus mode indicates how windows are activated. It has three "
-#| "possible values; \"click\" means windows must be clicked in order to "
-#| "focus them, \"sloppy\" means windows are focused when the mouse enters "
-#| "the window, and \"mouse\" means windows are focused when the mouse enters "
-#| "the window and unfocused when the mouse leaves the window."
 msgid ""
 "The window focus mode indicates how windows are activated. It has three "
 "possible values; “click” means windows must be clicked in order to focus "
@@ -3478,49 +3535,33 @@ msgid ""
 "unfocused when the mouse leaves the window."
 msgstr ""
 "Η λειτουργία εστίασης παραθύρου δείχνει τον τρόπο ενεργοποίησης των "
-"παραθύρων. Έχει τρεις πιθανές τιμές· \"πάτημα\" σημαίνει ότι πρέπει να "
-"πατηθεί στα παράθυρα για να εστιάζονται, \"πρόχειρο\" σημαίνει ότι τα "
-"παράθυρα εστιάζονται όταν το ποντίκι μπαίνει στο παράθυρο και \"ποντίκι\" "
-"σημαίνει ότι τα παράθυρα εστιάζονται όταν το ποντίκι μπαίνει στο παράθυρο "
-"και απεστιάζονται όταν το ποντίκι αφήνει το παράθυρο."
+"παραθύρων. Έχει τρεις πιθανές τιμές· «click» σημαίνει ότι πρέπει να γίνει "
+"κλικ στα παράθυρα για να εστιάζονται, «sloppy» σημαίνει ότι τα παράθυρα "
+"εστιάζονται όταν το ποντίκι μπαίνει στο παράθυρο και «mouse» σημαίνει ότι τα "
+"παράθυρα εστιάζονται όταν το ποντίκι μπαίνει στο παράθυρο και απεστιάζονται "
+"όταν το ποντίκι φεύγει από το παράθυρο."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:55
 msgid "Control how new windows get focus"
 msgstr "Έλεγχος λήψης εστίασης από νέα παράθυρα"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:56
-#, fuzzy
-#| msgid ""
-#| "This option provides additional control over how newly created windows "
-#| "get focus. It has two possible values; \"smart\" applies the user's "
-#| "normal focus mode, and \"strict\" results in windows started from a "
-#| "terminal not being given focus."
 msgid ""
 "This option provides additional control over how newly created windows get "
 "focus. It has two possible values; “smart” applies the user’s normal focus "
 "mode, and “strict” results in new windows not being given focus "
 "automatically."
 msgstr ""
-"Αυτή η επιλογή παρέχει πρόσθετο έλεγχο στο πώς τα νεοδημιουργούμενα παράθυρα "
-"εστιάζονται. Έχει δύο δυνατές τιμές· \"smart\" εφαρμόζει την κανονική "
-"λειτουργία εστίασης του χρήστη και \"strict\" που καταλήγει σε παράθυρα που "
-"ξεκίνησαν από τερματικό χωρίς εστίαση."
+"Αυτή η επιλογή παρέχει πρόσθετο έλεγχο στο πώς εστιάζονται τα "
+"νεοδημιουργούμενα παράθυρα. Έχει δύο δυνατές τιμές· «smart» εφαρμόζει την "
+"κανονική λειτουργία εστίασης του χρήστη και «strict» που έχει ως αποτέλεσμα "
+"τα νέα παράθυρα να μην λαμβάνουν εστίαση αυτόματα."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:65
 msgid "Whether windows should be raised when their client area is clicked"
-msgstr ""
-"Αν τα παράθυρα πρέπει να ανυψώνονται όταν η περιοχή πελάτη τους πατιέται"
+msgstr "Αν τα παράθυρα πρέπει να ανυψώνονται όταν γίνει κλικ στην περιοχή πελάτη"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:68
-#, fuzzy
-#| msgid ""
-#| "The default, true, indicates that a window will be raised whenever its "
-#| "client area or its frame is clicked.\n"
-#| "\n"
-#| "Setting this to false means that a window will not be raised if it is "
-#| "clicked on the client area. To raise it, one can click anywhere in the "
-#| "window's frame, or Super-click on any part of the window. This mode is "
-#| "useful if one uses many overlapping windows."
 msgid ""
 "The default, true, indicates that a window will be raised whenever its "
 "client area or its frame is clicked. Setting this to false means that a "
@@ -3528,31 +3569,19 @@ msgid ""
 "one can click anywhere in the window’s frame, or Super-click on any part of "
 "the window. This mode is useful if one uses many overlapping windows."
 msgstr ""
-"Η προεπιλογή, αληθές, δείχνει ότι ένα παράθυρο θα ανυψωθεί όποτε η περιοχή "
-"πελάτη του ή το πλαίσιο του πατηθεί.\n"
-"\n"
-"Ο ορισμός του σε ψευδές σημαίνει ότι ένα παράθυρο δεν θα ανυψωθεί, αν "
-"πατηθεί στην περιοχή πελάτη. Για να το ανυψώσετε, μπορείτε να πατήσετε "
-"οπουδήποτε στο πλαίσιο του παραθύρου, ή να πατήσετε το πλήκτρο λογότυπου σε "
-"οποιοδήποτε τμήμα του παραθύρου. Αυτή η κατάσταση είναι χρήσιμη αν κάποιος "
-"χρησιμοποιεί πολλά επικαλυπτόμενα παράθυρα."
+"Η προεπιλογή, αληθές (true), δείχνει ότι ένα παράθυρο θα ανυψωθεί όποτε "
+"γίνει κλικ στην περιοχή πελάτη του ή στο πλαίσιο του. Ο ορισμός του σε "
+"ψευδές (false) σημαίνει ότι ένα παράθυρο δεν θα ανυψωθεί, αν γίνει κλικ στην "
+"περιοχή πελάτη. Για να το ανυψώσετε, μπορείτε να κάνετε κλικ οπουδήποτε στο "
+"πλαίσιο του παραθύρου, ή Super-κλικ σε οποιοδήποτε τμήμα του παραθύρου. Αυτή "
+"η κατάσταση είναι χρήσιμη αν κάποιος χρησιμοποιεί πολλά επικαλυπτόμενα "
+"παράθυρα."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:82
 msgid "Action on title bar double-click"
 msgstr "Ενέργεια κατά το διπλό κλικ στη γραμμή τίτλου"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:83
-#, fuzzy
-#| msgid ""
-#| "This option determines the effects of double-clicking on the title bar.\n"
-#| "\n"
-#| "Current valid options are 'toggle-shade', which will shade/unshade the "
-#| "window, 'toggle-maximize' which will maximize/unmaximize the window, "
-#| "'toggle-maximize-horizontally' and 'toggle-maximize-vertically' which "
-#| "will maximize/unmaximize the window in that direction only, 'minimize' "
-#| "which will minimize the window, 'shade' which will roll the window up, "
-#| "'menu' which will display the window menu, 'lower' which will put the "
-#| "window behind all the others, and 'none' which will not do anything."
 msgid ""
 "This option determines the effects of double-clicking on the title bar. "
 "Current valid options are “toggle-maximize” which will maximize/unmaximize "
@@ -3562,34 +3591,19 @@ msgid ""
 "“lower” which will put the window behind all the others, and “none” which "
 "will not do anything."
 msgstr ""
-"Αυτή η επιλογή καθορίζει τα αποτελέσματα του διπλού πατήματος στη γραμμή "
-"τίτλου.\n"
-"\n"
-"Οι τρέχουσες έγκυρες επιλογές είναι 'toggle-shade', που θα σκιάζει/"
-"αποσκιάζει το παράθυρο, 'toggle-maximize' που θα μεγιστοποιεί/"
-"απομεγιστοποιεί το παράθυρο, 'toggle-maximize-horizontally' και 'toggle-"
-"maximize-vertically' που θα μεγιστοποιεί/απομεγιστοποιεί το παράθυρο μόνο σε "
-"αυτή την κατεύθυνση, 'minimize' που θα ελαχιστοποιεί το παράθυρο, 'shade' "
-"που θα κυλίσει το παράθυρο προς τα πάνω, 'menu' που θα εμφανίζει το μενού "
-"του παραθύρου, 'lower' που θα βάζει το παράθυρο πίσω από όλα τα άλλα και "
-"'none' που δεν θα κάνει τίποτα."
+"Αυτή η επιλογή καθορίζει τα αποτελέσματα του διπλού κλικ στη γραμμή τίτλου. "
+"Οι τρέχουσες έγκυρες επιλογές είναι «toggle-maximize» που θα μεγιστοποιεί/"
+"απομεγιστοποιεί το παράθυρο, «toggle-maximize-horizontally» και «toggle-"
+"maximize-vertically» που θα μεγιστοποιεί/απομεγιστοποιεί το παράθυρο μόνο σε "
+"αυτή την κατεύθυνση, «minimize» που θα ελαχιστοποιεί το παράθυρο, «menu» που "
+"θα εμφανίζει το μενού του παραθύρου, «lower» που θα βάζει το παράθυρο πίσω "
+"από όλα τα άλλα και «none» που δεν θα κάνει τίποτα."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:105
 msgid "Action on title bar middle-click"
 msgstr "Ενέργεια στο μεσαίο κλικ στη γραμμή τίτλου"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:106
-#, fuzzy
-#| msgid ""
-#| "This option determines the effects of middle-clicking on the title bar.\n"
-#| "\n"
-#| "Current valid options are 'toggle-shade', which will shade/unshade the "
-#| "window, 'toggle-maximize' which will maximize/unmaximize the window, "
-#| "'toggle-maximize-horizontally' and 'toggle-maximize-vertically' which "
-#| "will maximize/unmaximize the window in that direction only, 'minimize' "
-#| "which will minimize the window, 'shade' which will roll the window up, "
-#| "'menu' which will display the window menu, 'lower' which will put the "
-#| "window behind all the others, and 'none' which will not do anything."
 msgid ""
 "This option determines the effects of middle-clicking on the title bar. "
 "Current valid options are “toggle-maximize” which will maximize/unmaximize "
@@ -3599,34 +3613,19 @@ msgid ""
 "“lower” which will put the window behind all the others, and “none” which "
 "will not do anything."
 msgstr ""
-"Αυτή η επιλογή καθορίζει τα αποτελέσματα του μεσαίου πατήματος στη γραμμή "
-"τίτλου.\n"
-"\n"
-"Οι τρέχουσες έγκυρες επιλογές είναι 'toggle-shade', που θα σκιάζει/"
-"αποσκιάζει το παράθυρο, 'toggle-maximize' που θα μεγιστοποιεί/"
-"απομεγιστοποιεί το παράθυρο, 'toggle-maximize-horizontally' και 'toggle-"
-"maximize-vertically' που θα μεγιστοποιεί/απομεγιστοποιεί το παράθυρο μόνο σε "
-"αυτή την κατεύθυνση, 'minimize' που θα ελαχιστοποιεί το παράθυρο, 'shade' "
-"που θα κυλίσει το παράθυρο προς τα πάνω, 'menu' που θα εμφανίζει το μενού "
-"του παραθύρου, 'lower' που θα βάζει το παράθυρο πίσω από όλα τα άλλα, και "
-"'none' που δεν θα κάνει τίποτα."
+"Αυτή η επιλογή καθορίζει τα αποτελέσματα του μεσαίου κλικ στη γραμμή τίτλου. "
+"Οι τρέχουσες έγκυρες επιλογές είναι «toggle-maximize» που θα μεγιστοποιεί/"
+"απομεγιστοποιεί το παράθυρο, «toggle-maximize-horizontally» και «toggle-"
+"maximize-vertically» που θα μεγιστοποιεί/απομεγιστοποιεί το παράθυρο μόνο σε "
+"αυτή την κατεύθυνση, «minimize» που θα ελαχιστοποιεί το παράθυρο, «menu» που "
+"θα εμφανίζει το μενού του παραθύρου, «lower» που θα βάζει το παράθυρο πίσω "
+"από όλα τα άλλα και «none» που δεν θα κάνει τίποτα."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:129
 msgid "Action on title bar right-click"
 msgstr "Ενέργεια με δεξί κλικ στη γραμμή τίτλου"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:130
-#, fuzzy
-#| msgid ""
-#| "This option determines the effects of right-clicking on the title bar.\n"
-#| "\n"
-#| "Current valid options are 'toggle-shade', which will shade/unshade the "
-#| "window, 'toggle-maximize' which will maximize/unmaximize the window, "
-#| "'toggle-maximize-horizontally' and 'toggle-maximize-vertically' which "
-#| "will maximize/unmaximize the window in that direction only, 'minimize' "
-#| "which will minimize the window, 'shade' which will roll the window up, "
-#| "'menu' which will display the window menu, 'lower' which will put the "
-#| "window behind all the others, and 'none' which will not do anything."
 msgid ""
 "This option determines the effects of right-clicking on the title bar. "
 "Current valid options are “toggle-maximize” which will maximize/unmaximize "
@@ -3636,40 +3635,30 @@ msgid ""
 "“lower” which will put the window behind all the others, and “none” which "
 "will not do anything."
 msgstr ""
-"Αυτή η επιλογή καθορίζει τα αποτελέσματα του δεξιού πατήματος στη γραμμή "
-"τίτλου.\n"
-"\n"
-"Οι τρέχουσες έγκυρες επιλογές είναι 'toggle-shade', που θα σκιάζει/"
-"αποσκιάζει το παράθυρο, 'toggle-maximize' που θα μεγιστοποιεί/"
-"απομεγιστοποιεί το παράθυρο, 'toggle-maximize-horizontally' και 'toggle-"
-"maximize-vertically' που θα μεγιστοποιεί/απομεγιστοποιεί το παράθυρο μόνο σε "
-"αυτή την κατεύθυνση, 'minimize' που θα ελαχιστοποιεί το παράθυρο, 'shade' "
-"που θα κυλίσει το παράθυρο προς τα πάνω, 'menu' που θα εμφανίζει το μενού "
-"του παραθύρου, 'lower' που θα βάζει το παράθυρο πίσω από όλα τα άλλα, και "
-"'none' που δεν θα κάνει τίποτα."
+"Αυτή η επιλογή καθορίζει τα αποτελέσματα του δεξιού κλικ στη γραμμή τίτλου. "
+"Οι τρέχουσες έγκυρες επιλογές είναι «toggle-maximize» που θα μεγιστοποιεί/"
+"απομεγιστοποιεί το παράθυρο, «toggle-maximize-horizontally» και «toggle-"
+"maximize-vertically» που θα μεγιστοποιεί/απομεγιστοποιεί το παράθυρο μόνο σε "
+"αυτή την κατεύθυνση, «minimize» που θα ελαχιστοποιεί το παράθυρο, «menu» που "
+"θα εμφανίζει το μενού του παραθύρου, «lower» που θα βάζει το παράθυρο πίσω "
+"από όλα τα άλλα και «none» που δεν θα κάνει τίποτα."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:152
 msgid "Automatically raises the focused window"
 msgstr "Αυτόματη ανύψωση του εστιασμένου παράθυρου"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:153
-#, fuzzy
-#| msgid ""
-#| "If set to true, and the focus mode is either \"sloppy\" or \"mouse\" then "
-#| "the focused window will be automatically raised after a delay specified "
-#| "by the auto-raise-delay key. This is not related to clicking on a window "
-#| "to raise it, nor to entering a window during drag-and-drop."
 msgid ""
 "If set to true, and the focus mode is either “sloppy” or “mouse” then the "
 "focused window will be automatically raised after a delay specified by the "
 "auto-raise-delay key. This is not related to clicking on a window to raise "
 "it, nor to entering a window during drag-and-drop."
 msgstr ""
-"Αν τεθεί σε αληθές και η λειτουργία εστίασης είναι \"sloppy\" ή \"mouse\", "
-"τότε το εστιασμένο παράθυρο να ανυψωθεί αυτόματα μετά από μια καθυστέρηση "
-"που καθορίζεται από το κλειδί auto-raise-delay. Αυτό δεν σχετίζεται με το "
-"πάτημα σε παράθυρο για ανύψωση του, ούτε με την είσοδο παραθύρου κατά τη "
-"μεταφορά και απόθεση."
+"Αν οριστεί σε αληθές (true) και η λειτουργία εστίασης είναι είτε «sloppy» "
+"είτε «mouse», τότε το εστιασμένο παράθυρο θα ανυψωθεί αυτόματα μετά από μια "
+"καθυστέρηση που καθορίζεται από το κλειδί auto-raise-delay. Αυτό δεν "
+"σχετίζεται με το κλικ σε παράθυρο για ανύψωσή του, ούτε με την είσοδο σε "
+"παράθυρο κατά τη μεταφορά και απόθεση."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:163
 msgid "Delay in milliseconds for the auto raise option"
@@ -3688,20 +3677,13 @@ msgid "Current theme"
 msgstr "Τρέχον θέμα"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:172
-#, fuzzy
-#| msgid ""
-#| "The theme determines the appearance of window borders, titlebar, and so "
-#| "forth.\n"
-#| "\n"
-#| "DEPRECATED: This key is deprecated and ignored."
 msgid ""
 "The theme determines the appearance of window borders, titlebar, and so "
 "forth. DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Το θέμα καθορίζει την εμφάνιση των περιγραμμάτων παραθύρου, της γραμμής "
-"τίτλου κοκ.\n"
-"\n"
-"ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και παραβλέπεται."
+"Το θέμα καθορίζει την εμφάνιση των περιγραμμάτων του παραθύρου, της γραμμής "
+"τίτλου και ούτω καθεξής. ΠΑΡΩΧΗΜΕΝΟ: Αυτό το κλειδί είναι παρωχημένο και "
+"αγνοείται."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:181
 msgid "Use standard system font in window titles"
@@ -3751,55 +3733,33 @@ msgid "System Bell is Audible"
 msgstr "Το κουδούνι συστήματος είναι ακουστό"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:210
-#, fuzzy
-#| msgid ""
-#| "Determines whether applications or the system can generate audible "
-#| "'beeps'; may be used in conjunction with 'visual bell' to allow silent "
-#| "'beeps'."
 msgid ""
 "Determines whether applications or the system can generate audible “beeps”; "
 "may be used in conjunction with “visual bell” to allow silent “beeps”."
 msgstr ""
-"Καθορίζει αν οι εφαρμογές ή το σύστημα μπορούν να παράξουν ακουστούς ήχους "
-"'μπιπ'· μπορεί να χρησιμοποιηθεί σε συνδυασμό με το 'οπτικό κουδούνι' για να "
-"επιτρέπει σιωπηλά 'μπιπ'."
+"Καθορίζει αν οι εφαρμογές ή το σύστημα μπορούν να παράγουν ακουστά «μπιπ»· "
+"μπορεί να χρησιμοποιηθεί σε συνδυασμό με το «οπτικό κουδούνι» για να "
+"επιτρέπει σιωπηλά «μπιπ»."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:218
 msgid "Enable Visual Bell"
 msgstr "Ενεργοποίηση οπτικού κουδουνιού"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:219
-#, fuzzy
-#| msgid ""
-#| "Turns on a visual indication when an application or the system issues a "
-#| "'bell' or 'beep'; useful for the hard-of-hearing and for use in noisy "
-#| "environments."
 msgid ""
 "Turns on a visual indication when an application or the system issues a "
 "“bell” or “beep”; useful for the hard-of-hearing and for use in noisy "
 "environments."
 msgstr ""
-"Ενεργοποιεί μια οπτική ένδειξη για το πότε η εφαρμογή ή το σύστημα παράγει "
-"ένα 'κουδούνισμα' ή 'μπιπ'· είναι χρήσιμο για όσους έχουν προβλήματα ακοής ή "
-"για όσους εργάζονται σε θορυβώδες περιβάλλον."
+"Ενεργοποιεί μια οπτική ένδειξη όταν μια εφαρμογή ή το σύστημα παράγει ένα "
+"«κουδούνισμα» ή «μπιπ»· χρήσιμο για όσους έχουν προβλήματα ακοής ή για χρήση "
+"σε θορυβώδη περιβάλλοντα."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:228
 msgid "Visual Bell Type"
-msgstr "Οπτικό είδος κουδουνιού"
+msgstr "Τύπος οπτικού κουδουνιού"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:229
-#, fuzzy
-#| msgid ""
-#| "Tells the WM how to implement the visual indication that the system bell "
-#| "or another application 'bell' indicator has been rung.\n"
-#| "\n"
-#| "Currently there are two valid values, \"fullscreen-flash\", which causes "
-#| "a fullscreen white-black flash, and \"frame-flash\" which causes the "
-#| "titlebar of the application which sent the bell signal to flash.\n"
-#| "\n"
-#| "If the application which sent the bell is unknown (as is usually the case "
-#| "for the default \"system beep\"), the currently focused window's titlebar "
-#| "is flashed."
 msgid ""
 "Tells the WM how to implement the visual indication that the system bell or "
 "another application “bell” indicator has been rung. Currently there are two "
@@ -3809,17 +3769,14 @@ msgid ""
 "unknown (as is usually the case for the default “system beep”), the "
 "currently focused window’s titlebar is flashed."
 msgstr ""
-"Λέει στο WM τον τρόπο υλοποίησης της οπτικής ένδειξης που το κουδούνι του "
-"συστήματος ή άλλης εφαρμογής δείκτη 'κουδουνιού' έχει χτυπήσει.\n"
-"\n"
-"Αυτή τη στιγμή υπάρχουν δύο έγκυρες τιμές \"αναλαμπή πλήρους οθόνης\", που "
-"δημιουργεί μια ασπρόμαυρη αναλαμπή σε πλήρη οθόνη, και \"αναλαμπή πλαισίου\" "
-"που προκαλεί μία αναλαμπή της γραμμής τίτλου της εφαρμογής που έστειλε το "
-"σήμα του κουδουνιού.\n"
-"\n"
-"Αν η εφαρμογή που έστειλε το κουδούνισμα είναι άγνωστη (όπως συνήθως "
-"συμβαίνει για το προεπιλεγμένο \"μπιπ συστήματος\") αναβοσβήνει η γραμμή "
-"τίτλου του τρέχοντος εστιασμένου παραθύρου."
+"Λέει στον διαχειριστή παραθύρων (WM) πώς να υλοποιήσει την οπτική ένδειξη "
+"ότι το κουδούνι συστήματος ή κάποια άλλη ένδειξη «κουδουνιού» εφαρμογής έχει "
+"ηχήσει. Αυτή τη στιγμή υπάρχουν δύο έγκυρες τιμές, «fullscreen-flash», η "
+"οποία προκαλεί μια αναλαμπή άσπρου-μαύρου σε πλήρη οθόνη, και «frame-flash», "
+"η οποία προκαλεί αναλαμπή στη γραμμή τίτλου της εφαρμογής που έστειλε το "
+"σήμα κουδουνιού. Αν η εφαρμογή που έστειλε το κουδούνισμα είναι άγνωστη "
+"(όπως συμβαίνει συνήθως για το προεπιλεγμένο «μπιπ συστήματος»), αναβοσβήνει "
+"η γραμμή τίτλου του τρέχοντος εστιασμένου παραθύρου."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:250
 msgid "Disable misfeatures that are required by old or broken applications"
@@ -3845,27 +3802,22 @@ msgid "The names of the workspaces"
 msgstr "Τα ονόματα των χώρων εργασίας"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:264
-#, fuzzy
-#| msgid ""
-#| "Defines the names that should be assigned to workspaces. If the list is "
-#| "too long for the current number of workspaces, names in excess will be "
-#| "ignored. If the list is too short, or includes empty names, missing "
-#| "values will be replaced with the default (\"Workspace N\")."
 msgid ""
 "Defines the names that should be assigned to workspaces. If the list is too "
 "long for the current number of workspaces, names in excess will be ignored. "
 "If the list is too short, or includes empty names, missing values will be "
 "replaced with the default (“Workspace N”)."
 msgstr ""
-"Ορίζει τα ονόματα που πρέπει να δοθούν στους χώρους εργασίας. Εάν η λίστα "
-"είναι υπερβολικά μεγάλη για τον τρέχοντα αριθμό χώρων εργασίας, τα παραπάνω "
-"ονόματα θα αγνοηθούν. Εάν η λίστα είναι πολύ μικρή, ή περιλαμβάνει κενά "
-"ονόματα, οι ελλείπουσες τιμές θα αντικατασταθούν με την προεπιλογή (\"χώρος "
-"εργασίας Ν\")."
+"Καθορίζει τα ονόματα που πρέπει να δοθούν στους χώρους εργασίας. Εάν η λίστα "
+"είναι υπερβολικά μεγάλη για τον τρέχοντα αριθμό χώρων εργασίας, τα επιπλέον "
+"ονόματα θα αγνοηθούν. Εάν η λίστα είναι πολύ μικρή ή περιλαμβάνει κενά "
+"ονόματα, οι τιμές που λείπουν θα αντικατασταθούν με την προεπιλογή («Χώρος "
+"εργασίας Ν»)."
 
 #: schemas/org.gnome.system.locale.gschema.xml.in:6
 msgid "The locale to use for dates / numbers formats"
-msgstr "Οι τοπικές ρυθμίσεις χρήσης μορφών ημερομηνιών / αριθμών"
+msgstr ""
+"Η τοπική ρύθμιση που θα χρησιμοποιηθεί για τις μορφές ημερομηνιών / αριθμών"
 
 #: schemas/org.gnome.system.locale.gschema.xml.in:7
 msgid ""
@@ -3890,14 +3842,6 @@ msgid "The maximum accuracy level of location."
 msgstr "Το μέγιστο επίπεδο ακρίβειας της τοποθεσίας."
 
 #: schemas/org.gnome.system.location.gschema.xml.in:15
-#, fuzzy
-#| msgid ""
-#| "Configures the maximum level of location accuracy applications are "
-#| "allowed to see. Valid options are 'country', 'city', 'neighborhood', "
-#| "'street', and 'exact' (typically requires GPS receiver). Please keep in "
-#| "mind that this only controls what GeoClue will allow applications to see "
-#| "and they can find user's location on their own using network resources "
-#| "(albeit with street-level accuracy at best)."
 msgid ""
 "Configures the maximum level of location accuracy applications are allowed "
 "to see. Valid options are “country”, “city”, “neighborhood”, “street”, and "
@@ -3906,40 +3850,19 @@ msgid ""
 "user’s location on their own using network resources (albeit with street-"
 "level accuracy at best)."
 msgstr ""
-"Ρυθμίζει το μέγιστο επίπεδο ακρίβειας της τοποθεσίας που επιτρέπεται να "
-"βλέπουν οι εφαρμογές. Έγκυρες επιλογές είναι 'χώρα', 'πόλη', 'γειτονιά', "
-"'οδός' και 'ακριβώς' (τυπικά, απαιτεί δέκτη GPS). Παρακαλούμε να θυμάστε, "
-"ότι αυτό ελέγχει μόνο τι θα επιτρέπει το GeoClue να βλέπουν οι εφαρμογές, "
-"ενώ αυτές μπορούν να βρουν την τοποθεσία του χρήστη και από μόνες τους, "
-"χρησιμοποιώντας πόρους δικτύου (αν και, στην καλύτερη περίπτωση, με ακρίβεια "
-"επιπέδου οδού)."
+"Ρυθμίζει το μέγιστο επίπεδο ακρίβειας τοποθεσίας που επιτρέπεται να βλέπουν "
+"οι εφαρμογές. Έγκυρες επιλογές είναι «country» (χώρα), «city» (πόλη), "
+"«neighborhood» (γειτονιά), «street» (οδός) και «exact» (ακριβής — συνήθως "
+"απαιτεί δέκτη GPS). Παρακαλούμε έχετε υπόψη ότι αυτό ελέγχει μόνο τι "
+"επιτρέπει το GeoClue να βλέπουν οι εφαρμογές· οι ίδιες οι εφαρμογές μπορούν "
+"να βρουν την τοποθεσία του χρήστη μόνες τους χρησιμοποιώντας πόρους δικτύου "
+"(αν και με ακρίβεια επιπέδου οδού στην καλύτερη περίπτωση)."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:10
 msgid "Proxy configuration mode"
-msgstr "Λειτουργία ρύθμισης διαμεσολαβητή"
+msgstr "Λειτουργία διαμόρφωσης διαμεσολαβητή"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:11
-#, fuzzy
-#| msgid ""
-#| "Select the proxy configuration mode. Supported values are \"none\", "
-#| "\"manual\", \"auto\".\n"
-#| "\n"
-#| "If this is \"none\", then proxies are not used.\n"
-#| "\n"
-#| "If it is \"auto\", the autoconfiguration URL described by the "
-#| "\"autoconfig-url\" key is used.\n"
-#| "\n"
-#| "If it is \"manual\", then the proxies described by \"/system/proxy/"
-#| "http\", \"/system/proxy/https\", \"/system/proxy/ftp\" and \"/system/"
-#| "proxy/socks\" will be used. Each of the 4 proxy types is enabled if its "
-#| "\"host\" key is non-empty and its \"port\" key is non-0.\n"
-#| "\n"
-#| "If an http proxy is configured, but an https proxy is not, then the http "
-#| "proxy is also used for https.\n"
-#| "\n"
-#| "If a SOCKS proxy is configured, it is used for all protocols, except that "
-#| "the http, https, and ftp proxy settings override it for those protocols "
-#| "only."
 msgid ""
 "Select the proxy configuration mode. Supported values are “none”, “manual”, "
 "“auto”. If this is “none”, then proxies are not used. If it is “auto”, the "
@@ -3952,43 +3875,32 @@ msgid ""
 "configured, it is used for all protocols, except that the http, https, and "
 "ftp proxy settings override it for those protocols only."
 msgstr ""
-"Επιλέξτε τη λειτουργία ρύθμισης του διαμεσολαβητή. Υποστηριζόμενες τιμές "
-"είναι \"none\", \"manual\", \"auto\".\n"
-"\n"
-"Αν είναι \"none\", τότε δεν χρησιμοποιούνται διαμεσολαβητές.\n"
-"\n"
-"Εάν είναι \"auto\", χρησιμοποιείται η αυτόματη ρύθμιση URL που περιγράφηκε "
-"από το κλειδί \"autoconfig-url\".\n"
-"\n"
-"Αν είναι \"manual\", τότε οι διαμεσολαβητές που περιγράφονται από \"/system/"
-"proxy/http\", \"/system/proxy/https\", \"/system/proxy/ftp\" και \"/system/"
-"proxy/socks\" θα χρησιμοποιηθούν. Καθένας από τους 4 τύπους διαμεσολαβητή "
-"ενεργοποιείται αν το κλειδί του \"κεντρικού υπολογιστή\" δεν είναι κενό και "
-"το κλειδί του \"θύρα\" είναι μη 0.\n"
-"\n"
-"Αν ένας διαμεσολαβητής http ρυθμίζεται, αλλά όχι ένας διαμεσολαβητής https, "
-"τότε ο διαμεσολαβητής http χρησιμοποιείται επίσης για https.\n"
-"\n"
-"Αν ένας διαμεσολαβητής SOCKS ρυθμίζεται, χρησιμοποιείται για όλα τα "
-"πρωτόκολλα, εκτός από το ότι οι ρυθμίσεις διαμεσολαβητών http, https και ftp "
-"τον αντικαθιστούν μόνο για αυτά τα πρωτόκολλα."
+"Επιλέξτε τη λειτουργία διαμόρφωσης του διαμεσολαβητή. Υποστηριζόμενες τιμές "
+"είναι «none», «manual», «auto». Αν είναι «none», τότε δεν χρησιμοποιούνται "
+"διαμεσολαβητές. Αν είναι «auto», χρησιμοποιείται η διεύθυνση αυτόματης "
+"διαμόρφωσης που περιγράφεται από το κλειδί «autoconfig-url». Αν είναι "
+"«manual», τότε θα χρησιμοποιηθούν οι διαμεσολαβητές που περιγράφονται στις "
+"διαδρομές «/system/proxy/http», «/system/proxy/https», «/system/proxy/ftp» "
+"και «/system/proxy/socks». Καθένας από τους 4 τύπους διαμεσολαβητή "
+"ενεργοποιείται αν το κλειδί «host» δεν είναι κενό και το κλειδί «port» δεν "
+"είναι 0. Αν έχει ρυθμιστεί διαμεσολαβητής http αλλά όχι https, τότε ο "
+"διαμεσολαβητής http χρησιμοποιείται και για το https. Αν έχει ρυθμιστεί "
+"διαμεσολαβητής SOCKS, χρησιμοποιείται για όλα τα πρωτόκολλα, εκτός από τις "
+"περιπτώσεις όπου οι ρυθμίσεις http, https και ftp τον παρακάμπτουν "
+"συγκεκριμένα για αυτά τα πρωτόκολλα."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:36
 msgid "Automatic proxy configuration URL"
-msgstr "Διεύθυνση αυτόματης ρύθμισης διαμεσολαβητή"
+msgstr "URL αυτόματης διαμόρφωσης διαμεσολαβητή"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:37
-#, fuzzy
-#| msgid ""
-#| "URL that provides proxy configuration values. When mode is \"auto\", this "
-#| "URL is used to look up proxy information for all protocols."
 msgid ""
 "URL that provides proxy configuration values. When mode is “auto”, this URL "
 "is used to look up proxy information for all protocols."
 msgstr ""
-"Η διεύθυνση που δίνει τις τιμές ρύθμισης διαμεσολαβητή. Όταν η λειτουργία "
-"είναι \"αυτόματη\", αυτή η διεύθυνση χρησιμοποιείται για αναζήτηση "
-"πληροφοριών για όλα τα πρωτόκολλα."
+"URL που παρέχει τιμές διαμόρφωσης διαμεσολαβητή. Όταν η λειτουργία είναι "
+"«auto», αυτό το URL χρησιμοποιείται για την αναζήτηση πληροφοριών "
+"διαμεσολαβητή για όλα τα πρωτόκολλα."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:45
 msgid "Non-proxy hosts"
@@ -4010,15 +3922,15 @@ msgstr ""
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:56
 msgid "Use HTTP proxy for all protocols"
-msgstr ""
+msgstr "Χρήση διαμεσολαβητή HTTP για όλα τα πρωτόκολλα"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:57
 msgid "Whether to use the HTTP proxy for all protocols or not."
-msgstr ""
+msgstr "Εάν θα χρησιμοποιείται ο διαμεσολαβητής HTTP για όλα τα πρωτόκολλα ή όχι."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:65
 msgid "Unused; ignore"
-msgstr "Αχρησιμοποίητος· παράβλεψη"
+msgstr "Αχρησιμοποίητο· παράβλεψη"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:66
 msgid ""
@@ -4041,30 +3953,18 @@ msgid "HTTP proxy port"
 msgstr "Θύρα διαμεσολαβητή HTTP"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:82
-#, fuzzy
-#| msgid ""
-#| "The port on the machine defined by \"/system/proxy/http/host\" that you "
-#| "proxy through."
 msgid ""
 "The port on the machine defined by “/system/proxy/http/host” that you proxy "
 "through."
 msgstr ""
-"Η θύρα στο μηχάνημα καθορίζεται από το \"/system/proxy/http/host\" μέσω του "
-"οποίου γίνεται διαμεσολάβηση."
+"Η θύρα στο μηχάνημα που ορίζεται από το «/system/proxy/http/host» μέσω της "
+"οποίας γίνεται η διαμεσολάβηση."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:89
 msgid "Authenticate proxy server connections"
-msgstr "Πιστοποίηση συνδέσεων διακομιστών διαμεσολάβησης"
+msgstr "Πιστοποίηση συνδέσεων διακομιστή διαμεσολάβησης"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:90
-#, fuzzy
-#| msgid ""
-#| "If true, then connections to the proxy server require authentication. The "
-#| "username/password combo is defined by \"/system/proxy/http/authentication-"
-#| "user\" and \"/system/proxy/http/authentication-password\".\n"
-#| "\n"
-#| "This applies only to the http proxy; when using a separate https proxy, "
-#| "there is currently no way to specify that it should use authentication."
 msgid ""
 "If true, then connections to the proxy server require authentication. The "
 "username/password combo is defined by “/system/proxy/http/authentication-"
@@ -4072,14 +3972,12 @@ msgid ""
 "the http proxy; when using a separate https proxy, there is currently no way "
 "to specify that it should use authentication."
 msgstr ""
-"Αν είναι αληθές, τότε οι συνδέσεις με τον διακομιστή διαμεσολάβησης απαιτούν "
-"πιστοποίηση. Το σύνθετο όνομα χρήστη/κωδικός πρόσβασης ορίζεται από τα \"/"
-"system/proxy/http/authentication-user\" και \"/system/proxy/http/"
-"authentication-password\".\n"
-"\n"
-"Αυτό εφαρμόζεται μόνο στη διαμεσολάβηση http· όταν χρησιμοποιείται ένας "
-"ξεχωριστός διαμεσολαβητής https, δεν υπάρχει προς το παρόν κανένας τρόπος "
-"καθορισμού χρήσης πιστοποίησης."
+"Αν είναι αληθές (true), τότε οι συνδέσεις με τον διακομιστή διαμεσολάβησης "
+"απαιτούν πιστοποίηση. Ο συνδυασμός ονόματος χρήστη/κωδικού πρόσβασης "
+"ορίζεται από τα «/system/proxy/http/authentication-user» και «/system/proxy/"
+"http/authentication-password». Αυτό ισχύει μόνο για τον διαμεσολαβητή http· "
+"όταν χρησιμοποιείται ξεχωριστός διαμεσολαβητής https, δεν υπάρχει προς το "
+"παρόν τρόπος καθορισμού χρήσης πιστοποίησης."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:103
 msgid "HTTP proxy username"
@@ -4091,11 +3989,11 @@ msgstr "Όνομα χρήστη για πιστοποίηση διαμεσολά
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:110
 msgid "HTTP proxy password"
-msgstr "Κωδικός πρόσβασης διαμεσολαβητή HTTP"
+msgstr "Συνθηματικό διαμεσολαβητή HTTP"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:111
 msgid "Password to pass as authentication when doing HTTP proxying."
-msgstr "Κωδικός πιστοποίησης για διαμεσολάβηση HTTP."
+msgstr "Συνθηματικό για διαμεσολάβηση HTTP."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:119
 msgid "Secure HTTP proxy host name"
@@ -4111,16 +4009,12 @@ msgid "Secure HTTP proxy port"
 msgstr "Θύρα διαμεσολάβησης ασφαλούς HTTP"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:128
-#, fuzzy
-#| msgid ""
-#| "The port on the machine defined by \"/system/proxy/https/host\" that you "
-#| "proxy through."
 msgid ""
 "The port on the machine defined by “/system/proxy/https/host” that you proxy "
 "through."
 msgstr ""
-"Η θύρα στο μηχάνημα καθορίζεται από το \"/system/proxy/https/host\" μέσω του "
-"οποίου γίνεται διαμεσολάβηση."
+"Η θύρα στο μηχάνημα που ορίζεται από το «/system/proxy/https/host» μέσω της "
+"οποίας γίνεται η διαμεσολάβηση."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:137
 msgid "FTP proxy host name"
@@ -4135,16 +4029,12 @@ msgid "FTP proxy port"
 msgstr "Θύρα διαμεσολαβητή FTP"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:146
-#, fuzzy
-#| msgid ""
-#| "The port on the machine defined by \"/system/proxy/ftp/host\" that you "
-#| "proxy through."
 msgid ""
 "The port on the machine defined by “/system/proxy/ftp/host” that you proxy "
 "through."
 msgstr ""
-"Η θύρα στο μηχάνημα που καθορίζεται από το \"/system/proxy/ftp/host\" μέσω "
-"του οποίου γίνεται διαμεσολάβηση."
+"Η θύρα στο μηχάνημα που ορίζεται από το «/system/proxy/ftp/host» μέσω της "
+"οποίας γίνεται η διαμεσολάβηση."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:155
 msgid "SOCKS proxy host name"
@@ -4152,23 +4042,19 @@ msgstr "Όνομα κεντρικού υπολογιστή διαμεσολαβ�
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:156
 msgid "The machine name to use as a SOCKS proxy."
-msgstr "Το όνομα μηχανήματος για χρήση ως διαμεσολαβητή SOCKS."
+msgstr "Το όνομα του μηχανήματος που θα χρησιμοποιηθεί ως διαμεσολαβητής SOCKS."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:163
 msgid "SOCKS proxy port"
 msgstr "Θύρα διαμεσολαβητή SOCKS"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:164
-#, fuzzy
-#| msgid ""
-#| "The port on the machine defined by \"/system/proxy/socks/host\" that you "
-#| "proxy through."
 msgid ""
 "The port on the machine defined by “/system/proxy/socks/host” that you proxy "
 "through."
 msgstr ""
-"Η θύρα στο μηχάνημα που καθορίζεται από το \"/system/proxy/socks/host\" μέσω "
-"του οποίου γίνεται διαμεσολάβηση."
+"Η θύρα στο μηχάνημα που ορίζεται από το «/system/proxy/socks/host» μέσω της "
+"οποίας γίνεται η διαμεσολάβηση."
 
 #~ msgid "Show the activities overview"
 #~ msgstr "Εμφάνιση επισκόπησης ενεργειών"

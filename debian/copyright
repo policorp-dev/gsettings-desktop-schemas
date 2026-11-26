@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: gsettings-desktop-schemas
 Source: https://download.gnome.org/sources/gsettings-desktop-schemas/
+Upstream-Name: gsettings-desktop-schemas
 
 Files: *
 Copyright: 2010 Codethink Limited

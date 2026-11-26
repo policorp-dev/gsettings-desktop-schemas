@@ -156,7 +156,7 @@
       </description>
     </key>
     <key name="document-font-name" type="s">
-      <default>'Adwaita Sans 11'</default>
+      <default>'Adwaita Sans 12'</default>
       <summary>Document font</summary>
       <description>
         Name of the default font used for reading documents.
@@ -252,7 +252,7 @@
       </description>
     </key>
     <key name="gtk-enable-primary-paste" type="b">
-      <default>true</default>
+      <default>false</default>
       <summary>Enable the primary paste selection</summary>
       <description>
         If true, gtk+ uses the primary paste selection, usually triggered by a middle mouse button click.

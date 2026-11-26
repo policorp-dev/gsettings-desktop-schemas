@@ -1,29 +1,32 @@
 # Polish translation for gsettings-desktop-schemas.
-# Copyright © 2002-2024 the gsettings-desktop-schemas authors.
+# Copyright © 2002-2025 the gsettings-desktop-schemas authors.
 # This file is distributed under the same license as the gsettings-desktop-schemas package.
 # Zbigniew Chyla <chyla@alice.ci.pwr.wroc.pl>, 2002-2003.
 # Artur Flinta <aflinta@at.kernel.pl>, 2003-2005.
 # Marek Stępień <marcoos@aviary.pl>, 2007.
 # Wadim Dziedzic <wdziedzic@aviary.pl>, 2007.
 # Tomasz Dominikowski <dominikowski@gmail.com>, 2008-2009.
-# Piotr Drąg <piotrdrag@gmail.com>, 2010-2024.
-# Aviary.pl <community-poland@mozilla.org>, 2007-2024.
+# Piotr Drąg <piotrdrag@gmail.com>, 2010-2025.
+# Aviary.pl <community-poland@mozilla.org>, 2007-2025.
+# Daniel <wbcwknvstb@proton.me>, 2026.
+# Victoria Niedzielska <victorian@gnome.org>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-09-10 17:24+0000\n"
-"PO-Revision-Date: 2024-09-10 19:45+0200\n"
-"Last-Translator: Piotr Drąg <piotrdrag@gmail.com>\n"
-"Language-Team: Polish <community-poland@mozilla.org>\n"
+"POT-Creation-Date: 2026-06-28 21:32+0000\n"
+"PO-Revision-Date: 2026-07-05 16:39+0200\n"
+"Last-Translator: Victoria Niedzielska <victorian@gnome.org>\n"
+"Language-Team: Polish <https://l10n.gnome.org/teams/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
+"X-Generator: Gtranslator 50.0\n"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:6
 msgid "On-screen keyboard"
@@ -71,7 +74,7 @@ msgid ""
 "applications."
 msgstr ""
 "Ten klucz zastępuje ukrywanie karetki tekstu w niemodyfikowalnym tekście "
-"w programach."
+"w aplikacjach."
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:6
 msgid "High contrast"
@@ -90,6 +93,14 @@ msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
 msgstr ""
 "Czy używać figur do wskazywania stanu w dodatku do lub zamiast kolorów."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Ograniczenie ruchu"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "Rodzaj ograniczenia ruchu."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -676,9 +687,9 @@ msgid ""
 "List of relative settings paths at which app-folders are stored. Each folder "
 "uses the org.gnome.desktop.app-folders.folder schema."
 msgstr ""
-"Lista względnych ścieżek ustawień, w których katalogi programów są "
-"przechowywane. Każdy katalog używa schematu „org.gnome.desktop.app-folders."
-"folder”."
+"Lista względnych ścieżek ustawień, w których katalogi aplikacji są "
+"przechowywane. Każdy katalog używa schematu „org.gnome.desktop.app-"
+"folders.folder”."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:15
 msgid "Folder name"
@@ -686,7 +697,7 @@ msgstr "Nazwa katalogu"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:16
 msgid "The name of the application folder."
-msgstr "Nazwa katalogu programów."
+msgstr "Nazwa katalogu aplikacji."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:20
 msgid "Translate the name"
@@ -702,12 +713,12 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:26
 msgid "Applications"
-msgstr "Programy"
+msgstr "Aplikacje"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:27
 msgid ""
 "The list of IDs of applications that are explicitly included in this folder."
-msgstr "Lista identyfikatorów programów, które są zawarte w tym katalogu."
+msgstr "Lista identyfikatorów aplikacji, które są zawarte w tym katalogu."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:32
 msgid "Categories"
@@ -718,29 +729,29 @@ msgid ""
 "A list of categories for which apps will be placed into this folder by "
 "default, in addition to the apps that are listed in the apps key."
 msgstr ""
-"Lista kategorii, z których programy będą domyślnie umieszczane w tym "
-"katalogu, jako dodatek do programów z klucza listy programów."
+"Lista kategorii, z których aplikacje będą domyślnie umieszczane w tym "
+"katalogu, jako dodatek do aplikacji z klucza listy aplikacji."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:39
 msgid "Excluded applications"
-msgstr "Wykluczone programy"
+msgstr "Wykluczone aplikacje"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:40
 msgid ""
 "A list of IDs of applications that are excluded from this folder. This can "
 "be used to remove applications that would otherwise be included by category."
 msgstr ""
-"Lista identyfikatorów programów, które będą wykluczone z tego katalogu. Może "
-"to być używane do usuwania programów, które byłyby dołączone według "
+"Lista identyfikatorów aplikacji, które będą wykluczone z tego katalogu. Może "
+"to być używane do usuwania aplikacji, które byłyby dołączone według "
 "kategorii."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Opcje obrazu"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
@@ -751,13 +762,13 @@ msgstr ""
 "„zoom”, „spanned”."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
 msgstr "Adres URI obrazu"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
@@ -770,44 +781,44 @@ msgid "Picture URI (dark)"
 msgstr "Adres URI (ciemnego) obrazu"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "Nieprzezroczystość obrazu"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "Nieprzezroczystość, z jaką rysować obraz tła."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "Kolor pierwszoplanowy"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr "Lewy lub górny kolor, jeśli rysowane są gradienty, albo jeden kolor."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "Kolor drugoplanowy"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
 "Prawy lub dolny kolor, jeśli rysowane są gradienty. Nie jest używane dla "
 "pojedynczego koloru."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
 msgstr "Typ cieniowania koloru"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
@@ -852,7 +863,7 @@ msgstr "Czas trwania każdej z przerw (w sekundach)."
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:36
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:101
 msgid "Amount to delay break if requested"
-msgstr "O ile opóźnić przerwę, jeśli użytkownik się na to zdecyduje"
+msgstr "O ile opóźnić przerwę, jeśli się na to zdecydowano"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:37
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:102
@@ -939,6 +950,20 @@ msgstr ""
 "Jeśli jest ustawione na „true”, to wyświetla w kalendarzu dzień tygodnia "
 "w formacie ISO."
 
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "Pierwszy dzień tygodnia"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"Pierwszy dzień tygodnia. Prawidłowe wartości to „domyślny”, „poniedziałek”, "
+"„wtorek”, „środa”, „czwartek”, „piątek”, „sobota” i „niedziela”. Wartość "
+"„domyślny” działa jako rezerwa dla ustawień regionalnych systemu."
+
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
 msgstr "Automatyczne aktualizowanie strefy czasowej"
@@ -959,10 +984,10 @@ msgid ""
 "The preferred calendar application is the application handling the text/"
 "calendar mime type."
 msgstr ""
-"Domyślny program kalendarza\n"
+"Domyślna aplikacja kalendarza\n"
 "\n"
-"PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany. Preferowany program "
-"kalendarza jest program obsługujący typ MIME „text/calendar”."
+"PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany. Preferowaną "
+"aplikacją kalendarza jest aplikacja obsługująca typ MIME „text/calendar”."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:24
 msgid "Calendar needs terminal"
@@ -975,11 +1000,12 @@ msgid ""
 "application is the application handling the text/calendar mime type, whether "
 "it needs a terminal is taken from its desktop file."
 msgstr ""
-"Określa, czy domyślny program kalendarza wymaga terminala do uruchomienia.\n"
+"Określa, czy domyślna aplikacja kalendarza wymaga terminala do "
+"uruchomienia.\n"
 "\n"
-"PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany. Preferowany program "
-"kalendarza jest program obsługujący typ MIME „text/calendar”, a wymaganie "
-"terminala jest pobierane z jego pliku .desktop."
+"PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany. Preferowaną "
+"aplikacją kalendarza jest aplikacja obsługująca typ MIME „text/calendar”, "
+"a wymaganie terminala jest pobierane z jego pliku .desktop."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:37
 msgid "Default tasks"
@@ -987,7 +1013,7 @@ msgstr "Domyślne zadania"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:38
 msgid "Default tasks application."
-msgstr "Domyślny program zadań."
+msgstr "Domyślna aplikacja zadań."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:44
 msgid "Tasks needs terminal"
@@ -995,11 +1021,12 @@ msgstr "Zadania wymagają terminala"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:45
 msgid "Whether the default tasks application needs a terminal to run."
-msgstr "Określa, czy domyślny program zadań wymaga terminala do uruchomienia."
+msgstr ""
+"Określa, czy domyślna aplikacja zadań wymaga terminala do uruchomienia."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:53
 msgid "Terminal application"
-msgstr "Program terminala"
+msgstr "Aplikacja terminala"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:54
 msgid ""
@@ -1007,7 +1034,7 @@ msgid ""
 "DEPRECATED: This key is deprecated and ignored. The default terminal is "
 "handled in GIO."
 msgstr ""
-"Program terminala używany podczas uruchamiania programu go wymagającego.\n"
+"Program terminala używany podczas uruchamiania aplikacji go wymagającego.\n"
 "\n"
 "PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany. Domyślny terminal "
 "jest obsługiwany przez bibliotekę GIO."
@@ -1234,7 +1261,7 @@ msgstr "Motyw ikon"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:89
 msgid "Icon theme to use for the panel, nautilus etc."
-msgstr "Motyw ikon używany przez panel, program Nautilus itp."
+msgstr "Motyw ikon używany przez panel, aplikację Nautilus itp."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:95
 msgid "Gtk+ Theme"
@@ -1463,7 +1490,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:249
 msgid "Show battery percentage"
-msgstr "Wyświetlanie procentu zużycia akumulatora"
+msgstr "Wyświetlanie procentu zużycia baterii"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:250
 msgid ""
@@ -1471,7 +1498,7 @@ msgid ""
 "icon."
 msgstr ""
 "Jeśli wynosi „true”, to w menu stanu obok ikony wyświetlany będzie procent "
-"zużycia akumulatora."
+"zużycia baterii."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:256
 msgid "Enable the primary paste selection"
@@ -1578,8 +1605,8 @@ msgid ""
 "The preferred color scheme for the user interface. Valid values are "
 "“default”, “prefer-dark”, “prefer-light”."
 msgstr ""
-"Preferowany schemat kolorów interfejsu użytkownika. Prawidłowe wartości: "
-"„default” (domyślny), „prefer-dark” (preferowanie ciemnego), „prefer-light” "
+"Preferowany schemat kolorów interfejsu. Prawidłowe wartości: „default” "
+"(domyślny), „prefer-dark” (preferowanie ciemnego), „prefer-light” "
 "(preferowanie jasnego)."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:307
@@ -1611,8 +1638,8 @@ msgid ""
 "\"blue\", \"teal\", \"green\", \"yellow\", \"orange\", \"red\", \"pink\", "
 "\"purple\", \"slate\"."
 msgstr ""
-"Preferowany kolor wyróżnienia interfejsu użytkownika. Prawidłowe wartości: "
-"„blue” (niebieski), „teal” (turkusowy), „green” (zielony), „yellow” (żółty), "
+"Preferowany kolor wyróżnienia interfejsu. Prawidłowe wartości: „blue” "
+"(niebieski), „teal” (turkusowy), „green” (zielony), „yellow” (żółty), "
 "„orange” (pomarańczowy), „red” (czerwony), „pink” (różowy), „purple” "
 "(fioletowy), „slate” (ciemnoszary)."
 
@@ -1628,7 +1655,7 @@ msgid ""
 msgstr ""
 "Uniemożliwia użytkownikowi uzyskanie dostępu do terminala lub wykonanie "
 "wiersza poleceń. Na przykład powoduje wyłączenie dostępu do okna „Uruchom "
-"program” panelu."
+"aplikację” panelu."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:15
 msgid "Disable saving files to disk"
@@ -1640,7 +1667,7 @@ msgid ""
 "access to all applications’ “Save as” dialogs."
 msgstr ""
 "Uniemożliwia użytkownikowi zapisywanie plików na dysku. Na przykład powoduje "
-"wyłączenie dostępu do okien „Zapisz jako” wszystkich programów."
+"wyłączenie dostępu do okien „Zapisz jako” wszystkich aplikacji."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:23
 msgid "Disable printing"
@@ -1652,7 +1679,7 @@ msgid ""
 "all applications’ “Print” dialogs."
 msgstr ""
 "Uniemożliwia użytkownikowi drukowanie. Na przykład powoduje wyłączenie "
-"dostępu do okien „Wydrukuj” wszystkich programów."
+"dostępu do okien „Wydrukuj” wszystkich aplikacji."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:31
 msgid "Disable print setup"
@@ -1665,7 +1692,7 @@ msgid ""
 msgstr ""
 "Uniemożliwia użytkownikowi modyfikowanie ustawień wydruku. Na przykład "
 "powoduje wyłączenie dostępu do okien „Ustawienia wydruku” wszystkich "
-"programów."
+"aplikacji."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:39
 msgid "Disable user switching"
@@ -1673,7 +1700,7 @@ msgstr "Wyłączenie przełączania użytkowników"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
 "Uniemożliwia użytkownikowi przełączanie na inne konto, kiedy jego sesja jest "
@@ -1684,7 +1711,7 @@ msgid "Disable lock screen"
 msgstr "Wyłączenie ekranu blokady"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
+msgid "Prevent the user from locking their screen."
 msgstr "Uniemożliwia użytkownikowi blokowanie ekranu."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
@@ -1694,7 +1721,7 @@ msgstr "Wyłączenie obsługi adresów URI i typów MIME"
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:55
 msgid "Prevent running any URL or MIME type handler applications."
 msgstr ""
-"Uniemożliwia uruchamianie programów obsługujących adresu URL lub typy MIME."
+"Uniemożliwia uruchamianie aplikacji obsługujących adresu URL lub typy MIME."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:61
 msgid "Disable log out"
@@ -1749,9 +1776,9 @@ msgid ""
 "If set to true, then Nautilus will automatically mount media such as user-"
 "visible hard disks and removable media on start-up and media insertion."
 msgstr ""
-"Jeśli jest ustawione na wartość „true”, to program Nautilus będzie "
-"automatycznie montował nośniki takie jak dyski twarde widoczne dla "
-"użytkownika i nośniki wymienne podczas ich uruchamiania i wkładania."
+"Jeśli jest ustawione na wartość „true”, to aplikacja Nautilus będzie "
+"automatycznie montowała nośniki takie jak widoczne dla użytkownika dyski "
+"twarde i nośniki wymienne podczas ich uruchamiania i wkładania."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:11
 msgid "Whether to automatically open a folder for automounted media"
@@ -1766,8 +1793,8 @@ msgid ""
 "detected; for media where a known x-content type is detected, the user "
 "configurable action will be taken instead."
 msgstr ""
-"Jeśli jest ustawione na wartość „true”, to program Nautilus będzie "
-"automatycznie otwierał katalog po automatycznym zamontowaniu nośnika. Ma to "
+"Jeśli jest ustawione na wartość „true”, to aplikacja Nautilus będzie "
+"automatycznie otwierała katalog po automatycznym zamontowaniu nośnika. Ma to "
 "zastosowanie tylko dla nośników, dla których nie wykryto znanego typu x-"
 "content/*. Dla nośników, dla których wykryto znany typ x-content/, "
 "wykonywane będzie skonfigurowane działanie."
@@ -1782,14 +1809,14 @@ msgid ""
 "If set to true, then Nautilus will never prompt nor autorun/autostart "
 "programs when a medium is inserted."
 msgstr ""
-"Jeśli jest ustawione na wartość „true”, to program Nautilus nigdy nie będzie "
-"pytał ani automatycznie uruchamiał programów po włożeniu nośnika."
+"Jeśli jest ustawione na wartość „true”, to aplikacja Nautilus nigdy nie "
+"będzie pytała ani automatycznie uruchamiała programów po włożeniu nośnika."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:21
 msgid ""
 "List of x-content/* types where the preferred application will be launched"
 msgstr ""
-"Lista typów x-content/*, dla których będzie uruchamiany preferowany program"
+"Lista typów x-content/*, dla których będzie uruchamiana preferowana aplikacja"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:22
 msgid ""
@@ -1797,13 +1824,13 @@ msgid ""
 "application in the preference capplet. The preferred application for the "
 "given type will be started on insertion on media matching these types."
 msgstr ""
-"Lista typów x-content/*, dla których użytkownik wybrał uruchomienie programu "
-"w preferencjach. Po włożeniu nośnika pasującego do tych typów uruchomiony "
-"zostanie preferowany program dla danego typu."
+"Lista typów x-content/*, dla których użytkownik wybrał uruchomienie "
+"aplikacji w preferencjach. Po włożeniu nośnika pasującego do tych typów "
+"uruchomiona zostanie preferowana aplikacja dla danego typu."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:26
 msgid "List of x-content/* types set to “Do Nothing”"
-msgstr "Lista typów x-content/* ustawionych na „Nie robienie niczego”"
+msgstr "Lista typów x-content/* ustawionych na „Nie rób nic”"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:27
 msgid ""
@@ -1811,14 +1838,13 @@ msgid ""
 "preference capplet. No prompt will be shown nor will any matching "
 "application be started on insertion of media matching these types."
 msgstr ""
-"Lista typów x-content/*, dla których użytkownik wybrał opcję „Nie robienie "
-"niczego” w preferencjach. Żadne pytanie nie zostanie wyświetlone ani żaden "
-"program nie zostanie uruchomiony po włożeniu nośnika pasującego do tych "
-"typów."
+"Lista typów x-content/*, dla których użytkownik wybrał opcję „Nie rób nic” "
+"w preferencjach. Żadne pytanie nie zostanie wyświetlone ani żadna aplikacja "
+"nie zostanie uruchomiona po włożeniu nośnika pasującego do tych typów."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:31
 msgid "List of x-content/* types set to “Open Folder”"
-msgstr "Lista typów x-content/* ustawionych na „Otwarcie katalogu”"
+msgstr "Lista typów x-content/* ustawionych na „Otwórz katalog”"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:32
 msgid ""
@@ -1826,8 +1852,8 @@ msgid ""
 "the preferences capplet. A folder window will be opened on insertion of "
 "media matching these types."
 msgstr ""
-"Lista typów x-content/*, dla których użytkownik wybrał opcję „Otwarcie "
-"katalogu” w preferencjach. Po włożeniu nośnika pasującego do tych typów "
+"Lista typów x-content/*, dla których użytkownik wybrał opcję „Otwórz "
+"katalog” w preferencjach. Po włożeniu nośnika pasującego do tych typów "
 "wyświetlone zostanie okno katalogu."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:6
@@ -1837,7 +1863,7 @@ msgstr "Wyświetlanie banerów powiadomień"
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:7
 msgid "Whether notification banners are visible for application notifications."
-msgstr "Określa, czy banery powiadomień są widoczne dla powiadomień programów."
+msgstr "Określa, czy banery powiadomień są widoczne dla powiadomień aplikacji."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:14
 msgid "Show notifications in the lock screen"
@@ -1849,11 +1875,11 @@ msgstr "Określa, czy powiadomienia są wyświetlane na ekranie blokady."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:31
 msgid "Application ID"
-msgstr "Identyfikator programu"
+msgstr "Identyfikator aplikacji"
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:32
 msgid "The application that this policy is for."
-msgstr "Program, dla którego przeznaczona jest ta polityka."
+msgstr "Aplikacja, dla której przeznaczona jest ta polityka."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:39
 msgid "Enable notifications"
@@ -1861,7 +1887,7 @@ msgstr "Włączenie powiadomień"
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:40
 msgid "Whether notifications are globally enabled for this application."
-msgstr "Określa, czy powiadomienia są globalnie włączone dla tego programu."
+msgstr "Określa, czy powiadomienia są globalnie włączone dla tej aplikacji."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:47
 msgid "Enable sound alerts"
@@ -1876,7 +1902,7 @@ msgid ""
 "Whether notification banners for this application are shown or not. Does not "
 "affect clicking on message tray buttons."
 msgstr ""
-"Określa, czy banery powiadomień są wyświetlane dla tego programu. Nie wpływa "
+"Określa, czy banery powiadomień są wyświetlane dla tej aplikacji. Nie wpływa "
 "na efekt kliknięcia przycisku obszaru powiadamiania."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:64
@@ -1888,7 +1914,7 @@ msgid ""
 "Whether notifications from this application are expanded automatically when "
 "in banner mode."
 msgstr ""
-"Określa, czy powiadomienia z tego programu są automatycznie rozwijane "
+"Określa, czy powiadomienia z tej aplikacji są automatycznie rozwijane "
 "w trybie baneru."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:72
@@ -1900,7 +1926,7 @@ msgid ""
 "Whether notifications from this application are shown when the screen is "
 "locked."
 msgstr ""
-"Określa, czy powiadomienia z tego programu są wyświetlane na ekranie blokady."
+"Określa, czy powiadomienia z tej aplikacji są wyświetlane na ekranie blokady."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:80
 msgid "Show details in the lock screen"
@@ -1911,14 +1937,28 @@ msgid ""
 "Whether the summary and body of notifications from this application will be "
 "visible in the locked screen."
 msgstr ""
-"Określa, czy podsumowanie i treść powiadomień z tego programu są widoczne na "
+"Określa, czy podsumowanie i treść powiadomień z tej aplikacji są widoczne na "
 "ekranie blokady."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
+msgid "Touchpad scroll speed"
+msgstr "Prędkość przewijania panelu dotykowego"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"Dostosuje deltę przewijania generowaną przez przewijanie palcem po panelu "
+"dotykowym. Wartości mniejsze niż 1.0 spowolnią przewijanie, a wartości "
+"wyższe niż 1.0 je przyspieszą."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
 msgid "Whether edge scrolling is enabled"
 msgstr "Czy przewijanie przy krawędziach jest włączone"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
@@ -1926,11 +1966,11 @@ msgstr ""
 "Kiedy jest włączone, panele dotykowe obsługujące przewijanie przy "
 "krawędziach będą miały tę funkcję włączoną."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
 msgstr "Czy przewijanie dwoma palcami jest włączone"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
@@ -1938,32 +1978,46 @@ msgstr ""
 "Kiedy jest włączone, panele dotykowe obsługujące przewijanie dwoma palcami "
 "będą miały tę funkcję włączoną."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
 msgstr "Czy wyłączać panel dotykowy podczas pisania"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr ""
 "Kiedy jest włączone, panele dotykowe będą wyłączane podczas pisania na "
 "klawiaturze."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr ""
+"Czas oczekiwania w milisekundach do włączenia panelu dotykowego po "
+"rozpoczęciu pisania"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Panele dotykowe będą wyłączone na tyle milisekund po rozpoczęciu pisania na "
+"klawiaturze."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
 msgstr "Włączenie kliknięć myszy za pomocą panelu dotykowego"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
 "Ustawienie na „true” umożliwia wysyłanie kliknięć myszy przez stukanie na "
 "panelu dotykowym."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
 msgstr "Mapowanie stuknięć do przycisków"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
@@ -1973,11 +2027,11 @@ msgstr ""
 "Domyślnie stuknięcia 1, 2 i 3 palcami są mapowane do lewego, prawego "
 "i środkowego przycisku („lrm”)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
 msgstr "Włączenie stuknięcia i przeciągnięcia za pomocą panelu dotykowego"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
@@ -1985,12 +2039,12 @@ msgstr ""
 "Ustawienie na „true” umożliwia przeciągnięcie przez stuknięcie "
 "i natychmiastowe przesunięcie palca znajdującego się na panelu dotykowym."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
 msgstr ""
 "Włączenie blokady stuknięcia i przeciągnięcia za pomocą panelu dotykowego"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
@@ -1999,19 +2053,19 @@ msgstr ""
 "po zdjęciu palca z panelu dotykowego, kiedy ustawienie stuknięcia "
 "i przeciągnięcia jest włączone."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "Włączenie panelu dotykowego"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "Określa sytuacje, w których panel dotykowy jest włączony."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "Orientacja przycisków panelu dotykowego"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -2020,14 +2074,14 @@ msgstr ""
 "„left”, dla myszy praworęcznych za pomocą wartości „right” oraz używanie "
 "ustawień myszy za pomocą wartości „mouse”."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:279
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:145
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:318
 msgid "Acceleration profile"
 msgstr "Profil przyspieszenia"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
 msgid ""
 "Acceleration profile used for connected touchpads. The acceleration profile "
 "can be set to either default (“default”) which uses the default acceleration "
@@ -2045,13 +2099,13 @@ msgstr ""
 "w zależności od ruchu myszy. Jeśli panel dotykowy nie obsługuje "
 "skonfigurowanego profilu, to używany będzie domyślny."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:79
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:134
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:312
 msgid "Pointer speed"
 msgstr "Prędkość kursora"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:80
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2060,22 +2114,22 @@ msgstr ""
 "w zakresie [-1..1] (od „unaccelerated” (bez przyspieszenia) do „fast” "
 "(szybka). Wartość 0 oznacza domyślne ustawienie systemu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:85
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
 msgid "Natural scrolling"
 msgstr "Naturalne przewijanie"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:86
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
 "Ustawienie na wartość „true” włącza naturalne (odwrotne) przewijanie dla "
 "panelu dotykowych."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:90
 msgid "Click method"
 msgstr "Metoda kliknięć"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:91
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
@@ -2085,15 +2139,15 @@ msgstr ""
 "podane obszary („areas”), liczbę palców („fingers”) lub lewy przycisk jako "
 "domyślna wartość sprzętu („default”)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:95
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:150
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid "Emulate middle click"
 msgstr "Emulacja kliknięcia środkowym przyciskiem"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:96
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:151
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:306
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
@@ -2101,35 +2155,35 @@ msgstr ""
 "Ustawienie na wartość „true” włączy kliknięcie środkowym przyciskiem po "
 "jednoczesnym kliknięciu lewym i prawym przyciskiem."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:102
 msgid "Keyboard repeat"
 msgstr "Powtarzanie klawiszy"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "Ustawienie na wartość „true” włącza powtarzanie klawiszy."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:107
 msgid "Key Repeat Interval"
 msgstr "Czas między powtórzeniami klawiszy"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
 msgid "Delay between repeats in milliseconds."
 msgstr "Opóźnienie między powtórzeniami w milisekundach."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:112
 msgid "Initial Key Repeat Delay"
 msgstr "Początkowe opóźnienie powtórzenia klawiszy"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:113
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Początkowe opóźnienie powtórzenia w milisekundach."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:117
 msgid "Remember NumLock state"
 msgstr "Pamiętanie stanu klawisza Num Lock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:118
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
@@ -2137,23 +2191,23 @@ msgstr ""
 "Ustawienie na wartość „true” spowoduje, że środowisko GNOME będzie pamiętało "
 "stan diody LED klawisza Num Lock między sesjami."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:122
 msgid "NumLock state"
 msgstr "Stan klawisza Num Lock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:123
 msgid "The remembered state of the NumLock LED."
 msgstr "Zapamiętany stan diody LED klawisza Num Lock."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:129
 msgid "Mouse button orientation"
 msgstr "Orientacja przycisków myszy"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "Zamiana lewego i prawego przycisku dla myszy leworęcznych."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2162,13 +2216,13 @@ msgstr ""
 "(od „unaccelerated” (bez przyspieszenia) do „fast” (szybka). Wartość "
 "0 oznacza domyślne ustawienie systemu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
 msgstr ""
 "Ustawienie na wartość „true” włącza naturalne (odwrotne) przewijanie dla "
 "myszy."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
 msgid ""
 "Acceleration profile used for connected mice. The acceleration profile can "
 "be set to either default (“default”) which uses the default acceleration "
@@ -2186,208 +2240,35 @@ msgstr ""
 "ruchu myszy. Jeśli mysz nie obsługuje skonfigurowanego profilu, to używany "
 "będzie domyślny."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:155
 msgid "Double click time"
 msgstr "Czas podwójnego kliknięcia"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:156
 msgid "Length of a double click in milliseconds."
 msgstr "Długość podwójnego kliknięcia w milisekundach."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:160
 msgid "Drag threshold"
 msgstr "Próg przeciągania"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:161
 msgid "Distance before a drag is started."
 msgstr "Odległość przed rozpoczęciem przeciągania."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
-msgid "Drawing tablet mapping"
-msgstr "Mapowanie tabletu graficznego"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
-msgid ""
-"EDID information of the output the tablet is mapped to. Must be in the "
-"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
-"mapping."
-msgstr ""
-"Informacje EDID wyjścia, do którego jest mapowany tablet. Musi być "
-"w formacie [producent, produkt, numer seryjny]. [\"\",\"\",\"\"] włącza "
-"automatyczne mapowanie."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
-msgid "Tablet mapping"
-msgstr "Mapowanie tabletu"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
-msgid "How input affects the pointer on the screen"
-msgstr "Jak wprowadzanie wpływa na kursor na ekranie"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
-msgid "Tablet area"
-msgstr "Obszar tabletu"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
-msgid ""
-"Dead area padding around the active area, in percentages. Respectively "
-"applied to left,right,top and bottom sides."
-msgstr ""
-"Nieaktywny obszar wokół obszaru aktywnego podany w procentach. Zastosowywany "
-"odpowiednio do lewej, prawej, górnej i dolnej strony."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
-msgid "Tablet aspect ratio"
-msgstr "Proporcje tabletu"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
-msgid ""
-"Enable this to restrict the tablet area to match the aspect ratio of the "
-"output."
-msgstr "Włączenie tej opcji ogranicza obszar tabletu do proporcji wyjścia."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
-msgid "Tablet left-handed mode"
-msgstr "Tryb leworęczny tabletu"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
-msgid ""
-"Enable this to allow physically rotating the tablet for left-handed setups"
-msgstr ""
-"Włączenie tej opcji umożliwia fizyczne obrócenie tabletu dla osób "
-"leworęcznych"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
-msgid "Stylus pressure curve"
-msgstr "Krzywa nacisku rysika"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
-msgid ""
-"Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
-msgstr ""
-"Ustawienie na x1, y1 i x2, y2 krzywej nacisku zastosowywanej do rysika."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
-msgid "Stylus pressure range"
-msgstr "Zakres nacisku rysika"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
-msgid ""
-"Set this to the percentage of the physical pressure range that should map to "
-"the logical range."
-msgstr ""
-"Należy ustawić tę opcję na procent fizycznego zakresu nacisku, który ma "
-"odpowiadać zakresowi logicznemu."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
-msgid "Eraser pressure curve"
-msgstr "Krzywa nacisku gumki"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
-msgid ""
-"Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
-msgstr "Ustawienie na x1, y1 i x2, y2 krzywej nacisku zastosowywanej do gumki."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
-msgid "Eraser pressure range"
-msgstr "Zakres nacisku gumki"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
-msgid "Button action"
-msgstr "Działanie przycisku"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
-msgid "Stylus button action, this button is located along the pen handle."
-msgstr "Działanie przycisku położonego na uchwycie rysika."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
-msgid "Secondary button action"
-msgstr "Działanie drugiego przycisku"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
-msgid ""
-"Secondary stylus button action, this button is located along the pen handle "
-"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
-"Inking Pen only have one button, this setting is ineffective on those."
-msgstr ""
-"Działanie drugiego przycisku, położonego na uchwycie niektórych rysików, np. "
-"Grip Pen. Inne rysiki, np. Airbrush Pen i Inking Pen, mają tylko jeden "
-"przycisk, a to ustawienie dla nich nie działa."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
-msgid "Tertiary button action"
-msgstr "Działanie trzeciego przycisku"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
-msgid ""
-"Tertiary stylus button action, this button is located along the pen handle "
-"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
-"buttons, this setting is ineffective on those."
-msgstr ""
-"Działanie trzeciego przycisku, położonego na uchwycie niektórych rysików, "
-"np. 3D Pen. Inne rysiki, np. Grip Pen, mają tylko dwa przyciski, a to "
-"ustawienie dla nich nie działa."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
-msgid "Key combination for the primary button"
-msgstr "Kombinacja klawiszy dla podstawowego przycisku"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:238
-msgid ""
-"The keyboard shortcut generated when the button is pressed for custom "
-"actions."
-msgstr ""
-"Skrót klawiszowy używany po naciśnięciu przycisku dla niestandardowych "
-"działań."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
-msgid "Key combination for the secondary button"
-msgstr "Kombinacja klawiszy dla przycisku pomocniczego"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
-msgid "Key combination for the tertiary button"
-msgstr "Kombinacja klawiszy dla przycisku dodatkowego"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
-msgid "Pad button action type"
-msgstr "Typ działania przycisku płytki"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:233
-msgid "The type of action triggered by the button being pressed."
-msgstr "Typ działania wyzwalanego przez naciśnięcie przycisku."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
-msgid "Key combination for the custom action"
-msgstr "Kombinacja klawiszy dla niestandardowego działania"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
-msgid "Touchscreen output mapping"
-msgstr "Mapowanie wyjścia ekranu dotykowego"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
-msgid ""
-"EDID information of the output the touchscreen is mapped to. Must be in the "
-"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
-"mapping."
-msgstr ""
-"Informacje EDID wyjścia, do którego jest mapowany ekran dotykowy. Musi być "
-"w formacie [producent, produkt, numer seryjny]. [\"\",\"\",\"\"] włącza "
-"automatyczne mapowanie."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:252
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:166
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:291
 msgid "Mouse wheel emulation button. 0 to disable the feature."
 msgstr ""
 "Przycisk emulacji przewijania za pomocą myszy. Wartość 0 wyłącza tę funkcję."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:170
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid "Mouse wheel emulation button lock"
 msgstr "Blokada emulacji przewijania za pomocą myszy przyciskiem"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:257
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:171
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:296
 msgid ""
 "Set this to TRUE to enable button locking for the wheel emulation button. If "
 "enabled, the first click of the button enables scrolling, the second click "
@@ -2398,7 +2279,208 @@ msgstr ""
 "przycisku włącza przewijanie, a drugie kliknięcie z powrotem wyłącza "
 "przewijanie."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:262
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:177
+msgid "Drawing tablet mapping"
+msgstr "Mapowanie tabletu graficznego"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:178
+msgid ""
+"EDID information of the output the tablet is mapped to. Must be in the "
+"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
+"mapping."
+msgstr ""
+"Informacje EDID wyjścia, do którego jest mapowany tablet. Musi być "
+"w formacie [producent, produkt, numer seryjny]. [\"\",\"\",\"\"] włącza "
+"automatyczne mapowanie."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:182
+msgid "Tablet mapping"
+msgstr "Mapowanie tabletu"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:183
+msgid "How input affects the pointer on the screen"
+msgstr "Jak wprowadzanie wpływa na kursor na ekranie"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:187
+msgid "Tablet area"
+msgstr "Obszar tabletu"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:188
+msgid ""
+"Dead area padding around the active area, in percentages. Respectively "
+"applied to left,right,top and bottom sides."
+msgstr ""
+"Nieaktywny obszar wokół obszaru aktywnego podany w procentach. Zastosowywany "
+"odpowiednio do lewej, prawej, górnej i dolnej strony."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:192
+msgid "Tablet aspect ratio"
+msgstr "Proporcje tabletu"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:193
+msgid ""
+"Enable this to restrict the tablet area to match the aspect ratio of the "
+"output."
+msgstr "Włączenie tej opcji ogranicza obszar tabletu do proporcji wyjścia."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:197
+msgid "Tablet left-handed mode"
+msgstr "Tryb leworęczny tabletu"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:198
+msgid ""
+"Enable this to allow physically rotating the tablet for left-handed setups"
+msgstr ""
+"Włączenie tej opcji umożliwia fizyczne obrócenie tabletu dla osób "
+"leworęcznych"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:204
+msgid "Stylus pressure curve"
+msgstr "Krzywa nacisku rysika"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
+msgid ""
+"Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
+msgstr ""
+"Ustawienie na x1, y1 i x2, y2 krzywej nacisku zastosowywanej do rysika."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:209
+msgid "Stylus pressure range"
+msgstr "Zakres nacisku rysika"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
+msgid ""
+"Set this to the percentage of the physical pressure range that should map to "
+"the logical range."
+msgstr ""
+"Należy ustawić tę opcję na procent fizycznego zakresu nacisku, który ma "
+"odpowiadać zakresowi logicznemu."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:214
+msgid "Eraser pressure curve"
+msgstr "Krzywa nacisku gumki"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+msgid ""
+"Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
+msgstr "Ustawienie na x1, y1 i x2, y2 krzywej nacisku zastosowywanej do gumki."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:219
+msgid "Eraser pressure range"
+msgstr "Zakres nacisku gumki"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:224
+msgid "Eraser button mode"
+msgstr "Tryb przycisku gumki"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
+msgid "Set this to change the behavior of the eraser button."
+msgstr "Ustawienie tej opcji zmienia zachowanie przycisku gumki."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:229
+msgid "Eraser button action"
+msgstr "Działanie przycisku gumki"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:230
+msgid ""
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
+msgstr ""
+"Ustawienie tej opcji jako działania wywołanego przez przycisk, gdy przycisk "
+"gumki znajduje się w trybie „przycisku”."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:234
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "Kombinacja klawiszy dla przycisku gumki w trybie „przycisku”"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:235
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:255
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:265
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
+msgid ""
+"The keyboard shortcut generated when the button is pressed for custom "
+"actions."
+msgstr ""
+"Skrót klawiszowy używany po naciśnięciu przycisku dla niestandardowych "
+"działań."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:239
+msgid "Button action"
+msgstr "Działanie przycisku"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+msgid "Stylus button action, this button is located along the pen handle."
+msgstr "Działanie przycisku położonego na uchwycie rysika."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
+msgid "Secondary button action"
+msgstr "Działanie drugiego przycisku"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
+msgid ""
+"Secondary stylus button action, this button is located along the pen handle "
+"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
+"Inking Pen only have one button, this setting is ineffective on those."
+msgstr ""
+"Działanie drugiego przycisku, położonego na uchwycie niektórych rysików, np. "
+"Grip Pen. Inne rysiki, np. Airbrush Pen i Inking Pen, mają tylko jeden "
+"przycisk, a to ustawienie dla nich nie działa."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:249
+msgid "Tertiary button action"
+msgstr "Działanie trzeciego przycisku"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
+msgid ""
+"Tertiary stylus button action, this button is located along the pen handle "
+"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
+"buttons, this setting is ineffective on those."
+msgstr ""
+"Działanie trzeciego przycisku, położonego na uchwycie niektórych rysików, "
+"np. 3D Pen. Inne rysiki, np. Grip Pen, mają tylko dwa przyciski, a to "
+"ustawienie dla nich nie działa."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:254
+msgid "Key combination for the primary button"
+msgstr "Kombinacja klawiszy dla podstawowego przycisku"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:259
+msgid "Key combination for the secondary button"
+msgstr "Kombinacja klawiszy dla przycisku pomocniczego"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:264
+msgid "Key combination for the tertiary button"
+msgstr "Kombinacja klawiszy dla przycisku dodatkowego"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:271
+msgid "Pad button action type"
+msgstr "Typ działania przycisku płytki"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
+msgid "The type of action triggered by the button being pressed."
+msgstr "Typ działania wyzwalanego przez naciśnięcie przycisku."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:276
+msgid "Key combination for the custom action"
+msgstr "Kombinacja klawiszy dla niestandardowego działania"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
+msgid "Touchscreen output mapping"
+msgstr "Mapowanie wyjścia ekranu dotykowego"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+msgid ""
+"EDID information of the output the touchscreen is mapped to. Must be in the "
+"format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
+"mapping."
+msgstr ""
+"Informacje EDID wyjścia, do którego jest mapowany ekran dotykowy. Musi być "
+"w formacie [producent, produkt, numer seryjny]. [\"\",\"\",\"\"] włącza "
+"automatyczne mapowanie."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:301
 msgid ""
 "Acceleration profile used for the trackball. The acceleration profile can be "
 "set to either default (“default”) which uses the default acceleration "
@@ -2415,7 +2497,7 @@ msgstr ""
 "od ruchu. Jeśli manipulator kulkowy nie obsługuje skonfigurowanego profilu, "
 "to używany będzie domyślny."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:274
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:313
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2424,7 +2506,7 @@ msgstr ""
 "w zakresie [-1..1] (od „unaccelerated” (bez przyspieszenia) do „fast” "
 "(szybka). Wartość 0 oznacza domyślne ustawienie systemu."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:280
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
 msgid ""
 "Acceleration profile used for the pointing stick. The acceleration profile "
 "can be set to either default (“default”) which uses the default acceleration "
@@ -2441,11 +2523,11 @@ msgstr ""
 "od ruchu. Jeśli manipulator punktowy nie obsługuje skonfigurowanego profilu, "
 "to używany będzie domyślny."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:323
 msgid "Scrolling method"
 msgstr "Metoda przewijania"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:285
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
@@ -2517,7 +2599,7 @@ msgstr "Określa, czy pamiętać ostatnio używane pliki"
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:36
 msgid "If FALSE, applications will not remember recently used files."
 msgstr ""
-"Jeśli ustawiono na wartość „false”, to programy nie będą pamiętały ostatnio "
+"Jeśli ustawiono na wartość „false”, to aplikacje nie będą pamiętały ostatnio "
 "używanych plików."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:41
@@ -2536,17 +2618,17 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:48
 msgid "Whether to remember application usage"
-msgstr "Określa, czy pamiętać użycie programów"
+msgstr "Określa, czy pamiętać użycie aplikacji"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:49
 msgid "If FALSE, application usage will not be monitored and recorded."
 msgstr ""
-"Jeśli ustawiono na wartość „false”, to użycie programów nie będzie "
+"Jeśli ustawiono na wartość „false”, to użycie aplikacji nie będzie "
 "monitorowane i zapisywane."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:54
 msgid "Send statistics when applications are removed or installed"
-msgstr "Wysyłanie statystyk, kiedy programy są usuwane lub instalowane"
+msgstr "Wysyłanie statystyk, kiedy aplikacje są usuwane lub instalowane"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:55
 msgid ""
@@ -2568,29 +2650,30 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:64
 msgid "Don’t allow applications to access the microphone"
-msgstr "Bez zezwolenia programom na dostęp do mikrofonu"
+msgstr "Nie zezwalaj aplikacjom na dostęp do mikrofonu"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:65
 msgid "If TRUE, applications should not use the microphone."
 msgstr ""
-"Jeśli ustawiono na wartość „true”, to programy nie mogą używać mikrofonu."
+"Jeśli ustawiono na wartość „true”, to aplikacje nie mogą używać mikrofonu."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:69
 msgid "Don’t allow applications to access the camera"
-msgstr "Bez zezwolenia programom na dostęp do kamery"
+msgstr "Nie zezwalaj aplikacjom na dostęp do kamery"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:70
 msgid "If TRUE, applications should not use the camera."
-msgstr "Jeśli ustawiono na wartość „true”, to programy nie mogą używać kamery."
+msgstr ""
+"Jeśli ustawiono na wartość „true”, to aplikacje nie mogą używać kamery."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:74
 msgid "Don’t allow applications to output sound"
-msgstr "Bez zezwolenia programom na odtwarzanie dźwięku"
+msgstr "Nie zezwalaj aplikacjom na odtwarzanie dźwięku"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:75
 msgid "If TRUE, applications should not make sound."
 msgstr ""
-"Jeśli ustawiono na wartość „true”, to programy nie mogą odtwarzać dźwięku."
+"Jeśli ustawiono na wartość „true”, to aplikacje nie mogą odtwarzać dźwięku."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:79
 msgid "Whether to protect USB devices"
@@ -2632,14 +2715,24 @@ msgstr ""
 "to obraz na panelach obsługujących tę technologię nie będzie widoczny z boku."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
+msgid "Enable restart/shutdown"
+msgstr "Zezwolenie na ponowne uruchamianie/wyłączanie komputera"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr ""
+"Zezwolenie na wyłączanie i ponowne uruchamianie komputera na ekranie blokady."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
 msgid "Activate when idle"
 msgstr "Aktywacja po bezczynności"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
 "Ustawienie na wartość „true” włącza wygaszacz ekranu, kiedy sesja jest "
 "bezczynna.\n"
@@ -2648,32 +2741,32 @@ msgstr ""
 "„org.gnome.desktop.session idle-delay” na wartość 0, aby wyłączyć "
 "aktywowanie wygaszacza."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
 msgstr "Blokowanie po aktywacji"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr ""
 "Ustawienie tego na wartość „true” powoduje blokowanie ekranu po aktywacji "
 "wygaszacza ekranu."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "Czas przed zablokowaniem"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
 msgstr ""
 "Liczba sekund po aktywacji wygaszacza ekranu, zanim ekran zostanie "
 "zablokowany."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
 msgstr "Wyświetlanie imienia i nazwiska na ekranie blokady"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
@@ -2682,11 +2775,11 @@ msgstr ""
 "blokady. Opcja ta wpływa tylko na powłokę ekranu, nazwisko jest zawsze "
 "wyświetlane w oknie dialogowym odblokowania."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Umożliwienie osadzania klawiatury w oknie"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
@@ -2698,11 +2791,11 @@ msgstr ""
 "\n"
 "PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Polecenie osadzonej klawiatury"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
@@ -2716,11 +2809,11 @@ msgstr ""
 "\n"
 "PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Zezwolenie na wylogowanie"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
@@ -2732,11 +2825,11 @@ msgstr ""
 "\n"
 "PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
 msgstr "Czas przed opcją wylogowania"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
@@ -2749,11 +2842,11 @@ msgstr ""
 "\n"
 "PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
 msgstr "Polecenie wylogowania"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
@@ -2767,11 +2860,11 @@ msgstr ""
 "\n"
 "PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
 msgstr "Zezwolenie na przełączanie użytkownika"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2779,11 +2872,11 @@ msgstr ""
 "Ustawienie tego na wartość „true” powoduje wyświetlenia opcji przełączenia "
 "na inne konto użytkownika w oknie odblokowania."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
 msgstr "Zezwolenie na wyświetlanie komunikatu stanu sesji"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
@@ -2792,6 +2885,53 @@ msgstr ""
 "zablokowany.\n"
 "\n"
 "PRZESTARZAŁE: ten klucz jest przestarzały i ignorowany."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Włączenie historii czasu korzystania z ekranu"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Włącza podstawową funkcjonalność czasu korzystania z ekranu, zapisując dane "
+"o korzystaniu do wyświetlania historii."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Włączenie dziennego ograniczenia czasu korzystania z ekranu"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Włącza narzucanie ograniczenia czasu korzystania z ekranu użytkownikowi, tak "
+"jak ustawiono w „daily-limit-seconds”."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Dzienne ograniczenie czasu korzystania z ekranu"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr ""
+"Ograniczenie czasu, przez jaki użytkownik może dziennie korzystać z ekranu "
+"w sekundach."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Wyszarzenie ekranu po osiągnięciu ograniczenia"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Czy wyszarzać ekran po osiągnięciu ograniczenia czasu korzystania z ekranu "
+"przez użytkownika."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2805,7 +2945,7 @@ msgid ""
 msgstr ""
 "Ustawienie na wartość „true” wyłącza wszystkie zewnętrzne programy dostawców "
 "wyszukiwania, niezależnie czy są oddzielnie wyłączone, czy włączone. "
-"Zewnętrzni dostawcy wyszukiwania są instalowani przez programy w katalogu "
+"Zewnętrzni dostawcy wyszukiwania są instalowani przez aplikacje w katalogu "
 "$XDG_DATA_DIR/gnome-shell/search-providers."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:18
@@ -2821,7 +2961,7 @@ msgid ""
 "Results for applications contained in this list will not be displayed when "
 "searching."
 msgstr ""
-"Wyniki dla programów zawartych na tej liście nie będą wyświetlane podczas "
+"Wyniki dla aplikacji zawartych na tej liście nie będą wyświetlane podczas "
 "wyszukiwania."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:30
@@ -2837,7 +2977,7 @@ msgid ""
 "Results for applications contained in this list will be displayed when "
 "searching."
 msgstr ""
-"Wyniki dla programów zawartych na tej liście będą wyświetlane podczas "
+"Wyniki dla aplikacji zawartych na tej liście będą wyświetlane podczas "
 "wyszukiwania."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:42
@@ -2852,8 +2992,8 @@ msgid ""
 "specified order. Results for applications not specified in this list will be "
 "displayed last, sorted alphabetically."
 msgstr ""
-"Wyniki dla programów zawartych na tej liście będą wyświetlane w podanej "
-"kolejności. Wyniki dla programów niezawartych na tej liście będą wyświetlane "
+"Wyniki dla aplikacji zawartych na tej liście będą wyświetlane w podanej "
+"kolejności. Wyniki dla aplikacji niezawartych na tej liście będą wyświetlane "
 "jako ostatnie, uporządkowane alfabetycznie."
 
 #: schemas/org.gnome.desktop.session.gschema.xml.in:6
@@ -2872,6 +3012,18 @@ msgstr "Typ sesji"
 #: schemas/org.gnome.desktop.session.gschema.xml.in:12
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "Nazwa używanej sesji. Znana wartość to „gnome”."
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Włączenie zapisywania i przywracania sesji"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Ustawienie na wartość „true” powoduje, że uruchomione aplikacje zostaną "
+"zapisane w momencie wylogowania i przywrócone po następnym zalogowaniu."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
@@ -3019,19 +3171,19 @@ msgstr "Przełączenie na ostatni obszar roboczy"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:76
 msgid "Switch windows of an application"
-msgstr "Przełączenie między oknami programu"
+msgstr "Przełączenie między oknami aplikacji"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:80
 msgid "Reverse switch windows of an application"
-msgstr "Odwrotne przełączenie między oknami programu"
+msgstr "Odwrotne przełączenie między oknami aplikacji"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:84
 msgid "Switch applications"
-msgstr "Przełączenie programów"
+msgstr "Przełączenie aplikacji"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:88
 msgid "Reverse switch applications"
-msgstr "Odwrotne przełączenie programów"
+msgstr "Odwrotne przełączenie aplikacji"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:92
 msgid "Switch windows"
@@ -3051,11 +3203,11 @@ msgstr "Odwrotne przełączenie kontroli systemowej"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:108
 msgid "Switch windows of an app directly"
-msgstr "Bezpośrednie przełączenie między oknami programu"
+msgstr "Bezpośrednie przełączenie między oknami aplikacji"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:112
 msgid "Reverse switch windows of an app directly"
-msgstr "Odwrotne bezpośrednie przełączenie między oknami programu"
+msgstr "Odwrotne bezpośrednie przełączenie między oknami aplikacji"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:116
 msgid "Switch windows directly"
@@ -3351,9 +3503,9 @@ msgstr ""
 "w postaci „menu:minimize,maximize,close”. Dwukropek rozdziela lewy róg okna "
 "od prawego, a nazwy przycisków są rozdzielone przecinkami. Nie można używać "
 "dwóch takich samych przycisków. Nieznane nazwy przycisków są ignorowane, aby "
-"w przyszłych wersjach programu mogły zostać dodane nowe przyciski nie "
-"powodując konfliktów. Aby rozdzielić dwa sąsiadujące ze sobą przyciski, "
-"można użyć specjalnego znacznika rozdzielenia."
+"w przyszłych wersjach programu Metacity mogły zostać dodane nowe przyciski "
+"nie powodując konfliktów z poprzednimi wersjami. Aby rozdzielić dwa "
+"sąsiadujące ze sobą przyciski, można użyć specjalnego znacznika rozdzielenia."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:43
 msgid "Window focus mode"
@@ -3535,7 +3687,7 @@ msgid ""
 msgstr ""
 "Ustawienie opcji powoduje ignorowanie opcji „titlebar-font” i używanie "
 "zamiast tego na paskach tytułowych standardowej czcionki systemowej używanej "
-"przez programy."
+"przez aplikacje."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:189
 msgid "Window title font"
@@ -3576,9 +3728,9 @@ msgid ""
 "Determines whether applications or the system can generate audible “beeps”; "
 "may be used in conjunction with “visual bell” to allow silent “beeps”."
 msgstr ""
-"Określa, czy programy lub system mogą generować słyszalne sygnały dźwiękowe; "
-"opcja może być używana razem z opcją „wizualne sygnały dźwiękowe”, "
-"przedstawiającą sygnały dźwiękowe w formie graficznej."
+"Określa, czy aplikacje lub system mogą generować słyszalne sygnały "
+"dźwiękowe; opcja może być używana razem z opcją „wizualne sygnały "
+"dźwiękowe”, przedstawiającą sygnały dźwiękowe w formie graficznej."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:218
 msgid "Enable Visual Bell"
@@ -3590,7 +3742,7 @@ msgid ""
 "“bell” or “beep”; useful for the hard-of-hearing and for use in noisy "
 "environments."
 msgstr ""
-"Włącza wizualny wskaźnik, kiedy program lub system używa sygnału "
+"Włącza wizualny wskaźnik, kiedy aplikacja lub system używa sygnału "
 "dźwiękowego. Jest to przydatne dla osób niedosłyszących lub w głośnych "
 "środowiskach."
 
@@ -3609,20 +3761,20 @@ msgid ""
 "currently focused window’s titlebar is flashed."
 msgstr ""
 "Opcja określa, w jaki sposób menedżer okien ma graficznie przedstawić "
-"odtworzenie dźwięku przez brzęczyk systemowy lub program, który z niego "
+"odtworzenie dźwięku przez brzęczyk systemowy lub aplikację, która z niego "
 "korzysta.\n"
 "\n"
 "Obecnie obsługiwane są dwie wartości: „fullscreen-flash”, która powoduje "
 "mignięcie całego ekranu na czarno i biało oraz „frame-flash”, która powoduje "
-"mignięcie paska tytułowego programu podczas wydawania dźwięku.\n"
+"mignięcie paska tytułowej aplikacji podczas wydawania dźwięku.\n"
 "\n"
-"Jeśli program, który wysłał sygnał dźwiękowy będzie nieznany (jak to ma "
+"Jeśli aplikacja, która wysłała sygnał dźwiękowy będzie nieznana (jak to ma "
 "zwykle miejsce przy domyślnym „dźwięku systemowym”), pasek tytułowy "
 "aktywnego okna zamigocze."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:250
 msgid "Disable misfeatures that are required by old or broken applications"
-msgstr "Wyłącza funkcje wymagane przez stare lub błędne programy"
+msgstr "Wyłącza funkcje wymagane przez stare lub błędne aplikacje"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:253
 msgid ""
@@ -3631,10 +3783,10 @@ msgid ""
 "which gives a more consistent user interface, provided one does not need to "
 "run any misbehaving applications."
 msgstr ""
-"Niektóre programy nie stosują się do specyfikacji, co może powodować "
+"Niektóre aplikacje nie stosują się do specyfikacji, co może powodować "
 "nieprawidłowe zachowanie menedżera okien. Ta opcja przestawia menedżera "
-"okien w tryb ściśle prawidłowy, w którym interfejs użytkownika jest bardziej "
-"spójny, o ile nie są uruchamiane żadne programy łamiące specyfikacje."
+"okien w tryb ściśle prawidłowy, w którym interfejs jest bardziej spójny, "
+"o ile nie są uruchamiane żadne aplikacje łamiące specyfikacje."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:263
 msgid "The names of the workspaces"
@@ -3669,7 +3821,7 @@ msgstr "Usługi geolokalizacji są włączone."
 #: schemas/org.gnome.system.location.gschema.xml.in:8
 msgid "If true, applications are allowed to access location information."
 msgstr ""
-"Jeśli wynosi „true”, to programy mogą uzyskiwać dostęp do informacji "
+"Jeśli wynosi „true”, to aplikacje mogą uzyskiwać dostęp do informacji "
 "o położeniu."
 
 #: schemas/org.gnome.system.location.gschema.xml.in:14
@@ -3686,10 +3838,10 @@ msgid ""
 "level accuracy at best)."
 msgstr ""
 "Konfiguruje maksymalny poziom dokładności położenia, jaki mogą widzieć "
-"programy. Prawidłowe opcje to „country” (kraj), „city” (miasto), "
+"aplikacje. Prawidłowe opcje to „country” (kraj), „city” (miasto), "
 "„neighborhood” (dzielnica), „street” (ulica) i „exact” (dokładne położenie, "
 "zwykle wymaga odbiornika GPS). Proszę pamiętać, że ta opcja kontroluje tylko "
-"to, co usługa GeoClue udostępnia programom, i mogą one odnajdywać położenie "
+"to, co usługa GeoClue udostępnia aplikacjom, i mogą one odnajdywać położenie "
 "użytkownika samodzielnie za pomocą zasobów sieciowych (aczkolwiek "
 "w najlepszym przypadku z dokładnością co do ulicy)."
 
@@ -3756,9 +3908,9 @@ msgid ""
 msgstr ""
 "Ten klucz zawiera listę komputerów, z którymi łączyć bezpośrednio, zamiast "
 "przez pośrednika (jeśli jest aktywny). Wartościami mogą być nazwy "
-"komputerów, domeny (za pomocą wieloznacznika na początku, np. *.example."
-"com), adresy IP komputerów (zarówno IPv4, jak i IPv6) oraz adresy sieciowe "
-"z maską sieci (np. 192.168.0.0/24)."
+"komputerów, domeny (za pomocą wieloznacznika na początku, np. "
+"*.example.com), adresy IP komputerów (zarówno IPv4, jak i IPv6) oraz adresy "
+"sieciowe z maską sieci (np. 192.168.0.0/24)."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:56
 msgid "Use HTTP proxy for all protocols"
@@ -3898,3 +4050,6 @@ msgid ""
 msgstr ""
 "Port komputera określony jako „/system/proxy/socks/host”, przez który ma "
 "przechodzić ruch."
+
+#~ msgid "The machine name to HTTP proxy through."
+#~ msgstr "Nazwa komputera, przez który ma przechodzić ruch HTTP."

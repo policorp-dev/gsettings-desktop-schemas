@@ -1,0 +1,18 @@
+#!/bin/sh
+
+set -e
+
+# If we're upgrading from Debian 13 or older or Ubuntu 24.04 or older,
+# remember that for later. We'll use this information to decide whether
+# to migrate existing user accounts to keep the old default
+# (middle-click paste enabled) rather than the new default (disabled).
+if [ "$1" = upgrade ] && dpkg --compare-versions "$2" lt-nl 50.0; then
+    install -d /var/lib/gsettings-desktop-schemas
+    touch /var/lib/gsettings-desktop-schemas/older-than-v50.stamp
+fi
+
+#DEBHELPER#
+
+exit 0
+
+# vim:set sw=4 sts=4 et:

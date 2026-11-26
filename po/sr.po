@@ -2,27 +2,28 @@
 # Courtesy of Prevod.org team (http://prevod.org/) -- 2012–2022.
 # This file is distributed under the same license as the gsettings-desktop-schemas package.
 # Translators:
-# Марко М. Костић <marko.m.kostic@gmail.com>, 2016.
+# Марко М. Костић <marko.m.kostic@gmail.com>, 2016-2026.
 # Мирослав Николић <miroslavnikolic@rocketmail.com>, 2012–2022.
-# Милош Поповић <gpopac@gmail.com>, 2024.
+# Милош Поповић <gpopac@gmail.com>, 2024-2025.
+# aceydot <aceydot@proton.me>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gsettings-desktop-schemas\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gsettings-desktop-"
 "schemas/issues/\n"
-"POT-Creation-Date: 2024-09-10 17:24+0000\n"
-"PO-Revision-Date: 2024-11-12 08:50+0100\n"
-"Last-Translator: Милош Поповић <gpopac@gmail.com>\n"
+"POT-Creation-Date: 2026-09-01 21:27+0000\n"
+"PO-Revision-Date: 2026-09-03 21:41+0200\n"
+"Last-Translator: aceydot <aceydot@proton.me>\n"
 "Language-Team: Serbian <Serbian <gnome-sr@googlegroups.com>>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1? 3 : n%10==1 && n%100!=11 ? 0 : "
-"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2\n"
+"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Project-Style: gnome\n"
-"X-Generator: Gtranslator 46.1\n"
+"X-Generator: Poedit 3.9\n"
 
 #: schemas/org.gnome.desktop.a11y.applications.gschema.xml.in:6
 msgid "On-screen keyboard"
@@ -50,7 +51,7 @@ msgstr "Одређује да ли је укључен читач екрана."
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:6
 msgid "Always show the Universal Access status icon"
-msgstr "Увек приказује иконицу универзалног приступа"
+msgstr "Увек прикажи иконицу стања универзалног приступа"
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:7
 msgid ""
@@ -62,7 +63,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:14
 msgid "Always show the text caret"
-msgstr "Увек приказује уметак текста"
+msgstr "Увек прикажи уметак текста"
 
 #: schemas/org.gnome.desktop.a11y.gschema.xml.in:15
 msgid ""
@@ -78,17 +79,39 @@ msgstr "Велики контраст"
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:7
 msgid "Whether to use the high contrast style."
-msgstr "Да ли ће користити стил великог контраста."
+msgstr "Да ли ће се користити стил великог контраста."
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:13
 msgid "Show status shapes"
-msgstr "Прикажи облике за стање"
+msgstr "Прикажи облике стања"
 
 #: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:14
 msgid ""
 "Whether to use shapes to indicate status in addition or instead of color."
 msgstr ""
 "Одређује да ли се користе облици да укажу на стање заједно или уместо боја."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:20
+msgid "Reduced motion"
+msgstr "Смањено кретање"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:21
+msgid "The type of reduced motion."
+msgstr "Врста смањеног кретања."
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:27
+msgid "Keyboard navigation focus timeout"
+msgstr "Истек времена фокуса при навигацији тастатуром"
+
+#: schemas/org.gnome.desktop.a11y.interface.gschema.xml.in:28
+msgid ""
+"How many seconds should the navigation focus remains visible when navigating "
+"with the keyboard. 0 means \"forever\", and a negative value means \"use the "
+"default toolkit value\"."
+msgstr ""
+"Колико секунди фокус навигације треба да остане видљив приликом навигације "
+"тастатуром. 0 значи „заувек“, а негативна вредност значи „користи "
+"подразумевану вредност скупа алата“."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:6
 msgid "Enable accessibility keyboard shortcuts"
@@ -107,7 +130,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:15
 msgid "Disable keyboard accessibility after a timeout"
-msgstr "Искључује приступачност тастатуре након временског истека"
+msgstr "Онемогући приступачност тастатуре након временског истека"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:16
 msgid ""
@@ -133,8 +156,7 @@ msgstr "Укључује „одскочне тастере“"
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:26
 msgid "Whether the “Bounce Keys” keyboard accessibility feature is turned on."
 msgstr ""
-"Одређује да ли су укључени „одскачући тастери“ у склопу подршке за "
-"приступачност."
+"Одређује да ли је укључена функција приступачности „одскочних тастера“."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:30
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:65
@@ -144,7 +166,7 @@ msgstr "Најмањи период у милисекундама"
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:31
 msgid "Ignore multiple presses of the same key within this many milliseconds."
 msgstr ""
-"Занемариваће вишеструке притиске истог тастера унутар ових милисекунди."
+"Занемарује вишеструке притиске истог тастера унутар овог броја милисекунди."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:35
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:80
@@ -154,7 +176,7 @@ msgstr "Пишти ако тастер није прихваћен"
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:36
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:81
 msgid "Whether to beep when a key is rejected."
-msgstr "Одређује да ли ће да запишти када тастер није прихваћен."
+msgstr "Одређује да ли ће се огласити звучни сигнал када тастер буде одбијен."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:40
 msgid "Enable “Mouse Keys”"
@@ -170,7 +192,7 @@ msgstr "Тачака по секунди"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:46
 msgid "How many pixels per second to move at the maximum speed."
-msgstr "Колико ће тачака у секунди да прелази при највећој брзини."
+msgstr "Колико ће се тачака у секунди померати при највећој брзини."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:50
 msgid "How long to accelerate in milliseconds"
@@ -178,7 +200,7 @@ msgstr "Колико дуго да убрзава у милисекундама"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:51
 msgid "How many milliseconds it takes to go from 0 to maximum speed."
-msgstr "Колико је милисекунди потребно да би од нуле стигао до највеће брзине."
+msgstr "Колико је милисекунди потребно да се од нуле стигне до највеће брзине."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:55
 msgid "Initial delay in milliseconds"
@@ -188,7 +210,7 @@ msgstr "Почетни застој у милисекундама"
 msgid ""
 "How many milliseconds to wait before mouse movement keys start to operate."
 msgstr ""
-"Колико милисекунди треба да прође пре него што тастери за померање миша "
+"Колико милисекунди треба сачекати пре него што тастери за померање миша "
 "почну да раде."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:60
@@ -203,24 +225,23 @@ msgstr "Одређује да ли је укључена функција при
 msgid ""
 "Do not accept a key as being pressed unless held for this many milliseconds."
 msgstr ""
-"Неће прихватити тастер као притиснутим осим ако није држан барем оволико "
-"милисекунди."
+"Не прихватај тастер као притиснут осим ако није држан оволико милисекунди."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:70
 msgid "Beep when a key is first pressed"
-msgstr "Пишти када је тастер први притиснут"
+msgstr "Запишти када је тастер први пут притиснут"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:71
 msgid "Whether to beep when a key is first pressed."
-msgstr "Одређује да ли ће да запишти када је тастер први притиснут."
+msgstr "Одређује да ли ће запиштати када је тастер први пут притиснут."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:75
 msgid "Beep when a key is accepted"
-msgstr "Пишти када је тастер прихваћен"
+msgstr "Запишти када је тастер прихваћен"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:76
 msgid "Whether to beep when a key is accepted."
-msgstr "Одређује да ли ће да запишти када је тастер прихваћен."
+msgstr "Одређује да ли ће запиштати када је тастер прихваћен."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:85
 msgid "Enable sticky keys"
@@ -232,22 +253,22 @@ msgstr "Одређује да ли је укључена функција при
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:90
 msgid "Disable when two keys are pressed at the same time"
-msgstr "Искључује ако су два тастера притиснута истовремено"
+msgstr "Онемогући ако су два тастера притиснута истовремено"
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:91
 msgid ""
 "Whether to disable sticky keys if two keys are pressed at the same time."
 msgstr ""
-"Одређује да ли ће да искључи лепљиве тастере ако су два тастера притиснута "
+"Одређује да ли ће онемогућити лепљиве тастере ако су два тастера притиснута "
 "истовремено."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:95
 msgid "Beep when a modifier is pressed."
-msgstr "Пишти када је притиснут измењивач."
+msgstr "Запишти када је притиснут тастер измењивач."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:96
 msgid "Whether to beep when a modifier key is pressed."
-msgstr "Одређује да ли ће да запишти када је притиснут тастер измењивач."
+msgstr "Одређује да ли ће запиштати када је притиснут тастер измењивач."
 
 #: schemas/org.gnome.desktop.a11y.keyboard.gschema.xml.in:100
 msgid "Enable “Toggle Keys”"
@@ -341,7 +362,7 @@ msgid ""
 "The magnified view either fills the entire screen, or occupies the top-half, "
 "bottom-half, left-half, or right-half of the screen."
 msgstr ""
-"Увеличан преглед испуњава било читав екран, или заузима горњу, доњу, леву, "
+"Увеличани преглед или испуњава читав екран, или заузима горњу, доњу, леву, "
 "или десну половину екрана."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:73
@@ -353,8 +374,8 @@ msgid ""
 "The power of the magnification. A value of 1.0 means no magnification. A "
 "value of 2.0 doubles the size."
 msgstr ""
-"Моћ увеличања. Вредност 1.0 занчи да нема увеличања. Вредност 2.0 "
-"удвостручује величину."
+"Снага увећања. Вредност 1.0 значи да нема увећања. Вредност 2.0 удвостручује "
+"величину."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:81
 msgid "Enable lens mode"
@@ -384,60 +405,63 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:102
 msgid "Show or hide crosshairs"
-msgstr "Приказује или скрива крстић"
+msgstr "Прикажи или сакриј укрштање"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:103
 msgid ""
 "Enables/disables display of crosshairs centered on the magnified mouse "
 "sprite."
 msgstr ""
-"Укључује/искључује приказ крстића усредиштеног на увеличаној прикази миша."
+"Омогућава/онемогућава приказ укрштања усредиштеног на увеличаној прикази "
+"миша."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:110
 msgid "Thickness of the crosshairs in pixels"
-msgstr "Дебљина крстића у тачкама"
+msgstr "Дебљина укрштања у пикселима"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:111
 msgid ""
 "Width in pixels of the vertical and horizontal lines that make up the "
 "crosshairs."
-msgstr "Ширина у тачкама усправне и положене линије које сачињавају крстић."
+msgstr ""
+"Ширина у пикселима усправне и водоравне линије које сачињавају укрштање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:117
 msgid "Color of the crosshairs"
-msgstr "Боја крстића"
+msgstr "Боја укрштања"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:118
 msgid ""
 "The color of the the vertical and horizontal lines that make up the "
 "crosshairs."
-msgstr "Боја усправне и положене линије које сачињавају крстић."
+msgstr "Боја усправне и водоравне линије које сачињавају укрштање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:126
 msgid "Opacity of the crosshairs"
-msgstr "Непровидност крстића"
+msgstr "Непровидност укрштања"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:127
 msgid ""
 "Determines the transparency of the crosshairs, from fully opaque to fully "
 "transparent."
 msgstr ""
-"Одређује прозирност крстића, од потпуно непровидног до потпуно прозирног."
+"Одређује прозирност укрштања, од потпуно непровидног до потпуно прозирног."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:135
 msgid "Length of the crosshairs in pixels"
-msgstr "Дужина крстића у тачкама"
+msgstr "Дужина укрштања у пикселима"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:136
 msgid ""
 "Determines the length in pixels of the vertical and horizontal lines that "
 "make up the crosshairs."
 msgstr ""
-"Одређује дужину у тачкама усправне и положене линије које сачињавају крстић."
+"Одређује дужину у пикселима усправне и водоравне линије које сачињавају "
+"укрштање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:143
 msgid "Clip the crosshairs at the center"
-msgstr "Скраћује крстић на средишту"
+msgstr "Скрати укрштање на средини"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:144
 msgid ""
@@ -445,8 +469,8 @@ msgid ""
 "are clipped such that the ends of the horizontal and vertical lines surround "
 "the mouse image."
 msgstr ""
-"Одређује да ли се крстић сусреће са приказом увеличаног миша, или је скраћен "
-"тако да крајеви водоравне и усправне линије окружују слику миша."
+"Одређује да ли се укрштање пресеца са приказом увеличаног миша, или је "
+"скраћено тако да крајеви водоравне и усправне линије окружују слику миша."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:152
 msgid "Inverse lightness"
@@ -462,18 +486,18 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:161
 msgid "Color Saturation"
-msgstr "Засићење боје"
+msgstr "Засићеност боје"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:162
 msgid ""
 "Represents a change to the color saturation, from 0.0 (grayscale) to 1.0 "
 "(full color)."
 msgstr ""
-"Представља промену у засићењу боје, од 0.0 (сиви тонови) до 1.0 (пуна боја)."
+"Представља промену засићености боје, од 0.0 (сиви тонови) до 1.0 (пуна боја)."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:170
 msgid "Change brightness of red"
-msgstr "Мења осветљај црвеног"
+msgstr "Промена осветљености црвене"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:171
 msgid ""
@@ -481,13 +505,13 @@ msgid ""
 "indicates no change, values less than zero indicate a decrease, and values "
 "greater than zero indicate an increase."
 msgstr ""
-"Представља промену основног осветљаја црвене компоненте. Нула означава да "
-"нема промене, вредности мање од нуле означавају смањење, а вредности веће од "
-"нуле означавају повећање."
+"Представља промену подразумеване осветљености црвене компоненте. Нула "
+"означава да нема промене, вредности мање од нуле означавају смањење, а "
+"вредности веће од нуле означавају повећање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:180
 msgid "Change brightness of green"
-msgstr "Мења осветљај зеленог"
+msgstr "Промена осветљености зелене"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:181
 msgid ""
@@ -495,13 +519,13 @@ msgid ""
 "indicates no change, values less than zero indicate a decrease, and values "
 "greater than zero indicate an increase."
 msgstr ""
-"Представља промену основног осветљаја зелене компоненте. Нула означава да "
-"нема промене, вредности мање од нуле означавају смањење, а вредности веће од "
-"нуле означавају повећање."
+"Представља промену подразумеване осветљености зелене компоненте. Нула "
+"означава да нема промене, вредности мање од нуле означавају смањење, а "
+"вредности веће од нуле означавају повећање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:190
 msgid "Change brightness of blue"
-msgstr "Мења осветљај плавог"
+msgstr "Промена осветљености плаве"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:191
 msgid ""
@@ -509,13 +533,13 @@ msgid ""
 "indicates no change, values less than zero indicate a decrease, and values "
 "greater than zero indicate an increase."
 msgstr ""
-"Представља промену основног осветљаја плаве компоненте. Нула означава да "
-"нема промене, вредности мање од нуле означавају смањење, а вредности веће од "
-"нуле означавају повећање."
+"Представља промену подразумеване осветљености плаве компоненте. Нула "
+"означава да нема промене, вредности мање од нуле означавају смањење, а "
+"вредности веће од нуле означавају повећање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:200
 msgid "Change contrast of red"
-msgstr "Мења контраст црвеног"
+msgstr "Промена контраста црвене"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:201
 msgid ""
@@ -523,13 +547,13 @@ msgid ""
 "indicates no change in contrast, values less than zero indicate a decrease, "
 "and values greater than zero indicate an increase."
 msgstr ""
-"Представља промену основног контраста црвене компоненте. Нула означава да "
-"нема промене, вредности мање од нуле означавају смањење, а вредности веће од "
-"нуле означавају повећање."
+"Представља промену подразумеваног контраста црвене компоненте. Нула означава "
+"да нема промене контраста, вредности мање од нуле означавају смањење, а "
+"вредности веће од нуле означавају повећање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:210
 msgid "Change contrast of green"
-msgstr "Мења контраст зеленог"
+msgstr "Промена контраста зелене"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:211
 msgid ""
@@ -537,13 +561,13 @@ msgid ""
 "indicates no change in contrast, values less than zero indicate a decrease, "
 "and values greater than zero indicate an increase."
 msgstr ""
-"Представља промену основног контраста зелене компоненте. Нула означава да "
-"нема промене, вредности мање од нуле означавају смањење, а вредности веће од "
-"нуле означавају повећање."
+"Представља промену подразумеваног контраста зелене компоненте. Нула означава "
+"да нема промене контраста, вредности мање од нуле означавају смањење, а "
+"вредности веће од нуле означавају повећање."
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:220
 msgid "Change contrast of blue"
-msgstr "Мења контраст плавог"
+msgstr "Промена контраста плаве"
 
 #: schemas/org.gnome.desktop.a11y.magnifier.gschema.xml.in:221
 msgid ""
@@ -551,25 +575,25 @@ msgid ""
 "indicates no change in contrast, values less than zero indicate a decrease, "
 "and values greater than zero indicate an increase."
 msgstr ""
-"Представља промену основног контраста плаве компоненте. Нула означава да "
-"нема промене, вредности мање од нуле означавају смањење, а вредности веће од "
-"нуле означавају повећање."
+"Представља промену подразумеваног контраста плаве компоненте. Нула означава "
+"да нема промене контраста, вредности мање од нуле означавају смањење, а "
+"вредности веће од нуле означавају повећање."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:6
 msgid "Dwell click time"
-msgstr "Истек пре временског клика"
+msgstr "Време временског клика"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:7
 msgid "Time in seconds before a click is triggered."
-msgstr "Време у секундама пре клика."
+msgstr "Време у секундама пре него што се покрене клик."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:11
 msgid "Movement threshold"
-msgstr "Осетљивост покрета"
+msgstr "Праг покрета"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:12
 msgid "Distance in pixels before movement will be recognized."
-msgstr "Удаљеност у тачкама пре препознавања покрета."
+msgstr "Растојање у пикселима пре него што се препозна покрет."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:16
 msgid "Gesture single click"
@@ -578,73 +602,73 @@ msgstr "Потез једноструког клика"
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:17
 msgid "Direction to perform a single click (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Смер за извршавање једноструког клика („left“ = лево, „right“ = десно, „up“ "
-"= горе, „down“ = доле)."
+"Смер за извршавање једноструког клика („left“ — лево, „right“ — десно, „up“ "
+"— горе, „down“ — доле)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:21
 msgid "Gesture double click"
-msgstr "Потез двоструког клика"
+msgstr "Покрет за двоструки клик"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:22
 msgid "Direction to perform a double click (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Смер за извршавање двоструког клика („left“ = лево, „right“ = десно, „up“ = "
-"горе, „down“ = доле)."
+"Смер за извршавање двоструког клика („left“ — лево, „right“ — десно, „up“ — "
+"горе, „down“ — доле)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:26
 msgid "Gesture drag click"
-msgstr "Потез превлачења"
+msgstr "Покрет за превлачење"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:27
 msgid "Direction to perform dragging (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Смер за извршавање превлачења („left“ = лево, „right“ = десно, „up“ = горе, "
-"„down“ = доле)."
+"Смер за извршавање превлачења („left“ — лево, „right“ — десно, „up“ — горе, "
+"„down“ — доле)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:31
 msgid "Gesture secondary click"
-msgstr "Потез секундарног клика"
+msgstr "Покрет за секундарни клик"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:32
 msgid "Direction to perform a secondary click (“left”, “right”, “up”, “down”)."
 msgstr ""
-"Смер за извршавање секундарног клика („left“ = лево, „right“ = десно, „up“ = "
-"горе, „down“ = доле)."
+"Смер за извршавање секундарног клика („left“ — лево, „right“ — десно, „up“ — "
+"горе, „down“ — доле)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:36
 msgid "Dwell click mode"
-msgstr "Режим временског клика"
+msgstr "Режим дугог клика"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:37
 msgid ""
 "The active dwell click mode. Possible values are “window” and “gesture”."
 msgstr ""
-"Режим радног временског клика. Могуће вредности су „window“ (прозор) и "
-"„gesture“ (покрет)."
+"Активни режим дугог клика. Могуће вредности су „window“ (прозор) и „gesture“ "
+"(покрет)."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:41
 msgid "Show click type window"
-msgstr "Приказује прозор врсте клика"
+msgstr "Прикажи прозор за врсту клика"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:42
 msgid "Show click type window."
-msgstr "Приказује прозор за врсту клика."
+msgstr "Прикажи прозор за врсту клика."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:46
 msgid "Enable dwell clicks"
-msgstr "Укључује временски клик"
+msgstr "Омогући дуге кликове"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:47
 msgid "Enable dwell clicks."
-msgstr "Укључује временски клик."
+msgstr "Омогући дуге кликове."
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:51
 msgid "Secondary click enabled"
-msgstr "Укључени секундарни клик"
+msgstr "Секундарни клик је омогућен"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:52
 msgid "Enable simulated secondary clicks"
-msgstr "Укључује симулиране секундарне кликове"
+msgstr "Омогући симулиране секундарне кликове"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:56
 msgid "Secondary click time"
@@ -652,18 +676,18 @@ msgstr "Време секундарног клика"
 
 #: schemas/org.gnome.desktop.a11y.mouse.gschema.xml.in:57
 msgid "Time in seconds before a simulated secondary click is triggered."
-msgstr "Време у секундима пре извршавања симулираног секундарног клика."
+msgstr "Време у секундама пре него што се покрене симулирани секундарни клик."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:6
 msgid "Folder children"
-msgstr "Садржајност фасцикле"
+msgstr "Подфасцикле"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:7
 msgid ""
 "List of relative settings paths at which app-folders are stored. Each folder "
 "uses the org.gnome.desktop.app-folders.folder schema."
 msgstr ""
-"Списак упутних путања подешавања на којима су смештене фасцикле програма. "
+"Списак релативних путања подешавања на којима су сачуване фасцикле програма. "
 "Свака фасцикла користи шему „org.gnome.desktop.app-folders.folder“."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:15
@@ -676,7 +700,7 @@ msgstr "Назив фасцикле програма."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:20
 msgid "Translate the name"
-msgstr "Преводи назив"
+msgstr "Преведите назив"
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:21
 msgid ""
@@ -693,7 +717,7 @@ msgstr "Програми"
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:27
 msgid ""
 "The list of IDs of applications that are explicitly included in this folder."
-msgstr "Списак ИБ-ова програма који су изричито укључени у овој фасцикли."
+msgstr "Списак ИБ-ова програма који су изричито укључени у ову фасциклу."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:32
 msgid "Categories"
@@ -704,8 +728,8 @@ msgid ""
 "A list of categories for which apps will be placed into this folder by "
 "default, in addition to the apps that are listed in the apps key."
 msgstr ""
-"Списак категорија по којима ће програми бити разврстани у овој фасцикли по "
-"основи, као додатак програмима који су исписани у кључу програма."
+"Списак категорија по којима ће програми бити смештени у ову фасциклу по "
+"основи, као додатак програмима који су наведени у кључу програма."
 
 #: schemas/org.gnome.desktop.app-folders.gschema.xml.in:39
 msgid "Excluded applications"
@@ -717,91 +741,91 @@ msgid ""
 "be used to remove applications that would otherwise be included by category."
 msgstr ""
 "Списак ИБ-ова програма који су искључени из ове фасцикле. Ово може бити "
-"коришћено за уклањање програма који би другачије били укључени категоријом."
+"коришћено за уклањање програма који би иначе били укључени категоријом."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:6
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:90
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:97
 msgid "Picture Options"
 msgstr "Опције слике"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:7
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:91
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:98
 msgid ""
 "Determines how the image set by wallpaper_filename is rendered. Possible "
 "values are “none”, “wallpaper”, “centered”, “scaled”, “stretched”, “zoom”, "
 "“spanned”."
 msgstr ""
-"Одређује како се исцртава слика постављена помоћу „wallpaper_filename“ "
-"(назив датотеке тапета). Могуће вредности су „none“ (ништа), „wallpaper“ "
-"(позадина), „centered“ (центрирано), „scaled“ (преко целог екрана), "
-"„stretched“ (развучено), „zoom“ (увећано) и „spanned“ (протегнуто)."
+"Одређује како се исцртава слика постављена помоћу „wallpaper_filename“. "
+"Могуће вредности су „none“ (ништа), „wallpaper“ (позадина), „centered“ "
+"(центрирано), „scaled“ (сразмерно), „stretched“ (развучено), „zoom“ "
+"(увећано) и „spanned“ (протегнуто)."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:15
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:99
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:106
 msgid "Picture URI"
-msgstr "Адреса слике"
+msgstr "УРИ слике"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:16
 #: schemas/org.gnome.desktop.background.gschema.xml.in:24
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:100
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:107
 msgid ""
 "URI to use for the background image. Note that the backend only supports "
 "local (file://) URIs."
 msgstr ""
-"Путање које ће бити коришћене за слику позадине. Знајте да позадинац "
-"подржава само месне (file://) путање."
+"УРИ који ће се користити за слику позадине. Знајте да позадинац подржава "
+"само локалне (file://) УРИ-је."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:23
 msgid "Picture URI (dark)"
-msgstr "Адреса слике (тамна)"
+msgstr "УРИ слике (тамна)"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:32
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:108
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
 msgid "Picture Opacity"
 msgstr "Непровидност слике"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:33
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:109
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
 msgid "Opacity with which to draw the background picture."
 msgstr "Непровидност којом ће бити исцртана слика позадине."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:39
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:115
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
 msgid "Primary Color"
 msgstr "Основна боја"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:40
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:116
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
 msgid "Left or Top color when drawing gradients, or the solid color."
 msgstr ""
-"Боја на врху или левој страни при исцртавању претапања боја, или боја "
-"једнобојне позадине."
+"Боја на левој страни или на врху при исцртавању прелива, или једнобојна "
+"позадина."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:46
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:122
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
 msgid "Secondary Color"
 msgstr "Додатна боја"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:47
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:123
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
 msgid "Right or Bottom color when drawing gradients, not used for solid color."
 msgstr ""
-"Боја на дну или десној страни при исцртавању претапања боја; не користи се "
-"за једнобојну позадину."
+"Боја на десној страни или на дну при исцртавању прелива, не користи се за "
+"једнобојну позадину."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:53
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:129
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:136
 msgid "Color Shading Type"
-msgstr "Врста претапања боја"
+msgstr "Врста сенчења боје"
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:54
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:130
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:137
 msgid ""
 "How to shade the background color. Possible values are “horizontal”, "
 "“vertical”, and “solid”."
 msgstr ""
-"Како ће да претапа боје позадине. Могуће вредности су „horizontal“ "
-"(положено), „vertical“ (усправно) и „solid“ (једнобојно)."
+"Како се претапа боја позадине. Могуће вредности су „horizontal“ (водоравно), "
+"„vertical“ (усправно) и „solid“ (једнобојно)."
 
 #: schemas/org.gnome.desktop.background.gschema.xml.in:61
 msgid "Have file manager handle the desktop"
@@ -810,8 +834,8 @@ msgstr "Да ли ће управник датотека да управља р�
 #: schemas/org.gnome.desktop.background.gschema.xml.in:62
 msgid "If set to true, then file manager will draw the icons on the desktop."
 msgstr ""
-"Ако је изабрано, онда ће управник датотека исцртавати иконице на радној "
-"површи."
+"Ако је постављено на тачно, управник датотека ће исцртавати иконице на "
+"радној површи."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:10
 msgid "List of breaks that are currently enabled"
@@ -820,27 +844,27 @@ msgstr "Списак пауза које су тренутно омогућен�
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:22
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:87
 msgid "Time between breaks"
-msgstr "Време између пауза"
+msgstr "Време између одмора"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:23
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:88
 msgid "The time between rest breaks, in seconds."
-msgstr "Време између пауза за одмор у секундама."
+msgstr "Време између одмора, у секундама."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:29
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:94
 msgid "Duration of each break"
-msgstr "Трајање сваке паузе"
+msgstr "Трајање сваког одмора"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:30
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:95
 msgid "The duration of each rest break, in seconds."
-msgstr "Трајање свако паузе за одмарање у секундама."
+msgstr "Трајање сваког одмора, у секундама."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:36
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:101
 msgid "Amount to delay break if requested"
-msgstr "Временски помак паузе уколико је захтевана"
+msgstr "Износ одлагања одмора ако је затражено"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:37
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:102
@@ -848,100 +872,114 @@ msgid ""
 "The amount to delay taking the break by, if the user requests a delay, in "
 "seconds."
 msgstr ""
-"Временски помак за прављење паузе у секундама, уколико корисник захтева "
-"прекид."
+"Износ за који се одлаже одмор, ако корисник затражи одлагање, у секундама."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:43
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:108
 msgid "Fade screen during breaks"
-msgstr "Затамни екран приликом паузе"
+msgstr "Затамни екран приликом одмора"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:44
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:109
 msgid "True to fade the screen during rest breaks."
-msgstr ""
-"Поставите на „true“ (тачно) да затамните екран приликом паузе за одмор."
+msgstr "Тачно за затамњивање екрана приликом одмора."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:49
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:114
 msgid "Lock screen during breaks"
-msgstr "Закључај екран приликом пауза"
+msgstr "Закључај екран приликом одмора"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:50
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:115
 msgid "True to lock the screen during rest breaks."
-msgstr "Поставите на „true“ (тачно) приликом паузе за одмор."
+msgstr "Тачно за закључавање екрана приликом одмора."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:55
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:120
 msgid "Play sound when a break finishes"
-msgstr "Пусти звук када се пауза заврши"
+msgstr "Пусти звук када се одмор заврши"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:56
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:121
 msgid "True to play a sound when a break finishes."
-msgstr "Поставите на „true“ (тачно) када се пауза заврши."
+msgstr "Тачно за пуштање звука када се одмор заврши."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:61
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:79
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:126
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:144
 msgid "Notify when a break is due"
-msgstr "Обавести када је заказана пауза"
+msgstr "Обавести када је време за одмор"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:62
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:127
 msgid "True to emit a notification when a break is due to start."
-msgstr "Поставите на „true“ (тачно) када је заказан почетак паузе."
+msgstr "Тачно за слање обавештења када треба да почне одмор."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:67
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:132
 msgid "Notify when a break is upcoming"
-msgstr "Обавести када следи пауза"
+msgstr "Обавести када се приближава одмор"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:68
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:133
 msgid "True to emit a notification a few minutes before a break is due."
 msgstr ""
-"Поставите на „true“ (тачно) да се прикаже порука неколико минута пре "
-"заказаног почетка паузе."
+"Тачно за слање обавештења неколико минута пре него што је време за одмор."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:73
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:138
 msgid "Notify when a break is overdue"
-msgstr "Обавести када је пауза готова"
+msgstr "Обавести када је пауза прекорачена"
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:74
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:139
 msgid "True to emit a notification when a break is overdue."
 msgstr ""
-"Поставите на „true“ (тачно) да се пошаље обавештење када је пауза готова."
+"Поставите на „true“ (тачно) да се пошаље обавештење када је пауза "
+"прекорачена."
 
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:80
 #: schemas/org.gnome.desktop.break-reminders.gschema.xml.in:145
 msgid "True to show a prominent countdown shortly before a break is due."
 msgstr ""
-"Поставите на „true“ (тачно) за приказ одбројавања пре него што почне пауза."
+"Поставите на „true“ (тачно) за приказ уочљивог одбројавања пре него што "
+"наступи пауза."
 
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:6
 msgid "Show the week date in the calendar"
-msgstr "Приказује датум седмице у календару"
+msgstr "Прикажи датум седмице у календару"
 
 #: schemas/org.gnome.desktop.calendar.gschema.xml.in:7
 msgid "If true, display the ISO week date in the calendar."
 msgstr "Ако је изабрано, приказиваће ИСО датум седмице у календару."
 
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:11
+msgid "First day of the week"
+msgstr "Први дан у седмици"
+
+#: schemas/org.gnome.desktop.calendar.gschema.xml.in:12
+msgid ""
+"The first day of the week. Valid values are \"default\", \"monday\", "
+"\"tuesday\", \"wednesday\", \"thursday\", \"friday\", \"saturday\", "
+"\"sunday\". The \"default\" acts as a fallback to the system locale settings."
+msgstr ""
+"Први дан у седмици. Важеће вредности су „default“ (подразумевано), „monday“ "
+"(понедељак), „tuesday“ (уторак), „wednesday“ (среда), „thursday“ (четвртак), "
+"„friday“ (петак), „saturday“ (субота), „sunday“ (недеља). Вредност „default“ "
+"користи подешавања локалитета система."
+
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:6
 msgid "Automatically update timezone"
-msgstr "Самостално ажурирање временске зоне"
+msgstr "Самостално ажурирај временску зону"
 
 #: schemas/org.gnome.desktop.datetime.gschema.xml.in:7
 msgid "Whether to automatically update the timezone using geolocation."
-msgstr "Да ли ће сам да ажурира временску зону користећи геолоцирање."
+msgstr "Да ли ће самостално да ажурира временску зону користећи геолоцирање."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:14
 msgid "Default calendar"
-msgstr "Основни календар"
+msgstr "Подразумевани календар"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:15
 msgid ""
@@ -949,7 +987,7 @@ msgid ""
 "The preferred calendar application is the application handling the text/"
 "calendar mime type."
 msgstr ""
-"Подразумевани календарски програм ЗАСТАРЕЛО: Овај кључ је застарео и "
+"Подразумевани програм календара ЗАСТАРЕЛО: Овај кључ је застарео и "
 "занемарен. Жељени програм календара је програм који рукује миме врстом text/"
 "calendar."
 
@@ -971,20 +1009,19 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:37
 msgid "Default tasks"
-msgstr "Основна задужења"
+msgstr "Подразумевани задаци"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:38
 msgid "Default tasks application."
-msgstr "Основни програм за задужења."
+msgstr "Подразумевани програм за задатке."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:44
 msgid "Tasks needs terminal"
-msgstr "Пословник захтева терминал"
+msgstr "Задаци захтевају терминал"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:45
 msgid "Whether the default tasks application needs a terminal to run."
-msgstr ""
-"Да ли је основном програму за задужења неопходан терминал за извршавање."
+msgstr "Да ли је подразумеваном програму за задатке потребан терминал за рад."
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:53
 msgid "Terminal application"
@@ -1002,7 +1039,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:63
 msgid "Exec Arguments"
-msgstr "Аргументи извршења"
+msgstr "Аргументи извршавања"
 
 #: schemas/org.gnome.desktop.default-applications.gschema.xml.in:64
 msgid ""
@@ -1025,9 +1062,9 @@ msgid ""
 "sources_length) as long as the sources list isn’t empty. DEPRECATED: This "
 "key is deprecated and ignored."
 msgstr ""
-"На нули заснован индекс у списку извора улаза који наводи текући у дејству. "
-"Вредност бива самостално прекривена да би остала у опсегу [0, "
-"sources_length) све док се списак извора не испразни. ЗАСТАРЕЛО: Овај кључ "
+"На нули заснован индекс у списку извора улаза који наводи тренутни у "
+"дејству. Вредност бива самостално ограничена да би остала у опсегу [0, "
+"sources_length) све док се списак извора није празан. ЗАСТАРЕЛО: Овај кључ "
 "је застарео и занемарен."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:19
@@ -1045,11 +1082,11 @@ msgid ""
 "used."
 msgstr ""
 "Списак доступних идентификатора извора улаза. Сваки извор је наведен као "
-"уређени пар 2 ниске. Прва ниска је врста и може бити „xkb“ или „ibus“. За "
+"уређени пар од 2 ниске. Прва ниска је врста и може бити „xkb“ или „ibus“. За "
 "„xkb“ изворе друга ниска је „xkb_layout+xkb_variant“ или само „xkb_layout“ "
-"ако ИксКБ варијанта није потребна. За „ibus“ изворе друга ниска је назив "
-"мотора И-сабирнице. Празан списак значи да текући ИксКБ распоред Икс сервера "
-"и варијант неће бити дирани а И-сабирница неће бити коришћена."
+"ако XKB варијанта није потребна. За „ibus“ изворе друга ниска је назив "
+"мотора IBus-а. Празан списак значи да тренутни XKB распоред X сервера и "
+"варијанта неће бити дирани, а IBus неће бити коришћен."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:33
 msgid "List of most recently used input sources"
@@ -1060,8 +1097,8 @@ msgid ""
 "List of most recently used input sources. The value is in the same format as "
 "the available sources list."
 msgstr ""
-"Списак недавно коришћених извора улаза. Вредност је у истом запису као "
-"доступан списак извора."
+"Списак недавно коришћених извора улаза. Вредност је у истом формату као "
+"списак доступних извора."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:41
 msgid "List of XKB options"
@@ -1073,7 +1110,7 @@ msgid ""
 "xkeyboard-config’s rules files."
 msgstr ""
 "Списак ИксКБ опција. Свака опција је ниска ИксКБ опције као што је одређено "
-"датотекама правила подешавања икс тастатуре."
+"датотекама правила xkeyboard-config-а."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:49
 msgid "XKB model to use"
@@ -1084,8 +1121,8 @@ msgid ""
 "The XKB model to use. The value is the same identifier as defined by "
 "xkeyboard-config’s geometry files."
 msgstr ""
-"ИксКБ модел који се користи. Вредност модела је иста као што је дефинише "
-"xkeyboard-config датотека са геометријом."
+"ИксКБ модел који се користи. Вредност је исти идентификатор као што је "
+"дефинисан датотекама геометрије xkeyboard-config-а."
 
 #: schemas/org.gnome.desktop.input-sources.gschema.xml.in:57
 msgid "Show all installed input sources"
@@ -1106,8 +1143,8 @@ msgid ""
 "When enabled, input sources get attached to the currently focused window "
 "when activated."
 msgstr ""
-"Када је укључено, извори улаза бивају прикачени на тренутни прозор у првом "
-"плану када је покренут."
+"Када је омогућено, извори улаза бивају прикачени на тренутно фокусирани "
+"прозор када се активирају."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:6
 msgid "Enable Toolkit Accessibility"
@@ -1127,8 +1164,8 @@ msgid ""
 "Whether animations should be displayed. Note: This is a global key, it "
 "changes the behaviour of the window manager, the panel etc."
 msgstr ""
-"Да ли ће бити приказиване анимације. Напомена: ово је општи кључ, и измениће "
-"понашање управника прозора, панела, итд."
+"Да ли ће бити приказиване анимације. Напомена: ово је општи кључ, он мења "
+"понашање управника прозора, површи итд."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:21
 msgid "Menus Have Tearoff"
@@ -1179,7 +1216,7 @@ msgstr "Да ли корисник може да одвоји траке ала�
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:58
 msgid "Toolbar Icon Size"
-msgstr "Величина иконице траке алате"
+msgstr "Величина иконице траке алата"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:59
 msgid "Size of icons in toolbars, either “small” or “large”."
@@ -1211,7 +1248,7 @@ msgstr "Време после ког курсор престаје да треп
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:88
 msgid "Icon Theme"
-msgstr "Тема иконице"
+msgstr "Тема иконица"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:89
 msgid "Icon theme to use for the panel, nautilus etc."
@@ -1219,27 +1256,27 @@ msgstr "Тема иконица која ће се користити за па�
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:95
 msgid "Gtk+ Theme"
-msgstr "Гтк+ тема"
+msgstr "ГТК+ тема"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:96
 msgid "Basename of the default theme used by gtk+."
-msgstr "Основни назив основне теме коју користи гтк+."
+msgstr "Основни назив подразумеване теме коју користи ГТК+."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:102
 msgid "Gtk+ Keybinding Theme"
-msgstr "Тема гтк+ пречица"
+msgstr "Тема ГТК+ пречица"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:103
 msgid "Basename of the default keybinding theme used by gtk+."
-msgstr "Основни назив основне теме пречица коју користи гтк+."
+msgstr "Основни назив подразумеване теме пречица коју користи ГТК+."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:109
 msgid "Default font"
-msgstr "Основни словни лик"
+msgstr "Подразумевани фонт"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:110
 msgid "Name of the default font used by gtk+."
-msgstr "Назив основног словног лика ког користи гтк+."
+msgstr "Назив подразумеваног фонта који користи ГТК+."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:116
 msgid "Directories with avatar faces"
@@ -1250,8 +1287,8 @@ msgid ""
 "Directories to override the default avatar faces installed by gnome-control-"
 "center."
 msgstr ""
-"Директоријуми са којима треба преписати подразумевана лица аватара која су "
-"инсталирана од стране gnome-control-center програма."
+"Директоријуми који преклапају подразумевана лица аватара која су инсталирана "
+"од стране Гномовог управљачког центра."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:124
 msgid "Text scaling factor"
@@ -1273,17 +1310,16 @@ msgid ""
 "Integer factor used to scale windows by. For use on high-dpi screens. 0 "
 "means pick automatically based on monitor."
 msgstr ""
-"Чинилац целог броја који се користи за сразмеравање прозора. За коришћење на "
-"екранима са великим бројем тачака по инчу. 0 значи самостално бирање на "
-"основу монитора."
+"Целобројни чинилац којим се сразмеравају прозори. За коришћење на екранима "
+"високе густине (HiDPI). 0 значи самостално бирање на основу монитора."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:139
 msgid "GTK IM Preedit Style"
-msgstr "Стил предприпреме ГТК начина уноса"
+msgstr "Стил предуноса ГТК начина уноса"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:140
 msgid "Name of the GTK+ input method Preedit Style used by gtk+."
-msgstr "Назив стила предприпреме ГТК+ начина уноса који користи гтк+."
+msgstr "Назив стила предуноса ГТК+ метода уноса који користи ГТК+."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:146
 msgid "GTK IM Status Style"
@@ -1291,7 +1327,7 @@ msgstr "Стил стања ГТК начина уноса"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:147
 msgid "Name of the GTK+ input method Status Style used by gtk+."
-msgstr "Назив стила стања ГТК+ начина уноса који користи гтк+."
+msgstr "Назив стила стања ГТК+ метода уноса који користи ГТК+."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:153
 msgid "GTK IM Module"
@@ -1299,26 +1335,25 @@ msgstr "Модул ГТК начина уноса"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:154
 msgid "Name of the input method module used by GTK+."
-msgstr "Назив модула начина уноса који користи ГКТ+."
+msgstr "Назив модула метода уноса који користи ГТК+."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:160
 msgid "Document font"
-msgstr "Словни лик документа"
+msgstr "Фонт документа"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:161
 msgid "Name of the default font used for reading documents."
-msgstr "Назив основног словног лика за читање докумената."
+msgstr "Назив подразумеваног фонта за читање докумената."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:167
 msgid "Monospace font"
-msgstr "Словни лик утврђене ширине"
+msgstr "Фонт утврђене ширине"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:168
 msgid ""
 "Name of a monospaced (fixed-width) font for use in locations like terminals."
 msgstr ""
-"Назив словног лика утврђене (сталне) ширине који се користе на местима као "
-"што су терминали."
+"Назив фонта утврђене ширине за коришћење на местима као што су терминали."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:175
 msgid "Menubar accelerator"
@@ -1326,18 +1361,18 @@ msgstr "Пречица траке изборника"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:176
 msgid "Keyboard shortcut to open the menu bars."
-msgstr "Пречица са тастатуре за отварање изборника."
+msgstr "Пречица са тастатуре за отварање трака изборника."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:182
 msgid "Cursor theme"
-msgstr "Тема курсора"
+msgstr "Тема показивача"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:183
 msgid ""
 "Cursor theme name. Used only by Xservers that support the Xcursor extension."
 msgstr ""
-"Назив теме курсора. Користе је само Икс сервери који подржавају проширења "
-"Икс курсора."
+"Назив теме показивача. Користе га само Икс сервери који подржавају проширење "
+"„Xcursor“."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:187
 msgid "Cursor size"
@@ -1345,7 +1380,7 @@ msgstr "Величина курсора"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:188
 msgid "Size of the cursor used as cursor theme."
-msgstr "Величина курсора који се користи као тема курсора."
+msgstr "Величина показивача који се користи као тема показивача."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:192
 msgid "Timeout before click repeat"
@@ -1356,8 +1391,8 @@ msgid ""
 "Timeout in milliseconds before a click starts repeating (on spinner buttons "
 "for example)."
 msgstr ""
-"Временски период у милисекундама пре него што почне понављање клика (на "
-"дугмићима вртешки на пример)."
+"Време у милисекундама пре него што клик почне да се понавља (на дугмићима "
+"вртешке на пример)."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:197
 msgid "Timeout between click repeats"
@@ -1373,27 +1408,27 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:202
 msgid "Palette used in the color selector"
-msgstr "Палета која се користи у избирачу боје"
+msgstr "Палета која се користи у бирачу боја"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:203
 msgid ""
 "Palette used in the color selector as defined by the “gtk-color-palette” "
 "setting"
 msgstr ""
-"Палета коришћена у избирачу боје као што је одређено у подешавању „gtk-color-"
-"palette“ (гтк-палета-боје)"
+"Палета која се користи у бирачу боја као што је одређено подешавањем „gtk-"
+"color-palette“"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:207
 msgid "List of symbolic names and color equivalents"
-msgstr "Списак симболичких назива и еквивалената боје"
+msgstr "Списак симболичких назива и еквивалената боја"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:208
 msgid ""
 "A “\\n” separated list of “name:color” as defined by the “gtk-color-scheme” "
 "setting"
 msgstr ""
-"Списак „name:color“ (назив:боја) раздвојен „\\n“ као што је одређено "
-"подешавањем „gtk-color-scheme“ (гтк-шема-боје)"
+"Списак „name:color“ (назив:боја) раздвојен са „\\\n"
+"“ као што је одређено подешавањем „gtk-color-scheme“"
 
 #. TRANSLATORS: select your locale's default clock format, this should be '12h' or '24h' (with the quotes!)
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:212
@@ -1403,19 +1438,19 @@ msgstr "'24h'"
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:213
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:214
 msgid "Whether the clock displays in 24h or 12h format"
-msgstr "Да ли ће сат бити приказан у формату 24h или 12h"
+msgstr "Да ли сат приказује време у формату 24ч или 12ч"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:220
 msgid "Whether the clock shows seconds"
-msgstr "Да ли ће сат да приказује секунде"
+msgstr "Да ли сат приказује секунде"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:221
 msgid "If true, display seconds in the clock."
-msgstr "Ако је изабрано, приказиваће секунде у сату."
+msgstr "Ако је изабрано, приказује секунде у сату."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:227
 msgid "Show date in clock"
-msgstr "Приказује датум у сату"
+msgstr "Прикажи датум у сату"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:228
 msgid "If true, display date in the clock, in addition to time."
@@ -1423,11 +1458,11 @@ msgstr "Ако је изабрано, приказиваће датум у са�
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:234
 msgid "Show weekday in clock"
-msgstr "Приказује дан у сату"
+msgstr "Прикажи дан у недељи у сату"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:235
 msgid "If true, display weekday in the clock, in addition to time."
-msgstr "Ако је изабрано, приказиваће дан у сату, поред времена."
+msgstr "Ако је изабрано, приказиваће дан у недељи у сату, поред времена."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:241
 msgid "Enable hot corners"
@@ -1438,12 +1473,12 @@ msgid ""
 "If true, the activities overview can be accessed by moving the mouse to the "
 "top-left corner."
 msgstr ""
-"Ако је омогућено, прегледу активности се може приступити померањем миша у "
+"Ако је изабрано, прегледу активности се може приступити померањем миша у "
 "горњи леви угао."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:249
 msgid "Show battery percentage"
-msgstr "Приказује проценат батерије"
+msgstr "Прикажи проценат батерије"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:250
 msgid ""
@@ -1455,27 +1490,27 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:256
 msgid "Enable the primary paste selection"
-msgstr "Укључује главни избор убацивања"
+msgstr "Омогући примарни избор за убацивање"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:257
 msgid ""
 "If true, gtk+ uses the primary paste selection, usually triggered by a "
 "middle mouse button click."
 msgstr ""
-"Ако је изабрано, гтк+ користи главни избор убацивања, који се обично "
+"Ако је изабрано, ГТК+ користи примарни избор за убацивање, који се обично "
 "активира кликом на средње дугме миша."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:263
 msgid "Allow overlay scrolling"
-msgstr "Дозволи преклапање приликом премицања"
+msgstr "Дозволи преклапање приликом помицања"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:264
 msgid ""
 "Whether scrollbars should be overlayed as indicators. Depending on input "
 "devices in use, permanent scrollbars may still be displayed."
 msgstr ""
-"Да ли траке за премицање треба преклапати као индикаторе. Зависно од улазних "
-"уређаја у употреби, трајне траке за премицање се могу и даље приказивати."
+"Да ли траке за помицање треба преклапати као индикаторе. Зависно од улазних "
+"уређаја у употреби, трајне траке за помицање се могу и даље приказивати."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:272
 msgid "Highlights the current location of the pointer."
@@ -1491,7 +1526,7 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:279
 msgid "Antialiasing"
-msgstr "Умекшавање"
+msgstr "Умекшавање ивица"
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:280
 msgid ""
@@ -1500,8 +1535,8 @@ msgid ""
 "and “rgba” for subpixel antialiasing (LCD screens only)."
 msgstr ""
 "Врста умекшавања ивица приликом исцртавања словних ликова. Дозвољене "
-"вредности су: „none“ — за искључивање умекшавања, „grayscale„ — за "
-"стандардно умекшавање у сивим тоновима и „rgba„ — за дотеривање испод "
+"вредности су: „none“ — за искључивање умекшавања, „grayscale“ — за "
+"стандардно умекшавање у сивим тоновима и „rgba“ — за дотеривање испод "
 "пиксела (само за ЛЦД екране)."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:286
@@ -1521,16 +1556,16 @@ msgid ""
 "rendering depending on the quality of the font, the font format and the "
 "state of FreeType’s font engines."
 msgstr ""
-"Врста наговештаја за коришћење приликом исцртавања слова. Могуће вредности "
-"су: „none“ без наговештаја и „slight“ за уклапање само на Y-осу, kao što je "
-"Мајкрософт „ClearType“, „DirectWrite“ и Адобеов власнички механизма "
-"исцртавања слова. Занемарује изворно наговештавање у словима, алгоритамски "
-"ствара наговештаје. Подразумевано се користи на Убунтуу. Препоручено. "
-"Значење за „medium“ и „full“ зависи од формата слова (.ttf, .otf, .pfa/.pfb) "
-"и инсталираног издања „FreeType“. Обично покушавају да уклопе глифове и на Х "
-"и на Y осу (осим за „.otf“: само Y). То може довести до изобличења и/или "
-"недоследног приказивања у зависности од квалитета слова, формата слова и "
-"стања механизама фонта „FreeType“."
+"Врста дотеривања за коришћење приликом исцртавања слова. Могуће вредности "
+"су: „none“ — без дотеривања и „slight“ — за уклапање само на ипсилон осу, "
+"као што је Мајкрософт „ClearType“, „DirectWrite“ и Адобеов власнички "
+"механизам исцртавања слова. Занемарује изворно дотеривање у словима, "
+"алгоритамски ствара дотеривања. Подразумевано се користи на Убунтуу. "
+"Препоручено. Значење за „medium“ и „full“ зависи од формата слова "
+"(.ttf, .otf, .pfa/.pfb) and инсталираног издања „FreeType“. Обично "
+"покушавају да уклопе глифове и на икс и на ипсилон осу (осим за „.otf“: само "
+"Y). То може довести до изобличења и/или недоследног приказивања у зависности "
+"од квалитета слова, формата слова и стања механизама фонта „FreeType“."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:293
 msgid "RGBA order"
@@ -1544,7 +1579,7 @@ msgid ""
 msgstr ""
 "Редослед елемената за дотеривање испод пиксела на ЛЦД екрану. Користи се "
 "само када је умекшавање ивица постављено на „rgba“. Могуће вредности су: "
-"„rgb“ — за црвену слева (најкоришћеније), „bgr“ — за зелену слева, „vrgb“ — "
+"„rgb“ — за црвену слева (најкоришћеније), „bgr“ — за плаву слева, „vrgb“ — "
 "за црвену одозго и „vbgr“ — за црвену одоздо."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:300
@@ -1556,9 +1591,8 @@ msgid ""
 "The preferred color scheme for the user interface. Valid values are "
 "“default”, “prefer-dark”, “prefer-light”."
 msgstr ""
-"Омиљена шема боја за корисничко сучеље. Исправне вредности су „default“ "
-"(основно), „prefer-dark“ (предност тамној), „prefer-light“ (предност "
-"светлој)."
+"Омиљена шема боја за корисничко прочеље. Исправне вредности су „default“ "
+"(подразумевано), „prefer-dark“ (тамна), „prefer-light“ (светла)."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:307
 msgid "Font rendering"
@@ -1572,12 +1606,11 @@ msgid ""
 "account. Possible values are: \"manual\" for respecting the low-level "
 "settings, or \"automatic\" for letting the toolkit make its own decisions."
 msgstr ""
-"Поставке које указују да ли исцртавање фонта треба да прати подешавања „font-"
-"hinting“, „font-antialiasing“ и „font-rgba-order“, или да узме у обзир и "
-"остале особине радног окружења као што су резолуција и размера. Могуће "
-"вредности су „manual“ (ручно) које користе избор постојећих вредности из "
-"подешавања или „automatic“ (аутоматски) које омогућавају алатима да изаберу "
-"одговарајућу вредност."
+"Поставка која указује да ли исцртавање фонта треба да прати нисконивоска "
+"подешавања „font-hinting“, „font-antialiasing“ и „font-rgba-order“, или да "
+"узме у обзир чиниоце окружења као што су резолуција екрана и размера. Могуће "
+"вредности су „manual“ (ручно) за поштовање нисконивоских подешавања, или "
+"„automatic“ (аутоматски) за препуштање одлуке скупу алата."
 
 #: schemas/org.gnome.desktop.interface.gschema.xml.in:316
 msgid "Accent color"
@@ -1589,14 +1622,14 @@ msgid ""
 "\"blue\", \"teal\", \"green\", \"yellow\", \"orange\", \"red\", \"pink\", "
 "\"purple\", \"slate\"."
 msgstr ""
-"Омиљена боја за наглашавање која се користи у корисничком сучељу. Могуће "
-"вредности су „blue“ (плава), „teal“ (плаво-зелена), „green“ (зелена), "
-"„yellow“ (жута), „orange“ (наранџаста), „red“ (црвена), „pink“ (розе), "
-"„purple“ (љубичаста), „slate“ (плаво-сива)."
+"Жељена боја наглашавања за корисничко прочеље. Исправне вредности су „blue“ "
+"(плава), „teal“ (плаво-зелена), „green“ (зелена), „yellow“ (жута), „orange“ "
+"(наранџаста), „red“ (црвена), „pink“ (розе), „purple“ (љубичаста), „slate“ "
+"(плаво-сива)."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:6
 msgid "Disable command line"
-msgstr "Искључује линију наредби"
+msgstr "Онемогући линију наредби"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:7
 msgid ""
@@ -1604,77 +1637,77 @@ msgid ""
 "be executed. For example, this would disable access to the panel’s “Run "
 "Application” dialog."
 msgstr ""
-"Спречава корисника да приступа терминалу или да издаје наредбу за "
-"извршавање. На пример, ово ће искључити приступ прозорчету „Покрени програм“ "
-"са панела."
+"Спречава корисника да приступа терминалу или да наводи линију наредби за "
+"извршавање. На пример, ово би онемогућило приступ прозорчету „Покрени "
+"програм“ са површи."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:15
 msgid "Disable saving files to disk"
-msgstr "Искључује чување датотека на диск"
+msgstr "Онемогући чување датотека на диск"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:16
 msgid ""
 "Prevent the user from saving files to disk. For example, this would disable "
 "access to all applications’ “Save as” dialogs."
 msgstr ""
-"Спречава корисника да чува датотеке на диску. На пример, ово ће искључити "
-"приступ прозорчету „Сачувај као“ из сваког програма."
+"Спречава корисника да чува датотеке на диск. На пример, ово би онемогућило "
+"приступ прозорчићима „Сачувај као“ свих програма."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:23
 msgid "Disable printing"
-msgstr "Искључује штампање"
+msgstr "Онемогући штампање"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:24
 msgid ""
 "Prevent the user from printing. For example, this would disable access to "
 "all applications’ “Print” dialogs."
 msgstr ""
-"Спречава корисника да штампа. На пример, ово ће искључити приступ прозорчету "
-"„Штампај“ из сваког програма."
+"Спречава корисника да штампа. На пример, ово би онемогућило приступ "
+"прозорчићима „Штампај“ свих програма."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:31
 msgid "Disable print setup"
-msgstr "Искључује подешавање штампе"
+msgstr "Онемогући подешавање штампе"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:32
 msgid ""
 "Prevent the user from modifying print settings. For example, this would "
 "disable access to all applications’ “Print Setup” dialogs."
 msgstr ""
-"Спречава корисника да мења подешавања штампе. На пример, ово ће искључити "
-"приступ прозорчету „Подешавање штампе“ из сваког програма."
+"Спречава корисника да мења подешавања штампе. На пример, ово би онемогућило "
+"приступ прозорчићима „Подешавање штампе“ свих програма."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:39
 msgid "Disable user switching"
-msgstr "Искључује промену корисника"
+msgstr "Онемогући промену корисника"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:40
 msgid ""
-"Prevent the user from switching to another account while his session is "
+"Prevent the user from switching to another account while their session is "
 "active."
 msgstr ""
-"Спречава тренутног корисника да се пребаци на други налог док је његова "
-"сесија још увек радна."
+"Спречава корисника да се пребаци на други налог док је његова сесија активна."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:47
 msgid "Disable lock screen"
-msgstr "Искључује закључавање екрана"
+msgstr "Онемогући закључавање екрана"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:48
-msgid "Prevent the user to lock his screen."
+msgid "Prevent the user from locking their screen."
 msgstr "Спречава корисника да закључа екран."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:54
 msgid "Disable URL and MIME type handlers"
-msgstr "Искључује руковаоце адресе и миме врсте"
+msgstr "Онемогући руковаоце УРЛ-овима и МИМЕ врстама"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:55
 msgid "Prevent running any URL or MIME type handler applications."
-msgstr "Спречава покретање програма који прихватају адресе и МИМЕ врсте."
+msgstr ""
+"Спречава покретање било ког програма за руковање УРЛ-овима или МИМЕ врстама."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:61
 msgid "Disable log out"
-msgstr "Искључује одјављивање"
+msgstr "Онемогући одјављивање"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:62
 msgid "Prevent the user from logging out."
@@ -1689,21 +1722,20 @@ msgid ""
 "Stop the user from modifying user accounts. By default, we allow adding and "
 "removing users, as well as changing other users settings."
 msgstr ""
-"Зауставља корисника од мењања корисничких налога. По основи, ми омогућавамо "
-"додавање и уклањање корисника, као и измену других корисничких подешавања."
+"Онемогућава корисника да мења корисничке налоге. Подразумевано је дозвољено "
+"додавање и уклањање корисника, као и измена подешавања других корисника."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:76
 msgid "Mount removable storage devices as read-only"
-msgstr ""
-"Закачи уклоњиве уређаје за складиштење података у режиму само за читање"
+msgstr "Монтира уклоњиве уређаје за складиштење само за читање"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:77
 msgid ""
 "Prevent users from writing or modifying files on removable storage devices "
 "(i.e. flash disks, mobile phones, cameras)."
 msgstr ""
-"Спречава корисницима уписивање или промену датотека на уклоњивим уређајима "
-"за складиштење података (тј. флеш дискете, мобилни телефони, камере)."
+"Спречава кориснике да уписују или мењају датотеке на уклоњивим уређајима за "
+"складиштење (нпр. флеш дискови, мобилни телефони, камере)."
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:84
 msgid "Disable password showing"
@@ -1711,24 +1743,24 @@ msgstr "Искључује приказивање лозинке"
 
 #: schemas/org.gnome.desktop.lockdown.gschema.xml.in:85
 msgid "Disable the \"Show Password\" menu item in password entries."
-msgstr "Искључује ставку изборника „Прикажи лозинку“ у уносима лозинке."
+msgstr "Искључује ставку изборника „Прикажи лозинку“ у пољима за унос лозинке."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:6
 msgid "Whether to automatically mount media"
-msgstr "Да ли да сам монтира медије"
+msgstr "Да ли да се медији самостално каче"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:7
 msgid ""
 "If set to true, then Nautilus will automatically mount media such as user-"
 "visible hard disks and removable media on start-up and media insertion."
 msgstr ""
-"Ако је изабрано, Наутилус ће сам монтирати медије као што су чврсти дискови "
-"(доступни кориснику) и уклоњиви медији приликом покретања и њиховог "
-"прикључивања."
+"Ако је постављено на тачно, Наутилус ће самостално качити медије као што су "
+"чврсти дискови видљиви кориснику и уклоњиви медији приликом покретања и "
+"убацивања медија."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:11
 msgid "Whether to automatically open a folder for automounted media"
-msgstr "Да ли сам да отвори фасциклу монтираног медија"
+msgstr "Да ли да самостално отвара фасциклу за аутоматски закачене медије"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:12
 msgid ""
@@ -1737,31 +1769,27 @@ msgid ""
 "detected; for media where a known x-content type is detected, the user "
 "configurable action will be taken instead."
 msgstr ""
-"Ако је изабрано, Наутилус ће сам отворити фасциклу након монтирања медија. "
-"Ово се односи само на медије за које је откривена непозната врста икс-"
-"садржаја (x-content/*); за медије где је откривена позната врста икс-"
-"садржаја, биће предузета радња коју је подесио корисник."
+"Ако је постављено на тачно, Наутилус ће самостално отворити фасциклу када се "
+"медијум аутоматски монтира. Ово се односи само на медије код којих није "
+"откривена позната врста „x-content/*“; за медије код којих је откривена "
+"позната врста „x-content“, биће предузета радња коју је подесио корисник."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:16
 msgid "Never prompt or autorun/autostart programs when media are inserted"
-msgstr ""
-"Никада неће поставити упит или сам извршити/покренути програме по убацивању "
-"медија"
+msgstr "Никада не питај нити самостално покрећи програме када се убаце медији"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:17
 msgid ""
 "If set to true, then Nautilus will never prompt nor autorun/autostart "
 "programs when a medium is inserted."
 msgstr ""
-"Ако је изабрано, тада Наутилус неће никада поставити упит или сам извршити/"
-"покренути програме по убацивању медија."
+"Ако је постављено на тачно, Наутилус никада неће питати нити аутоматски "
+"покретати програме када се убаци медијум."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:21
 msgid ""
 "List of x-content/* types where the preferred application will be launched"
-msgstr ""
-"Списак врста икс-садржаја (x-content/*) за које се покреће одговарајући "
-"програм"
+msgstr "Списак врста „x-content/*“ за које ће бити покренут жељени програм"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:22
 msgid ""
@@ -1769,13 +1797,13 @@ msgid ""
 "application in the preference capplet. The preferred application for the "
 "given type will be started on insertion on media matching these types."
 msgstr ""
-"Списак врста садржаја (x-content/*) за које је у поставкама изабрано да се "
-"покрене одређен програм. Након убацивања оваквог медијума биће покренут "
-"изабрани програм."
+"Списак врста „x-content/*“ за које је корисник изабрао да покрене програм у "
+"поставкама. Жељени програм за дату врсту биће покренут при убацивању медија "
+"који одговарају овим врстама."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:26
 msgid "List of x-content/* types set to “Do Nothing”"
-msgstr "Списак врста садржаја (x-content/*) постављених на „Не ради ништа“"
+msgstr "Списак врста „x-content/*“ постављених на „Не ради ништа“"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:27
 msgid ""
@@ -1783,13 +1811,13 @@ msgid ""
 "preference capplet. No prompt will be shown nor will any matching "
 "application be started on insertion of media matching these types."
 msgstr ""
-"Списак врста садржаја (x-content/*) за које је изабрано „Не ради ништа“ у "
-"поставкама. Никакво питање неће бити постављено нити ће одговарајући програм "
-"бити покренут по убацивању медијума са овим садржајем."
+"Списак врста „x-content/*“ за које је корисник изабрао „Не ради ништа“ у "
+"поставкама. Никакав упит неће бити приказан нити ће било који одговарајући "
+"програм бити покренут при убацивању медија који одговарају овим врстама."
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:31
 msgid "List of x-content/* types set to “Open Folder”"
-msgstr "Списак врста садржаја (x-content/*) постављених на „Отвори фасциклу“"
+msgstr "Списак врста „x-content/*“ постављених на „Отвори фасциклу“"
 
 #: schemas/org.gnome.desktop.media-handling.gschema.xml.in:32
 msgid ""
@@ -1797,14 +1825,14 @@ msgid ""
 "the preferences capplet. A folder window will be opened on insertion of "
 "media matching these types."
 msgstr ""
-"Списак врста садржаја (x-content/*) за које је изабрано „Отвори фасциклу“ у "
-"поставкама. Након убацивања оваквог медијума биће покренут прозор са његовим "
-"садржајем."
+"Списак врста „x-content/*“ за које је корисник изабрао „Отвори фасциклу“ у "
+"поставкама. Прозор фасцикле ће бити отворен при убацивању медија који "
+"одговарају овим врстама."
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:6
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:55
 msgid "Show notification banners"
-msgstr "Приказује врпце обавештења"
+msgstr "Прикажи врпце обавештења"
 
 #: schemas/org.gnome.desktop.notifications.gschema.xml.in:7
 msgid "Whether notification banners are visible for application notifications."
@@ -1884,101 +1912,128 @@ msgstr ""
 "закључаном екрану."
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:15
-msgid "Whether edge scrolling is enabled"
-msgstr "Да ли је укључено клизање ивицом"
+msgid "Touchpad scroll speed"
+msgstr "Брзина помицања додирне табле"
 
 #: schemas/org.gnome.desktop.peripherals.gschema.xml.in:16
+msgid ""
+"Adjusts the scroll delta generated by touchpad finger scrolling. Values "
+"lower than 1.0 make scrolling slower, values higher than 1.0 make scrolling "
+"faster."
+msgstr ""
+"Подешава померај помицања који настаје помицањем прста по додирној табли. "
+"Вредности мање од 1.0 успоравају помицање, а вредности веће од 1.0 убрзавају "
+"помицање."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:23
+msgid "Whether edge scrolling is enabled"
+msgstr "Да ли је укључено помицање ивицом"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:24
 msgid ""
 "When enabled, touchpads that support edge scrolling will have that feature "
 "enabled."
 msgstr ""
-"Када је укључено, код додирних табли које подржавају клизање ивицом ова "
+"Када је укључено, код додирних табли које подржавају помицање ивицом ова "
 "функција биће укључена."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:20
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:28
 msgid "Whether two-finger scrolling is enabled"
-msgstr "Да ли је укључено клизање са два прста"
+msgstr "Да ли је укључено помицање са два прста"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:21
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:29
 msgid ""
 "When enabled, touchpads that support two-finger scrolling will have that "
 "feature enabled."
 msgstr ""
-"Када је укључено, код додирних табли које подржавају клизање са два прста "
+"Када је укључено, код додирних табли које подржавају помицање са два прста "
 "ова функција биће укључена."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:25
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:33
 msgid "Whether to disable the touchpad while typing"
 msgstr "Искључивање додирне табле приликом куцања"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:26
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:34
 msgid "When enabled, touchpads will be disabled while typing on the keyboard."
 msgstr ""
 "Када је укључено, додирне табле биће искључене приликом куцања на тастатури."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:30
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:38
+msgid "Timeout in milliseconds until the touchpad is enabled after typing"
+msgstr "Време у милисекундама док се додирна табла не омогући након куцања"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:39
+msgid ""
+"Touchpads will be disabled for this many milliseconds after typing on the "
+"keyboard."
+msgstr ""
+"Додирна табла ће бити онемогућена оволико милисекунди након куцања на "
+"тастатури."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:44
 msgid "Enable mouse clicks with touchpad"
 msgstr "Укључивање притисака миша додирном таблом"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:31
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
-"Штиклирајте ово да бисте могли да шаљете притиске миша тапкањем по додирној "
-"табли."
+"Поставите ово на „ТАЧНО“ (TRUE) да бисте могли да шаљете кликове миша "
+"тапкањем по додирној табли."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:35
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:49
 msgid "Tap Button Map"
 msgstr "Карта дугмади на додир"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:36
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
 msgid ""
 "Defines the mapping between the number of fingers and touchpad buttons. The "
 "default is to have a 1, 2 and 3 finger tap to map to the left, right and "
 "middle button (\"lrm\"), respectively."
 msgstr ""
-"Наводи мапирање између броја прстију и дугмати на додирној табли. "
-"Подразумевано је имати мапирање 1, 2 и 3 додира прстом на лево, десно и "
-"средње дугме (\"lrm\")."
+"Одређује мапирање између броја прстију и дугмади додирне табле. "
+"Подразумевано је да се тапкање са 1, 2 и 3 прста мапира на лево, десно и "
+"средње дугме („lrm“), редом."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:40
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:54
 msgid "Enable tap-and-drag with touchpad"
 msgstr "Укључивање лупкања и превлачења додирном таблом"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:41
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
 msgid ""
 "Set this to TRUE to be able to start a drag by tapping and immediately "
 "moving the finger that’s now pressed on the touchpad."
 msgstr ""
-"Штиклирајте ово да бисте могли да започнете превлачење тако што ћете тапнути "
-"и одмах померити прст који је притиснут на додирној табли."
+"Поставите ово на „ТАЧНО“ (TRUE) да бисте могли да започнете превлачење тако "
+"што ћете тапнути и одмах померити прст који је сада притиснут на додирној "
+"табли."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:45
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:59
 msgid "Enable tap-and-drag-lock with touchpad"
-msgstr "Укључивање закључавања лупкања и превлачења додирном таблом"
+msgstr "Укључивање закључавања тапкања и превлачења додирном таблом"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:46
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
 msgid ""
 "Set this to TRUE to lock the dragging process within a short timeout when "
 "the finger is lifted on the touchpad and the tap-and-drag setting is enabled."
 msgstr ""
-"Подесите ово на ТАЧНО да закључате поступак превлачења унутар малог "
-"временског интервала када се прст подигне са додирне табле и када је "
-"подешавање tap-and-drag (лупни-и-повуци) омогућено."
+"Поставите ово на „ТАЧНО“ (TRUE) да закључате поступак превлачења унутар "
+"кратког временског рока када се прст подигне са додирне табле и када је "
+"подешавање „tap-and-drag“ (тапкање и превлачење) омогућено."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:50
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:64
 msgid "Touchpad enabled"
 msgstr "Укључена додирна табла"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:51
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
 msgid "Defines the situations in which the touchpad is enabled."
 msgstr "Одређује ситуације у којима је укључена додирна табла."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:55
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:69
 msgid "Touchpad button orientation"
 msgstr "Усмерење дугмета додирне табле"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:56
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:70
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
@@ -1986,78 +2041,121 @@ msgstr ""
 "Размените места левог и десног дугмета миша за леворуке са „left“, за "
 "десноруке са „right“, са „mouse“ да прати подешавања миша."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:60
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:279
-msgid "Acceleration profile"
-msgstr "Профил убрзања"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:74
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:394
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:457
+msgid "Pointer acceleration profile"
+msgstr "Профил убрзања показивача"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:61
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:75
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:395
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:458
 msgid ""
-"Acceleration profile used for connected touchpads. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a touchpad doesn’t support the configured profile, “default” "
-"will be used."
+"Acceleration profile used for the connected devices of this type's pointers. "
+"The pointer acceleration profile can be set to either: - default (“default”) "
+"which uses the default acceleration profile for each device. - flat "
+"(“flat”), which accelerates by a device specific constant factor derived "
+"from the configured pointer speed. - adaptive (“adaptive”) which adapts the "
+"acceleration depending on the mouse movement. - custom (\"custom\") which "
+"accelerates by a provided acceleration curve defined with `pointer-step` and "
+"`pointer-speeds` in `custom-accel-config`. If a device doesn’t support the "
+"configured profile, “default” will be used."
 msgstr ""
-"Профил убрзања који се користи за повезане додирне табле. Профил убрзања "
-"може бити постављен на основни („default“) који користи основни профил "
-"убрзања за сваки уређај, обичан („flat“), који убрзава нарочитим константним "
-"чиниоцем уређаја који произилази из подешене брзине показивача, или "
-"прилагодљиви („adaptive“) који прилагођава убрзање у зависности од покрета "
-"миша. Ако додирна табла не подржава подешени профил, користиће се „default“."
+"Профил убрзања који се користи за показиваче повезаних уређаја ове врсте. "
+"Профил убрзања показивача може бити подешен на: основни („default“), који "
+"користи основни профил убрзања за сваки уређај; обичан („flat“), који "
+"убрзава нарочитим константним чиниоцем уређаја који произилази из подешене "
+"брзине показивача; прилагодљиви („adaptive“), који прилагођава убрзање у "
+"зависности од покрета миша; или прилагођени („custom“), који убрзава према "
+"кривој убрзања одређеној параметрима „pointer-step“ и „pointer-speeds“ у "
+"„custom-accel-config“-у. Ако уређај не подржава подешени профил, користиће "
+"се „default“."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:65
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:120
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:419
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:482
+msgid "Custom acceleration configuration"
+msgstr "Прилагођена подешавања убрзања"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:100
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:420
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:483
+msgid ""
+"A dictionary storing custom device acceleration settings. Currently, valid "
+"entries are as follows: - `pointer-step` (d): The increment of an \"x axis\" "
+"of the pointer acceleration curve, the \"input\" pointer speed, in device "
+"units per millisecond. - `pointer-speeds` (ad): Every increment (N) of "
+"`pointer-step`, the Nth value is selected from this array as that point on "
+"the \"y axis\" of the pointer acceleration curve, the \"output\" pointer "
+"speed in device units per ms. Where input pointer speed doesn't lie on any "
+"single point in `pointer-step` and `pointer-speeds`, a linear interpolation "
+"of the two closest points will be calculated. Additional details can be "
+"found in libinput documentation (\"The custom acceleration profile\"). More "
+"entries may be added later."
+msgstr ""
+"Речник који чува прилагођена подешавања убрзања уређаја. Тренутно су важећи "
+"следећи уноси: - „pointer-step“ (d): корак „x осе“ криве убрзања показивача, "
+"„улазна“ брзина показивача, у јединицама уређаја по милисекунди. - „pointer-"
+"speeds“ (ad): за сваки корак (N) параметра „pointer-step“, N-та вредност се "
+"бира из овог низа као тачка на „y оси“ криве убрзања показивача, „излазна“ "
+"брзина показивача у јединицама уређаја по милисекунди. Тамо где улазна "
+"брзина показивача не одговара тачно ниједној тачки у „pointer-step“ и "
+"„pointer-speeds“, израчунаће се линеарна интерполација две најближе тачке. "
+"Додатне детаље можете пронаћи у документацији libinput-а („The custom "
+"acceleration profile“). Више уноса може бити накнадно додато."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:124
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:179
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:451
 msgid "Pointer speed"
 msgstr "Брзина показивача"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:66
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:125
 msgid ""
 "Pointer speed for the touchpad. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
 msgstr ""
-"Брзина показивача за додирну таблу. Прихватљиве вредности су у опсегу "
-"[-1..1] (од „unaccelerated“ — без убрзања, до „fast“ — брзо). Вредност 0 је "
-"системска основна."
+"Брзина показивача за додирну таблу. Прихваћене вредности су у опсегу [-1..1] "
+"(од „unaccelerated“ — без убрзања, до „fast“ — брзо). Вредност 0 је "
+"системски подразумевана."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:71
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:126
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:130
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
 msgid "Natural scrolling"
-msgstr "Природно премицање"
+msgstr "Природно помицање"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:72
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:131
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
-"Изаберите ово да укључите природно (повратно) премицање за додирне табле."
+"Изаберите ово да укључите природно (повратно) помицање за додирне табле."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:76
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:135
 msgid "Click method"
 msgstr "Начин кликтања"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:77
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
 msgid ""
 "How to generate software-emulated buttons, either disabled (“none”), through "
 "specific areas (“areas”), number of fingers (“fingers”) or left as hardware "
 "default (“default”)."
 msgstr ""
-"Начин прављења програмски емулираних дугмади, или је искључено ('none'), "
-"кроз посебне опсеге ('areas'), по броју прстију ('fingers')  или лево као "
-"хардверска подразумевана вредност ('default')."
+"Начин стварања програмски емулираних дугмади, било да је онемогућено "
+"(„none“), путем посебних области („areas“), броја прстију („fingers“) или "
+"остављено као хардверски подразумевано („default“)."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:81
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:136
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:266
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:140
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:240
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:444
 msgid "Emulate middle click"
 msgstr "Опонашај средњи клик"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:82
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:137
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:241
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:445
 msgid ""
 "Set this to TRUE to enable middle click during simultaneous left and right "
 "click."
@@ -2065,109 +2163,113 @@ msgstr ""
 "Подесите ово на ТАЧНО да бисте омогућили опонашање средњег клика приликом "
 "усклађеног притиска на леви и десни клик."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:88
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
 msgid "Keyboard repeat"
 msgstr "Понављање тастатуре"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:89
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:148
 msgid "Set this to TRUE to enable keyboard repeat."
 msgstr "Изаберите ово да укључите понављање тастатуре."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:93
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:152
 msgid "Key Repeat Interval"
-msgstr "Размак понављања тастера"
+msgstr "Интервал понављања тастера"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:94
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
 msgid "Delay between repeats in milliseconds."
 msgstr "Застој између понављања у милисекундама."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:98
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:157
 msgid "Initial Key Repeat Delay"
 msgstr "Почетни застој понављања тастера"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:99
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Почетни застој понављања тастера у милисекундама."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:103
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:162
 msgid "Remember NumLock state"
 msgstr "Запамти стање тастера NumLock"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:104
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
 msgstr ""
 "Када је подешено на тачно, Гном ће запамтити стање ЛЕД лампице тастера "
-"NumLock, између сесија."
+"NumLock између сесија."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:108
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:167
 msgid "NumLock state"
 msgstr "Стање NumLock тастера"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:109
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
 msgid "The remembered state of the NumLock LED."
 msgstr "Запамћено стање ЛЕД лампице тастера NumLock."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:115
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
 msgid "Mouse button orientation"
 msgstr "Усмерење дугмета миша"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:116
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:175
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "Замена левог и десног дугмета миша за леворуке."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:121
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
 msgid ""
 "Pointer speed for mice. Accepted values are in the [-1..1] range (from "
 "“unaccelerated” to “fast”). A value of 0 is the system default."
 msgstr ""
-"Брзина показивача за миша. Прихватљиве вредности су у опсегу [-1..1] (од "
+"Брзина показивача за мишеве. Прихватљиве вредности су у опсегу [-1..1] (од "
 "„unaccelerated“ — без убрзања, до „fast“ — брзо). Вредност 0 је системска "
-"основна."
+"подразумевана."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:127
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
 msgid "Set this to TRUE to enable natural (reverse) scrolling for mice."
-msgstr "Изаберите ово да укључите природно (повратно) премицање за мишеве."
+msgstr "Изаберите ово да укључите природно (повратно) помицање за мишеве."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:132
-msgid ""
-"Acceleration profile used for connected mice. The acceleration profile can "
-"be set to either default (“default”) which uses the default acceleration "
-"profile for each device, flat (“flat”), which accelerates by a device "
-"specific constant factor derived from the configured pointer speed, or "
-"adaptive (“adaptive”) which adapts the acceleration depending on the mouse "
-"movement. If a mouse doesn’t support the configured profile, “default” will "
-"be used."
-msgstr ""
-"Профил убрзања који се користи за повезаног миша. Профил убрзања може бити "
-"подешен на основни („default“) који користи основни профил убрзања за сваки "
-"уређај, обичан („flat“), који убрзава нарочитим константним чиниоцем уређаја "
-"који произилази из подешене брзине показивача, или прилагодљиви („adaptive“) "
-"који прилагођава убрзање у зависности од покрета миша. Ако миш не подржава "
-"подешени профил, користиће се „default“."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:141
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
 msgid "Double click time"
-msgstr "Време дуплог клика"
+msgstr "Време двоструког притиска"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:142
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:246
 msgid "Length of a double click in milliseconds."
 msgstr "Трајање дуплог клика у милисекундама."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:146
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:250
 msgid "Drag threshold"
 msgstr "Праг превлачења"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:147
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:251
 msgid "Distance before a drag is started."
 msgstr "Растојање пре почетка превлачења."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:153
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:385
+msgid "Mouse wheel emulation button. 0 to disable the feature."
+msgstr "Дугме опонашања точкића миша. 0 искључује функцију."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:260
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:389
+msgid "Mouse wheel emulation button lock"
+msgstr "Закључавање дугмета опонашања точкића миша"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:261
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:390
+msgid ""
+"Set this to TRUE to enable button locking for the wheel emulation button. If "
+"enabled, the first click of the button enables scrolling, the second click "
+"disables scrolling again."
+msgstr ""
+"Поставите ово на „тачно“ да омогућите закључавање дугмета за дугме опонашања "
+"точкића. Ако је омогућено, први клик на дугме омогућава помицање, други клик "
+"онемогућава поновно помицање."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:267
 msgid "Drawing tablet mapping"
 msgstr "Мапирање исцртавања таблице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:154
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:268
 msgid ""
 "EDID information of the output the tablet is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2176,19 +2278,19 @@ msgstr ""
 "ЕДИД подаци монитора на који је мапирана таблица. Мора бити у запису "
 "[vendor, product, serial]. [\"\",\"\",\"\"] ослања се на аутоматско мапирање."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:158
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:272
 msgid "Tablet mapping"
 msgstr "Мапирање таблице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:159
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:273
 msgid "How input affects the pointer on the screen"
 msgstr "Како улаз делује на показивач на екрану"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:163
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:277
 msgid "Tablet area"
 msgstr "Област таблице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:164
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:278
 msgid ""
 "Dead area padding around the active area, in percentages. Respectively "
 "applied to left,right,top and bottom sides."
@@ -2196,45 +2298,45 @@ msgstr ""
 "Попуна мртве области око активне области, у процентима. Редом се примењује "
 "на леву, десну, горњу и доњу страну."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:168
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:282
 msgid "Tablet aspect ratio"
-msgstr "Однос сразмере таблице"
+msgstr "Однос размере таблице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:169
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:283
 msgid ""
 "Enable this to restrict the tablet area to match the aspect ratio of the "
 "output."
 msgstr ""
-"Укључите ово да ограничите област таблице како би одговарала односу сразмере "
+"Укључите ово да ограничите област таблице како би одговарала односу размере "
 "излаза."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:173
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:287
 msgid "Tablet left-handed mode"
 msgstr "Режим таблице за леворуке"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:174
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:288
 msgid ""
 "Enable this to allow physically rotating the tablet for left-handed setups"
 msgstr ""
-"Укључите ово да омогућите стварно окретање таблице зарад подешавања за "
+"Укључите ово да омогућите стварно заокретање таблице зарад подешавања за "
 "леворуке"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:180
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:294
 msgid "Stylus pressure curve"
 msgstr "Крива притиска оловке"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:181
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:295
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the stylus."
 msgstr ""
 "Подесите ово на x1, y1 и x2, y2 криве притиска који се примењује на оловку."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:185
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:299
 msgid "Stylus pressure range"
 msgstr "Опсег притиска оловке"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:186
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:196
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:300
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:310
 msgid ""
 "Set this to the percentage of the physical pressure range that should map to "
 "the logical range."
@@ -2242,95 +2344,120 @@ msgstr ""
 "Поставите на проценат опсега физичког притиска који треба да се повеже са "
 "логичким опсегом."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:190
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:304
 msgid "Eraser pressure curve"
 msgstr "Крива притиска гумице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:191
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:305
 msgid ""
 "Set this to x1, y1 and x2, y2 of the pressure curve applied to the eraser."
 msgstr ""
-"Подесите ово на x1, y1 и x2, y2 криве притиска који се примењује на брисач."
+"Подесите ово на x1, y1 и x2, y2 криве притиска која се примењује на брисач."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:195
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:309
 msgid "Eraser pressure range"
 msgstr "Опсег притиска гумице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:200
-msgid "Button action"
-msgstr "Радња дугмета"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:314
+msgid "Eraser button mode"
+msgstr "Режим дугмета гумице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:201
-msgid "Stylus button action, this button is located along the pen handle."
-msgstr "Радња дугмета оловке, ово дугме се налази на ручици пенкале."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:315
+msgid "Set this to change the behavior of the eraser button."
+msgstr "Подесите ово да бисте променили понашање дугмета брисача."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:205
-msgid "Secondary button action"
-msgstr "Радња другог дугмета"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:319
+msgid "Eraser button action"
+msgstr "Радња дугмета гумице"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:206
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:320
 msgid ""
-"Secondary stylus button action, this button is located along the pen handle "
-"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
-"Inking Pen only have one button, this setting is ineffective on those."
+"Set this to the button action triggered if the eraser button is in 'button' "
+"mode."
 msgstr ""
-"Радња другог дугмета оловке, ово дугме се налази дуж ручице пенкале на неким "
-"оловкама као што је Грип Пен. Остале оловке попут Ербраш Пен или Инкин Пен "
-"имају само једно дугме, ово подешавање не делује на њих."
+"Подесите ово на радњу дугмета која се покреће ако је дугме брисача у режиму "
+"„button“."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:210
-msgid "Tertiary button action"
-msgstr "Радња трећег дугмета"
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:324
+msgid "Key combination for the eraser button if in 'button' mode"
+msgstr "Комбинација тастера за дугме брисача ако је у режиму „button“"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:211
-msgid ""
-"Tertiary stylus button action, this button is located along the pen handle "
-"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
-"buttons, this setting is ineffective on those."
-msgstr ""
-"Радња трећег дугмета оловке, ово дугме се налази дуж ручице пенкале на неким "
-"оловкама као што је 3Д Пен. Остале оловке попут Грип Пен имају само два "
-"дугмета, ово подешавање не делује на њих."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:215
-msgid "Key combination for the primary button"
-msgstr "Комбинација тастера за главно дугме"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:216
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:221
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:226
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:238
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:325
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:345
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:350
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:355
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:367
 msgid ""
 "The keyboard shortcut generated when the button is pressed for custom "
 "actions."
 msgstr ""
 "Пречица тастатуре која се ствара када се притисне дугме за произвољне радње."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:220
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:329
+msgid "Button action"
+msgstr "Радња дугмета"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:330
+msgid "Stylus button action, this button is located along the pen handle."
+msgstr "Радња дугмета оловке, ово дугме се налази дуж ручице оловке."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:334
+msgid "Secondary button action"
+msgstr "Радња другог дугмета"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:335
+msgid ""
+"Secondary stylus button action, this button is located along the pen handle "
+"on some styli like the Grip Pen. Other styli like the Airbrush Pen or the "
+"Inking Pen only have one button, this setting is ineffective on those."
+msgstr ""
+"Радња другог дугмета оловке, ово дугме се налази дуж ручице оловке на неким "
+"оловкама као што је „Grip Pen“. Остале оловке попут „Airbrush Pen“ или "
+"„Inking Pen“ имају само једно дугме, ово подешавање не делује на њих."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:339
+msgid "Tertiary button action"
+msgstr "Радња трећег дугмета"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:340
+msgid ""
+"Tertiary stylus button action, this button is located along the pen handle "
+"on some styli like the 3D Pen. Other styli like the Grip Pen only have two "
+"buttons, this setting is ineffective on those."
+msgstr ""
+"Радња трећег дугмета оловке, ово дугме се налази дуж ручице оловке на неким "
+"оловкама као што је „3D Pen“. Остале оловке попут „Grip Pen“ имају само два "
+"дугмета, ово подешавање не делује на њих."
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:344
+msgid "Key combination for the primary button"
+msgstr "Комбинација тастера за главно дугме"
+
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:349
 msgid "Key combination for the secondary button"
 msgstr "Комбинација тастера за друго дугме"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:225
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:354
 msgid "Key combination for the tertiary button"
 msgstr "Комбинација тастера за треће дугме"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:232
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:361
 msgid "Pad button action type"
-msgstr "Врста радње дугмета додирне табле"
+msgstr "Врста радње дугмета табле"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:233
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:362
 msgid "The type of action triggered by the button being pressed."
 msgstr "Врста радње која се окида притиском на дугме."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:237
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:366
 msgid "Key combination for the custom action"
 msgstr "Комбинација тастера за произвољну радњу"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:244
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:373
 msgid "Touchscreen output mapping"
 msgstr "Мапирање излаза додирног екрана"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:245
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:374
 msgid ""
 "EDID information of the output the touchscreen is mapped to. Must be in the "
 "format [vendor, product, serial]. [\"\",\"\",\"\"] relies on automatic "
@@ -2339,41 +2466,11 @@ msgstr ""
 "ЕДИД подаци монитора на који је мапиран додирни екран. Мора бити у запису "
 "[vendor, product, serial]. [\"\",\"\",\"\"] ослања се на аутоматско мапирање."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:252
-msgid "Mouse wheel emulation button. 0 to disable the feature."
-msgstr "Дугме опонашања точкића миша. 0 искључује функцију."
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:378
+msgid "Whether the tablet’s orientation is locked, or rotated automatically."
+msgstr "Да ли је оријентација таблета закључана, или се аутоматски заокреће."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:256
-msgid "Mouse wheel emulation button lock"
-msgstr "Закључавање дугмета опонашања точкића миша"
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:257
-msgid ""
-"Set this to TRUE to enable button locking for the wheel emulation button. If "
-"enabled, the first click of the button enables scrolling, the second click "
-"disables scrolling again."
-msgstr ""
-"Поставите ово на ИЗАБРАНО да омогућите закључавање дугмета за дугме "
-"опонашања точкића. Ако је омогућено, први клик на дугме омогућава премицање, "
-"други клик онемогућава поновно премицање."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:262
-msgid ""
-"Acceleration profile used for the trackball. The acceleration profile can be "
-"set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the trackball doesn’t "
-"support the configured profile, “default” will be used."
-msgstr ""
-"Профил убрзања који се користи за пратилицу. Профил убрзања може бити "
-"подешен на основни („default“) који користи основни профил убрзања, обичан "
-"(„flat“), који убрзава нарочитим константним чиниоцем уређаја који "
-"произилази из подешене брзине, или прилагодљиви („adaptive“) који "
-"прилагођава убрзање у зависности од покрета. Ако пратилица не подржава "
-"подешени профил, користиће се „default“."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:274
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:452
 msgid ""
 "Pointer speed for pointing sticks. Accepted values are in the [-1..1] range "
 "(from “unaccelerated” to “fast”). A value of 0 is the system default."
@@ -2382,37 +2479,21 @@ msgstr ""
 "(од „unaccelerated“ — без убрзања, до „fast“ — брзо). Вредност 0 је "
 "системска основна."
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:280
-msgid ""
-"Acceleration profile used for the pointing stick. The acceleration profile "
-"can be set to either default (“default”) which uses the default acceleration "
-"profile, flat (“flat”), which accelerates by a device specific constant "
-"factor derived from the configured speed, or adaptive (“adaptive”) which "
-"adapts the acceleration depending on the movement. If the pointing stick "
-"doesn’t support the configured profile, “default” will be used."
-msgstr ""
-"Профил убрзања који се користи за пратилицу. Профил убрзања може бити "
-"постављен на основни („default“) који користи основни профил убрзања, обичан "
-"(„flat“), који убрзава нарочитим константним чиниоцем уређаја који "
-"произилази из подешене брзине, или прилагодљиви („adaptive“) који "
-"прилагођава убрзање у зависности од покрета. Ако пратилица не подржава "
-"подешени профил, користиће се „default“."
-
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:284
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:507
 msgid "Scrolling method"
-msgstr "Начин премицања"
+msgstr "Начин помицања"
 
-#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:285
+#: schemas/org.gnome.desktop.peripherals.gschema.xml.in:508
 msgid ""
 "Scrolling method used for pointing sticks. The scrolling method can be set "
 "to either default (“default”) which uses the default method, none (“none”), "
 "which disables scrolling, or middle-button (“on-button-down”) which enables "
 "scrolling whilst the middle button is held down."
 msgstr ""
-"Начин премицања који се користи за пратилице. Начин премицања може бити "
-"постављен на основни („default“) који користи основни начин, на ништа "
-"(„none“), који искључује премицање, или на средње дугме („on-button-down“), "
-"који укључује премицање док се средње дугме држи притиснутим."
+"Начин помицања који се користи за показивачке штапиће. Начин помицања може "
+"бити постављен на основни („default“) који користи основни начин, на ништа "
+"(„none“), који искључује помицање, или на средње дугме („on-button-down“), "
+"који укључује помицање док се средње дугме држи притиснутим."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:6
 msgid "Controls visibility of personal information"
@@ -2423,8 +2504,8 @@ msgid ""
 "If set to true, the system will make an effort to not divulge the user’s "
 "identity on screen or on the network."
 msgstr ""
-"Ако је изабрано, систем ће уложити напор да не обзнани идентитет корисника "
-"на екрану или на мрежи."
+"Ако је постављено на „тачно“, систем ће уложити напор да не обзнани "
+"идентитет корисника на екрану или на мрежи."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:12
 msgid "Show full name in the user menu"
@@ -2436,27 +2517,27 @@ msgstr "Да ли ће пуна имена корисника бити прик�
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:17
 msgid "Whether to remove old files from the trash automatically"
-msgstr "Да ли ће сам да уклања старе датотеке из смећа"
+msgstr "Самостално уклањај старе датотеке из смећа"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:18
 msgid ""
 "If TRUE, automatically remove files from the trash when they are older than "
 "“old-files-age” days."
 msgstr ""
-"Ако је изабрано, сам ће уклањати датотеке из смећа када су старије од „доба-"
-"старих-датотека“."
+"Ако је ТАЧНО, аутоматски ће уклањати датотеке из смећа када су старије од "
+"„old-files-age“."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:23
 msgid "Whether to remove old temporary files automatically"
-msgstr "Да ће сам да уклања старе привремене датотеке"
+msgstr "Самостално уклањај старе привремене датотеке"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:24
 msgid ""
 "If TRUE, automatically remove temporary files when they are older than “old-"
 "files-age” days."
 msgstr ""
-"Ако је изабрано, сам ће уклањати привремене датотеке када су старије од "
-"„доба-старих-датотека“."
+"Ако је ТАЧНО, аутоматски ће уклањати привремене датотеке када су старије од "
+"„old-files-age“."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:29
 msgid "Number of days to keep trash and temporary files"
@@ -2472,7 +2553,7 @@ msgstr "Да ли да памти недавно коришћене датоте
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:36
 msgid "If FALSE, applications will not remember recently used files."
-msgstr "Ако није изабрано, програми неће памтити недавно коришћене датотеке."
+msgstr "Ако је НЕТАЧНО, програми неће памтити недавно коришћене датотеке."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:41
 msgid "Number of days to remember recently used files for"
@@ -2485,7 +2566,7 @@ msgid ""
 "indefinitely."
 msgstr ""
 "Недавно коришћене датотеке ће бити запамћене оволико дана. Ако је постављено "
-"на 0, недавне датотеке неће бити памћене; ако је постављено на -1, биће "
+"на 0, недавне датотеке неће бити памћене, ако је постављено на -1, биће "
 "задржане бесконачно."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:48
@@ -2494,7 +2575,7 @@ msgstr "Да ли да памти коришћење програма"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:49
 msgid "If FALSE, application usage will not be monitored and recorded."
-msgstr "Ако није изабрано, коришћење програма неће бити памћено и бележено."
+msgstr "Ако је НЕТАЧНО, коришћење програма неће бити надгледано и бележено."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:54
 msgid "Send statistics when applications are removed or installed"
@@ -2505,16 +2586,16 @@ msgid ""
 "If FALSE, no anonymous installation or removal information will be sent to "
 "the vendor."
 msgstr ""
-"Ако није изабрано, никакви анонимни подаци о инсталацији или уклањању неће "
-"бити послати продавцу."
+"Ако је НЕТАЧНО, никакви анонимни подаци о инсталацији или уклањању неће бити "
+"послати издавачу."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:59
 msgid "Send reports of technical problems to the vendor"
-msgstr "Шаље извештаје продавцу о техничким проблемима"
+msgstr "Шаље извештаје издавачу о техничким проблемима"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:60
 msgid "If TRUE, anonymized reports will be sent automatically to the vendor."
-msgstr "Ако је изабрано, безимени извештаји биће самостално послати продавцу."
+msgstr "Ако је ТАЧНО, анонимни извештаји биће самостално послати издавачу."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:64
 msgid "Don’t allow applications to access the microphone"
@@ -2522,7 +2603,7 @@ msgstr "Не дозвољавај програмима да приступе м�
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:65
 msgid "If TRUE, applications should not use the microphone."
-msgstr "Ако је тачно, програми не би требали да користе микрофон."
+msgstr "Ако је ТАЧНО, програми не би требало да користе микрофон."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:69
 msgid "Don’t allow applications to access the camera"
@@ -2530,7 +2611,7 @@ msgstr "Не дозвољавај програмима да приступе к�
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:70
 msgid "If TRUE, applications should not use the camera."
-msgstr "Ако је тачно, програми не би требали да користе камеру."
+msgstr "Ако је ТАЧНО, програми не би требало да користе фото-апарат."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:74
 msgid "Don’t allow applications to output sound"
@@ -2538,7 +2619,7 @@ msgstr "Не дозвољавај програмима да пуштају зв�
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:75
 msgid "If TRUE, applications should not make sound."
-msgstr "Ако је тачно, програми не би требали да пуштају звук."
+msgstr "Ако је ТАЧНО, програми не би требало да пуштају звук."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:79
 msgid "Whether to protect USB devices"
@@ -2549,13 +2630,13 @@ msgid ""
 "If the USBGuard service is present and this setting is enabled, USB devices "
 "will be protected as configured in the usb-protection-level setting."
 msgstr ""
-"Ако је USBGuard (УСБ чувар) услуга доступна и ако је ово подешавање "
-"омогућено, УСБ уређаји биће заштићени онако како је то подешено у кључу usb-"
-"protection-level."
+"Ако је услуга USBGuard присутна и ако је ово подешавање омогућено, УСБ "
+"уређаји биће заштићени онако како је то подешено у кључу usb-protection-"
+"level."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:87
 msgid "When USB devices should be rejected"
-msgstr "Да ли треба одбити УСБ уређаје"
+msgstr "Када треба одбити УСБ уређаје"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:88
 msgid ""
@@ -2563,13 +2644,13 @@ msgid ""
 "will be rejected; if set to “always”, all new USB devices will always be "
 "rejected."
 msgstr ""
-"Ако је подешено на \"lockscreen\" (екран закључавања), нови УСБ уређаји биће "
-"одбијени само када је екран закључан. Ако је подешено на \"always\" (увек), "
+"Ако је подешено на „lockscreen“ (екран закључавања), нови УСБ уређаји биће "
+"одбијени само када је екран закључан; ако је подешено на „always“ (увек), "
 "сви нови УСБ уређаји ће увек бити одбијени."
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:95
 msgid "Whether the privacy screen is enabled"
-msgstr "Да ли је приватност екрана укључена"
+msgstr "Да ли је заштита приватности екрана омогућена"
 
 #: schemas/org.gnome.desktop.privacy.gschema.xml.in:96
 msgid ""
@@ -2577,142 +2658,145 @@ msgid ""
 "enabled, the panels supporting this technology will be obscured from lateral "
 "view."
 msgstr ""
-"Ако хардвер у питању има подршку приватности екрана и ова поставка је "
-"укључена, панели који подржавају ову технологију биће затамњени за бочно "
-"гледање."
+"Ако хардвер подржава заштиту приватности екрана и ова поставка је омогућена, "
+"панели који подржавају ову технологију биће затамњени за бочно гледање."
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:6
-msgid "Activate when idle"
-msgstr "Покреће када мирује"
+msgid "Enable restart/shutdown"
+msgstr "Омогући поновно покретање/искључивање"
 
 #: schemas/org.gnome.desktop.screensaver.gschema.xml.in:7
+msgid "Allow shutdown and restart actions from the lock screen."
+msgstr "Омогућава радње искључивања и поновног покретања из закључаног екрана."
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:13
+msgid "Activate when idle"
+msgstr "Активирај када мирује"
+
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:14
 msgid ""
 "Set this to TRUE to activate the screensaver when the session is idle. "
-"DEPRECATED: This key is deprecated and ignored. Set org.gnome.desktop."
-"session idle-delay to 0 if you do not want to activate the screensaver."
+"DEPRECATED: This key is deprecated and ignored. Set "
+"org.gnome.desktop.session idle-delay to 0 if you do not want to activate the "
+"screensaver."
 msgstr ""
-"Поставите ово на тачно да покренете чувара екрана када сесија мирује. "
-"ЗАСТАРЕЛО: Овај кључ је застарео и занемарен. Поставите „org.gnome.desktop."
-"session idle-delay“ на 0 ако не желите да покренете чувара екрана."
+"Поставите ово на „TRUE“ (тачно) да активирате чувара екрана када сесија "
+"мирује. ЗАСТАРЕЛО: Овај кључ је застарео и занемарен. Поставите "
+"„org.gnome.desktop.session idle-delay“ на 0 ако не желите да активирате "
+"чувара екрана."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:16
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:23
 msgid "Lock on activation"
-msgstr "Закључава при покретању"
+msgstr "Закључај при активирању"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:17
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:24
 msgid "Set this to TRUE to lock the screen when the screensaver goes active."
 msgstr ""
-"Поставите ову вредност на „Тачно“ да закључате екран када се покрене чувар "
-"екрана."
+"Поставите ово на „TRUE“ (тачно) да закључате екран када се чувар екрана "
+"активира."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:21
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:28
 msgid "Time before locking"
 msgstr "Време пре закључавања"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:22
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:29
 msgid ""
 "The number of seconds after screensaver activation before locking the screen."
-msgstr ""
-"Број секунди након покретања чувара екрана након којих се екран закључава."
+msgstr "Број секунди након активирања чувара екрана пре закључавања екрана."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:26
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:33
 msgid "Show full name in the lock screen"
-msgstr "Приказује пуно име у екрану за закључавање"
+msgstr "Приказује пуно име на екрану за закључавање"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:27
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:34
 msgid ""
 "Whether the user’s full name is shown in the lock screen or not. This only "
 "affects the screen shield, the name is always shown in the unlock dialog."
 msgstr ""
-"Да ли ће пуна имена корисника бити приказана у екрану за закључавање или не. "
-"Ово утиче само на штит екрана, име је увек приказано у прозорчету за "
-"откључавање."
+"Да ли се пуно име корисника приказује на екрану за закључавање или не. Ово "
+"утиче само на штит екрана, име се увек приказује у прозорчету за откључавање."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:31
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:38
 msgid "Allow embedding a keyboard into the window"
 msgstr "Омогућава уграђивање тастатуре у прозор"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:32
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:39
 msgid ""
 "Set this to TRUE to allow embedding a keyboard into the window when trying "
 "to unlock. The “keyboard_command” key must be set with the appropriate "
 "command. DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Поставите ово на тачно да омогућите уграђивање тастатуре у прозор када "
-"будете покушавали да откључате. Кључ „keyboard_command“ (наредба тастатуре) "
-"мора бити подешен одговарајућом наредбом. ЗАСТАРЕЛО: Овај кључ је застарео и "
-"занемарен."
+"Поставите ово на „TRUE“ (тачно) да омогућите уграђивање тастатуре у прозор "
+"приликом покушаја откључавања. Кључ „keyboard_command“ мора бити подешен "
+"одговарајућом наредбом. ЗАСТАРЕЛО: Овај кључ је застарео и занемарен."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:40
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:47
 msgid "Embedded keyboard command"
 msgstr "Наредба уграђене тастатуре"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:41
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:48
 msgid ""
 "The command that will be run, if the “embedded_keyboard_enabled” key is set "
 "to TRUE, to embed a keyboard widget into the window. This command should "
 "implement an XEMBED plug interface and output a window XID on the standard "
 "output. DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Наредба која ће бити покренута, уколико је кључ „embedded_keyboard_enabled“ "
-"(уграђена тастатура је укључена) подешен на „Тачно“, да угради тастатуру у "
-"прозор. Ова наредба би требала да примени „XEMBED“ прикључну спрегу и да "
-"пошаље излаз ИксИБ прозора на стандардни излаз. ЗАСТАРЕЛО: Овај кључ је "
-"застарео и занемарен."
+"Наредба која ће бити покренута, ако је кључ „embedded_keyboard_enabled“ "
+"постављен на „TRUE“ (тачно), ради уграђивања елемента тастатуре у прозор. "
+"Ова наредба треба да примени „XEMBED“ прикључну спрегу и да испише XID "
+"прозора на стандардни излаз. ЗАСТАРЕЛО: Овај кључ је застарео и занемарен."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:49
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:56
 msgid "Allow logout"
 msgstr "Дозвољава одјављивање"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:50
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:57
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to allow logging "
 "out after a delay. The delay is specified in the “logout_delay” key. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Поставите ову вредност на „Тачно“ да у прозорчету за откључавање понудите "
-"могућност одјављивања након одређеног времена. Временски период се задаје "
-"помоћу кључа „logout_delay“ (одлагање одјављивања). ЗАСТАРЕЛО: Овај кључ је "
-"застарео и занемарен."
+"Поставите ово на „TRUE“ (тачно) да бисте у прозорчету за откључавање "
+"понудили опцију за одјављивање након одређеног времена. Време се одређује у "
+"кључу „logout_delay“. ЗАСТАРЕЛО: Овај кључ је застарео и занемарен."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:58
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:65
 msgid "Time before logout option"
-msgstr "Време пре омогућавања одјаве"
+msgstr "Време пре опције за одјављивање"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:59
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:66
 msgid ""
 "The number of seconds after the screensaver activation before a logout "
 "option will appear in the unlock dialog. This key has effect only if the "
 "“logout_enable” key is set to TRUE. DEPRECATED: This key is deprecated and "
 "ignored"
 msgstr ""
-"Број секунди пре него што ће се у прозорчету за откључавање појави могућност "
-"одјављивања након покретања чувара екрана. Овај кључ има дејство само ако је "
-"кључ „logout_enable“ (укључено одјављивање) постављен на „Тачно“. ЗАСТАРЕЛО: "
-"Овај кључ је застарео и занемарен"
+"Број секунди након активирања чувара екрана пре него што се опција за "
+"одјављивање појави у прозорчету за откључавање. Овај кључ има дејство само "
+"ако је кључ „logout_enable“ постављен на „TRUE“ (тачно). ЗАСТАРЕЛО: Овај "
+"кључ је застарео и занемарен."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:67
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:74
 msgid "Logout command"
-msgstr "Наредба одјављивања"
+msgstr "Наредба за одјављивање"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:68
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:75
 msgid ""
 "The command to invoke when the logout button is clicked. This command should "
 "simply log the user out without any interaction. This key has effect only if "
 "the “logout_enable” key is set to TRUE. DEPRECATED: This key is deprecated "
 "and ignored."
 msgstr ""
-"Наредба која се позива када корисник притисне дугме за одјављивање. Ова "
-"наредба би једноставно требала да одјави корисника без икаквог додатног "
-"дејства. Овај кључ има дејство једино ако је кључ „logout_enable“ (укључено "
-"одјављивање) постављен на вредност „Тачно“. ЗАСТАРЕЛО: Овај кључ је застарео "
-"и занемарен."
+"Наредба која се позива када се притисне дугме за одјављивање. Ова наредба би "
+"требало једноставно да одјави корисника без икаквог међудејства. Овај кључ "
+"има дејство само ако је кључ „logout_enable“ постављен на „TRUE“ (тачно). "
+"ЗАСТАРЕЛО: Овај кључ је застарео и занемарен."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:76
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:83
 msgid "Allow user switching"
-msgstr "Дозвољава промену корисника"
+msgstr "Дозволи промену корисника"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:77
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:84
 msgid ""
 "Set this to TRUE to offer an option in the unlock dialog to switch to a "
 "different user account."
@@ -2720,17 +2804,63 @@ msgstr ""
 "Поставите ову вредност на „Тачно“ да бисте у прозорчету за откључавање "
 "понудили могућност преласка на други кориснички налог."
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:81
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:88
 msgid "Allow the session status message to be displayed"
-msgstr "Омогућава приказивање порука о стању сесије"
+msgstr "Дозволи приказивање поруке о стању сесије"
 
-#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:82
+#: schemas/org.gnome.desktop.screensaver.gschema.xml.in:89
 msgid ""
 "Allow the session status message to be displayed when the screen is locked. "
 "DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Дозвољава приказ порука о стању сесије када је екран закључан. ЗАСТАРЕЛО: "
+"Дозволи приказивање поруке о стању сесије када је екран закључан. ЗАСТАРЕЛО: "
 "Овај кључ је застарео и занемарен."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:9
+msgid "Enable screen time history"
+msgstr "Омогући историјат времена за екраном"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:10
+msgid ""
+"Enable basic screen time functionality, recording usage data for viewing "
+"history."
+msgstr ""
+"Омогућите основну функционалност времена за екраном, бележењем података о "
+"коришћењу ради прегледа историјата."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:17
+msgid "Enable daily screen time limit"
+msgstr "Омогући дневно ограничење коришћења екрана"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:18
+msgid ""
+"Enable imposing a screen time limit on the user, as set in “daily-limit-"
+"seconds”."
+msgstr ""
+"Омогућите наметање временског ограничења за екраном кориснику, као што је "
+"постављено у „daily-limit-seconds“."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:23
+msgid "Daily screen time limit"
+msgstr "Ограничење времена испред екрана у току дана"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:24
+msgid ""
+"The limit on the amount of daily screen time the user is allowed, in seconds."
+msgstr ""
+"Ограничење времена које корисник може да проведе испред екрана у секундама."
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:30
+msgid "Grayscale once limit is reached"
+msgstr "Црно-бели приказ када је достигнуто ограничење"
+
+#: schemas/org.gnome.desktop.screen-time-limits.gschema.xml.in:31
+msgid ""
+"Whether to make the screen grayscale once the user’s screen time limit is "
+"reached."
+msgstr ""
+"Да ли да се екран приказује у сивим тоновима након што се достигне "
+"корисниково ограничење времена за екраном."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:7
 msgid "Disable all external search providers"
@@ -2742,18 +2872,18 @@ msgid ""
 "they are independently disabled or enabled. External search providers are "
 "installed by applications in $XDG_DATA_DIR/gnome-shell/search-providers."
 msgstr ""
-"Изаберите ово да искључите све програме спољних достављача претраге, без "
-"обзира да ли су или нису појединачно искључени или укључени. Спољне "
-"достављаче претраге инсталирају програми у „$XDG_DATA_DIR/gnome-shell/search-"
-"providers“."
+"Поставите на „true“ (тачно) да онемогућите све спољне програме достављача "
+"претраге, без обзира на то да ли су појединачно онемогућени или омогућени. "
+"Спољне достављаче претраге инсталирају програми у „$XDG_DATA_DIR/gnome-shell/"
+"search-providers“."
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:18
 msgid ""
 "List of desktop file IDs for which the associated default-enabled search "
 "provider should be disabled"
 msgstr ""
-"Списак ИБ-ова датотека радне површи за које по основи укључени придружени "
-"достављач претраге треба да буде искључен"
+"Списак ИБ-ова датотека радне површи за које би требало онемогућити "
+"придружени подразумевано омогућени достављач претраге"
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:22
 msgid ""
@@ -2768,8 +2898,8 @@ msgid ""
 "List of desktop file IDs for which the associated default-disabled search "
 "provider should be enabled"
 msgstr ""
-"Списак ИБ-ова датотека радне површи за које по основи искључени придружени "
-"достављач претраге треба да буде укључен"
+"Списак ИБ-ова датотека радне површи за које би требало омогућити придружени "
+"подразумевано онемогућени достављач претраге"
 
 #: schemas/org.gnome.desktop.search-providers.gschema.xml.in:34
 msgid ""
@@ -2796,12 +2926,12 @@ msgstr ""
 
 #: schemas/org.gnome.desktop.session.gschema.xml.in:6
 msgid "Time before session is considered idle"
-msgstr "Време након кога сесија постаје неактивна"
+msgstr "Време након кога се сесија сматра неактивном"
 
 #: schemas/org.gnome.desktop.session.gschema.xml.in:7
 msgid ""
 "The number of seconds of inactivity before the session is considered idle."
-msgstr "Време неактивности у секундама након кога се сесија сматра неактивном."
+msgstr "Број секунди неактивности након којих се сесија сматра неактивном."
 
 #: schemas/org.gnome.desktop.session.gschema.xml.in:11
 msgid "Session type"
@@ -2811,13 +2941,25 @@ msgstr "Врста сесије"
 msgid "The name of the session to use. Known value is “gnome”."
 msgstr "Назив сесије за коришћење. Позната вредност је „gnome“."
 
+#: schemas/org.gnome.desktop.session.gschema.xml.in:17
+msgid "Session save/restore enabled"
+msgstr "Омогућено чување/враћање сесије"
+
+#: schemas/org.gnome.desktop.session.gschema.xml.in:18
+msgid ""
+"When true, running apps will be saved at log-out time and restored on the "
+"next login."
+msgstr ""
+"Ако је изабрано, покренути програми ће бити сачувани приликом одјављивања и "
+"враћени при следећој пријави."
+
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:6
 msgid "Sounds for events"
 msgstr "Звуци за догађаје"
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:7
 msgid "Whether to play sounds on user events."
-msgstr "Да ли да пушта звуке при корисниковим догађајима."
+msgstr "Да ли да се пуштају звуци при корисниковим догађајима."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:11
 msgid "Sound theme name"
@@ -2825,7 +2967,7 @@ msgstr "Назив звучне теме"
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:12
 msgid "The XDG sound theme to use for event sounds."
-msgstr "ИксДГ звучна тема која се користи за звуке догађаја."
+msgstr "XDG звучна тема која се користи за звуке догађаја."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:16
 msgid "Input feedback sounds"
@@ -2833,11 +2975,11 @@ msgstr "Звучно обавештење о уносу"
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:17
 msgid "Whether to play sounds on input events."
-msgstr "Да ли да пушта звуке за звуке догађаја."
+msgstr "Да ли да се пуштају звуци при догађајима уноса."
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:21
 msgid "Allow volume above 100%"
-msgstr "Допушта јачину звука преко 100%"
+msgstr "Дозволи јачину звука преко 100%"
 
 #: schemas/org.gnome.desktop.sound.gschema.xml.in:22
 msgid "Whether volume can be set above 100%, using software amplification."
@@ -2851,7 +2993,7 @@ msgid ""
 "cleaning."
 msgstr ""
 "Највећа старост сличица у остави, у данима. Поставите на -1 да онемогућите "
-"уклањање."
+"чишћење."
 
 #: schemas/org.gnome.desktop.thumbnail-cache.gschema.xml.in:10
 msgid ""
@@ -2859,103 +3001,105 @@ msgid ""
 "cleaning."
 msgstr ""
 "Највећа величина оставе сличица, у мегабајтима. Поставите на -1 да "
-"онемогућите уклањање."
+"онемогућите чишћење."
 
 #: schemas/org.gnome.desktop.thumbnailers.gschema.xml.in:6
 msgid "Disable all external thumbnailers"
-msgstr "Искључи све спољне сличичаре"
+msgstr "Онемогући све спољне сличичаре"
 
 #: schemas/org.gnome.desktop.thumbnailers.gschema.xml.in:7
 msgid ""
 "Set to true to disable all external thumbnailer programs, independent on "
 "whether they are independently disabled/enabled."
 msgstr ""
-"Поставите на тачно да искључите све спољне сличичаре, независно од тога да "
-"ли су они самостално искључени или укључени."
+"Поставите на тачно за онемогућавање свих спољних програма за сличице, без "
+"обзира на то да ли су они појединачно онемогућени или омогућени."
 
 #: schemas/org.gnome.desktop.thumbnailers.gschema.xml.in:15
 msgid ""
 "List of mime-types for which external thumbnailer programs will be disabled"
-msgstr "Списак миме врста за које ће спољни сличичари бити искључени"
+msgstr ""
+"Списак МИМЕ врста за које ће спољни програми за сличице бити онемогућени"
 
 #: schemas/org.gnome.desktop.thumbnailers.gschema.xml.in:19
 msgid ""
 "Thumbnails will not be created for files whose mime-type is contained in the "
 "list."
 msgstr ""
-"Сличице неће бити направљене за датотеке чије се миме-врсте налазе на списку."
+"Сличице неће бити направљене за датотеке чија је МИМЕ врста садржана на "
+"списку."
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:8
 msgid "Switch to workspace 1"
-msgstr "Пребацује се на радни простор 1"
+msgstr "Пребацивање на радни простор 1"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:12
 msgid "Switch to workspace 2"
-msgstr "Пребацује се на радни простор 2"
+msgstr "Пребацивање на радни простор 2"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:16
 msgid "Switch to workspace 3"
-msgstr "Пребацује се на радни простор 3"
+msgstr "Пребацивање на радни простор 3"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:20
 msgid "Switch to workspace 4"
-msgstr "Пребацује се на радни простор 4"
+msgstr "Пребацивање на радни простор 4"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:24
 msgid "Switch to workspace 5"
-msgstr "Пребацује се на радни простор 5"
+msgstr "Пребацивање на радни простор 5"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:28
 msgid "Switch to workspace 6"
-msgstr "Пребацује се на радни простор 6"
+msgstr "Пребацивање на радни простор 6"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:32
 msgid "Switch to workspace 7"
-msgstr "Пребацује се на радни простор 7"
+msgstr "Пребацивање на радни простор 7"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:36
 msgid "Switch to workspace 8"
-msgstr "Пребацује се на радни простор 8"
+msgstr "Пребацивање на радни простор 8"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:40
 msgid "Switch to workspace 9"
-msgstr "Пребацује се на радни простор 9"
+msgstr "Пребацивање на радни простор 9"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:44
 msgid "Switch to workspace 10"
-msgstr "Пребацује се на радни простор 10"
+msgstr "Пребацивање на радни простор 10"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:48
 msgid "Switch to workspace 11"
-msgstr "Пребацује се на радни простор 11"
+msgstr "Пребацивање на радни простор 11"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:52
 msgid "Switch to workspace 12"
-msgstr "Пребацује се на радни простор 12"
+msgstr "Пребацивање на радни простор 12"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:56
 msgid "Switch to workspace left"
-msgstr "Пребацује се на радни простор лево"
+msgstr "Пребацивање на радни простор лево"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:60
 msgid "Switch to workspace right"
-msgstr "Пребацује се на радни простор десно"
+msgstr "Пребацивање на радни простор десно"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:64
 msgid "Switch to workspace above"
-msgstr "Пребацује се на радни простор изнад"
+msgstr "Пребацивање на радни простор изнад"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:68
 msgid "Switch to workspace below"
-msgstr "Пребацује се на радни простор испод"
+msgstr "Пребацивање на радни простор испод"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:72
 msgid "Switch to last workspace"
-msgstr "Пребацује се на последњи радни простор"
+msgstr "Пребацивање на последњи радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:76
 msgid "Switch windows of an application"
-msgstr "Пребацује прозор програма"
+msgstr "Пребацивање прозора програма"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:80
 msgid "Reverse switch windows of an application"
@@ -2963,55 +3107,55 @@ msgstr "Обрће пребацивање прозора програма"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:84
 msgid "Switch applications"
-msgstr "Пребацује програме"
+msgstr "Пребацивање програма"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:88
 msgid "Reverse switch applications"
-msgstr "Обрће пребацивање програма"
+msgstr "Обрнуто пребацивање програма"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:92
 msgid "Switch windows"
-msgstr "Пребацује прозоре"
+msgstr "Пребацивање прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:96
 msgid "Reverse switch windows"
-msgstr "Обрће пребацивање прозора"
+msgstr "Обрнуто пребацивање прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:100
 msgid "Switch system controls"
-msgstr "Пребацује контроле система"
+msgstr "Пребацивање системских контрола"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:104
 msgid "Reverse switch system controls"
-msgstr "Обрће пребацивање контрола система"
+msgstr "Обрнуто пребацивање системских контрола"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:108
 msgid "Switch windows of an app directly"
-msgstr "Пребацује прозоре програма директно"
+msgstr "Директно пребацивање прозора програма"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:112
 msgid "Reverse switch windows of an app directly"
-msgstr "Обрће пребацивање прозора програма директно"
+msgstr "Обрнуто директно пребацивање прозора програма"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:116
 msgid "Switch windows directly"
-msgstr "Пребацује прозоре директно"
+msgstr "Директно пребацивање прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:120
 msgid "Reverse switch windows directly"
-msgstr "Обрће пребацивање прозора директно"
+msgstr "Обрнуто директно пребацивање прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:124
 msgid "Switch system controls directly"
-msgstr "Пребацује контроле система директно"
+msgstr "Директно пребацивање системских контрола"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:128
 msgid "Reverse switch system controls directly"
-msgstr "Обрће пребацивање контрола система директно"
+msgstr "Обрнуто директно пребацивање системских контрола"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:132
 msgid "Hide all normal windows"
-msgstr "Скрива све обичне прозоре"
+msgstr "Скривање свих обичних прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:136
 msgid "DEPRECATED: This key is deprecated and ignored."
@@ -3019,7 +3163,7 @@ msgstr "ЗАСТАРЕЛО: Овај кључ је застарео и зане�
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:140
 msgid "Show the run command prompt"
-msgstr "Приказује упит за покретање наредбе"
+msgstr "Приказивање упита за покретање наредбе"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:144
 msgid "Don’t use"
@@ -3027,95 +3171,95 @@ msgstr "Не користи"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:148
 msgid "Activate the window menu"
-msgstr "Активира изборник прозора"
+msgstr "Активирање изборника прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:152
 msgid "Toggle fullscreen mode"
-msgstr "Искључује/укључује приказ преко целог екрана"
+msgstr "Окини приказ преко целог екрана"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:156
 msgid "Toggle maximization state"
-msgstr "Искључује/укључује стање увећања"
+msgstr "Промена стања увећања"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:160
 msgid "Toggle window always appearing on top"
-msgstr "Искључује/укључује приказивање прозора увек на врху"
+msgstr "Увек на врху"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:164
 msgid "Maximize window"
-msgstr "Увећава прозор"
+msgstr "Увећај прозор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:168
 msgid "Restore window"
-msgstr "Враћа величину прозора"
+msgstr "Врати величину прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:172
 msgid "Minimize window"
-msgstr "Умањује прозор"
+msgstr "Умањи прозор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:176
 msgid "Close window"
-msgstr "Затвара прозор"
+msgstr "Затвори прозор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:180
 msgid "Move window"
-msgstr "Премешта прозор"
+msgstr "Премести прозор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:184
 msgid "Resize window"
-msgstr "Мења величину прозора"
+msgstr "Промени величину прозора"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:188
 msgid "Toggle window on all workspaces or one"
-msgstr "Приказује прозор на свим радним просторима или само на једном"
+msgstr "На свим радним просторима"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:192
 msgid "Move window to workspace 1"
-msgstr "Премешта прозор на радни простор број 1"
+msgstr "Премести на 1. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:196
 msgid "Move window to workspace 2"
-msgstr "Премешта прозор на радни простор број 2"
+msgstr "Премести на 2. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:200
 msgid "Move window to workspace 3"
-msgstr "Премешта прозор на радни простор број 3"
+msgstr "Премести на 3. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:204
 msgid "Move window to workspace 4"
-msgstr "Премешта прозор на радни простор број 4"
+msgstr "Премести на 4. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:208
 msgid "Move window to workspace 5"
-msgstr "Премешта прозор на радни простор број 5"
+msgstr "Премести на 5. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:212
 msgid "Move window to workspace 6"
-msgstr "Премешта прозор на радни простор број 6"
+msgstr "Премести на 6. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:216
 msgid "Move window to workspace 7"
-msgstr "Премешта прозор на радни простор број 7"
+msgstr "Премести на 7. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:220
 msgid "Move window to workspace 8"
-msgstr "Премешта прозор на радни простор број 8"
+msgstr "Премести на 8. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:224
 msgid "Move window to workspace 9"
-msgstr "Премешта прозор на радни простор број 9"
+msgstr "Премести на 9. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:228
 msgid "Move window to workspace 10"
-msgstr "Премешта прозор на радни простор број 10"
+msgstr "Премести на 10. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:232
 msgid "Move window to workspace 11"
-msgstr "Премешта прозор на радни простор број 11"
+msgstr "Премести на 11. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:236
 msgid "Move window to workspace 12"
-msgstr "Премешта прозор на радни простор број 12"
+msgstr "Премести на 12. радни простор"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:240
 msgid "Move window to last workspace"
@@ -3131,19 +3275,19 @@ msgstr "Премешта прозор један радни простор уд�
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:252
 msgid "Move window one workspace up"
-msgstr "Премешта прозор један радни простор на горе"
+msgstr "Премешта прозор један радни простор нагоре"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:256
 msgid "Move window one workspace down"
-msgstr "Премешта прозор један радни простор на доле"
+msgstr "Премешта прозор један радни простор надоле"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:260
 msgid "Move window to the next monitor on the left"
-msgstr "Премешта прозор на следећи монитор на лево"
+msgstr "Премешта прозор на следећи монитор налево"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:264
 msgid "Move window to the next monitor on the right"
-msgstr "Премешта прозор на следећи монитор на десно"
+msgstr "Премешта прозор на следећи монитор надесно"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:268
 msgid "Move window to the next monitor above"
@@ -3175,19 +3319,19 @@ msgstr "Увећава прозор водоравно"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:296
 msgid "Move window to top left corner"
-msgstr "Премешта прозор у горњи леви ћошак"
+msgstr "Премешта прозор у горњи леви угао"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:300
 msgid "Move window to top right corner"
-msgstr "Премешта прозор у горњи десни ћошак"
+msgstr "Премешта прозор у горњи десни угао"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:304
 msgid "Move window to bottom left corner"
-msgstr "Премешта прозор у доњи леви ћошак"
+msgstr "Премешта прозор у доњи леви угао"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:308
 msgid "Move window to bottom right corner"
-msgstr "Премешта прозор у доњи десни ћошак"
+msgstr "Премешта прозор у доњи десни угао"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:312
 msgid "Move window to top edge of screen"
@@ -3199,11 +3343,11 @@ msgstr "Премешта прозор на доњу ивицу екрана"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:320
 msgid "Move window to right side of screen"
-msgstr "Премешта прозор уз десну ивицу екрана"
+msgstr "Премешта прозор на десну ивицу екрана"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:324
 msgid "Move window to left side of screen"
-msgstr "Премешта прозор уз леву ивицу екрана"
+msgstr "Премешта прозор на леву ивицу екрана"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:328
 msgid "Move window to center of screen"
@@ -3211,7 +3355,7 @@ msgstr "Премешта прозор на средину екрана"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:332
 msgid "Switch input source"
-msgstr "Промена извора улаза"
+msgstr "Пребацивање извора улаза"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:333
 msgid "Binding to select the next input source"
@@ -3227,15 +3371,15 @@ msgstr "Пречица за избор претходног извора ула�
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:342
 msgid "Toggle window to be always on top"
-msgstr "Пребацује приказивање прозора да буде увек на врху"
+msgstr "Пребацује прозор да буде увек на врху"
 
 #: schemas/org.gnome.desktop.wm.keybindings.gschema.xml.in:343
 msgid "Set or unset window to appear always on top"
-msgstr "Подешава или расподешава приказивање прозора увек на врху"
+msgstr "Поставља или поништава приказивање прозора увек на врху"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:8
 msgid "Modifier to use for modified window click actions"
-msgstr "Измењивач који ће се користити за измењене радње клика прозора"
+msgstr "Измењивач за радње клика на прозор"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:9
 msgid ""
@@ -3245,15 +3389,15 @@ msgid ""
 "the “resize-with-right-button” key. Modifier is expressed as “<Alt>” or "
 "“<Super>” for example."
 msgstr ""
-"Клик на прозор за време држања овог тастера ће преместити прозор (леви "
-"клик), променити величину прозора (средњи клик), или приказати изборник "
-"прозора (десни клик). Дејства средњег и десног клика могу бити размењена "
-"употребом кључа „resize-with-right-button“ (промени величину десним "
-"дугметом). Измењивач је изражен као \"<Alt>\" или \"<Super>\" на пример."
+"Клик на прозор уз држање овог тастера измењивача ће преместити прозор (леви "
+"клик), променити величину прозора (средњи клик) или приказати изборник "
+"прозора (десни клик). Радње средњег и десног клика могу бити замењене кључем "
+"„resize-with-right-button“. Измењивач се наводи као „<Alt>“ или „<Super>“ на "
+"пример."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:19
 msgid "Whether to resize with the right button"
-msgstr "Да ли да промени величину десним тастером"
+msgstr "Да ли се величина мења десним тастером"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:20
 msgid ""
@@ -3261,14 +3405,13 @@ msgid ""
 "middle button while holding down the key given in “mouse-button-modifier”; "
 "set it to false to make it work the opposite way around."
 msgstr ""
-"Изаберите ово да промените величину прозора десним тастером и да прикажете "
-"изборник средњим тастером уз држање тастера задатог кључем "
-"„mouse_button_modifier“ (измењивач тастера миша); поништите избор да "
-"користите обрнут распоред тастера."
+"Поставите ово на тачно за мењање величине десним тастером и приказивање "
+"изборника средњим тастером уз држање тастера задатог у „mouse-button-"
+"modifier“; поставите на нетачно за обрнуто понашање."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:29
 msgid "Arrangement of buttons on the titlebar"
-msgstr "Распоред дугмића на траци наслова"
+msgstr "Распоред дугмади на траци наслова"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:30
 msgid ""
@@ -3280,17 +3423,17 @@ msgid ""
 "without breaking older versions. A special spacer tag can be used to insert "
 "some space between two adjacent buttons."
 msgstr ""
-"Распоред дугмића на траци наслова. Вредност треба да буде ниска, као на "
-"пример: „close,maximize,minimize:menu“; две тачке раздвајају леви угао "
-"прозора од десног, а дугмићи су раздвојени зарезима. Дуплирање дугмића није "
-"дозвољено. Непознати називи дугмића се занемарују тако да дугмићи у "
-"будућности могу да буду додати у метасити а да не наруше подешавања старијих "
-"издања. Могу се користити специјалне ознака за раздвајање како би се "
-"направило места између два суседна дугмета."
+"Распоред дугмади на траци наслова. Вредност треба да буде ниска, као на "
+"пример „menu:minimize,maximize,spacer,close“; двотачка раздваја леви угао "
+"прозора од десног, а називи дугмади су раздвојени зарезом. Дуплирање дугмади "
+"није дозвољено. Непознати називи дугмади се занемарују како би дугмад могла "
+"бити додата у будућим издањима Метаситија без нарушавања старијих издања. "
+"Посебна ознака „spacer“ се може користити за уметање размака између два "
+"суседна дугмета."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:43
 msgid "Window focus mode"
-msgstr "Начин фокуса прозора"
+msgstr "Режим фокуса прозора"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:44
 msgid ""
@@ -3300,15 +3443,14 @@ msgid ""
 "and “mouse” means windows are focused when the mouse enters the window and "
 "unfocused when the mouse leaves the window."
 msgstr ""
-"Фокус прозора подешава како ће прозори бити активирани. Има три могуће "
-"вредности; „click“ значи да прозор мора бити изабран да би добио фокус, "
-"„sloppy“ значи да прозор добија фокус када показивач миша уђе у прозор и "
-"„mouse“ што значи да ће прозор бити фокусиран када показивачка стрелица миша "
-"уђе у прозор и бити дефокусиран када стрелица изађе из прозора."
+"Режим фокуса прозора одређује како се прозори активирају. Има три могуће "
+"вредности: „click“ значи да се на прозор мора кликнути ради фокуса, „sloppy“ "
+"значи да прозор добија фокус када миш уђе у њега, а „mouse“ значи да прозор "
+"добија фокус када миш уђе у њега и губи га када миш изађе."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:55
 msgid "Control how new windows get focus"
-msgstr "Како нови прозор добија фокус"
+msgstr "Управљање начином на који нови прозори добијају фокус"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:56
 msgid ""
@@ -3317,15 +3459,15 @@ msgid ""
 "mode, and “strict” results in new windows not being given focus "
 "automatically."
 msgstr ""
-"Ова опција пружа додатну контролу начина добијања фокуса за нове прозоре. "
-"Има две могуће вредности: „smart“ (паметно) која поставља уобичајени режим "
-"фокуса и „strict“ (стриктно) која не даје аутоматски фокус новим прозорима."
+"Ова опција пружа додатну контролу над тиме како новостворени прозори "
+"добијају фокус. Има две могуће вредности: „smart“ примењује корисников "
+"уобичајени режим фокуса, а „strict“ доводи до тога да нови прозори не "
+"добијају фокус аутоматски."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:65
 msgid "Whether windows should be raised when their client area is clicked"
 msgstr ""
-"Да ли прозори требају бити издигнути када се притисне на њихову клијентску "
-"област"
+"Да ли прозори треба да се издигну када се кликне на њихову клијентску област"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:68
 msgid ""
@@ -3336,15 +3478,15 @@ msgid ""
 "the window. This mode is useful if one uses many overlapping windows."
 msgstr ""
 "Подразумевано, тачно, означава да ће прозор бити издигнут увек када се "
-"притисне на његову клијентску област или на оквир. Постављање ове ставке на "
-"нетачно значи да прозор неће бити издигнут ако се притисне на клијентску "
+"кликне на његову клијентску област или на оквир. Постављање ове ставке на "
+"нетачно значи да прозор неће бити издигнут ако се кликне на клијентску "
 "област. Да га издигнете, можете да кликнете било где на оквир прозора, или "
 "Супер-клик на било који део прозора. Овај режим је користан ако неко користи "
 "мноштво преклопљених прозора."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:82
 msgid "Action on title bar double-click"
-msgstr "Радња за дупли клик на траку наслова"
+msgstr "Радња за двоструки клик на траку наслова"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:83
 msgid ""
@@ -3356,13 +3498,14 @@ msgid ""
 "“lower” which will put the window behind all the others, and “none” which "
 "will not do anything."
 msgstr ""
-"Ова могућност одређује шта се дешава на двоструки клик у насловној траци "
-"прозора. Тренутне опције су: „toggle-maximize“ (увећавање) која увећава или "
-"смањује прозор, „toggle-maximize-horizontally“ (положено увећавање) и "
-"„toggle-maximize-vertically“ (усправно увећавање) које повећавају или "
-"смањују прозор само по једној оси,  „minimize“ (умањи) која смањује прозор, "
-"„menu“ (мени) која приказује мени прозора, „lower“ (спусти) која ће спустити "
-"прозор испод осталих и „none“ (ништа) која занемарује радње двоструког клика."
+"Ова опција одређује шта се дешава на двоструки клик у насловној траци "
+"прозора. Тренутне исправне опције су: „toggle-maximize“ (увећавање) која "
+"увећава или смањује прозор, „toggle-maximize-horizontally“ (положено "
+"увећавање) и „toggle-maximize-vertically“ (усправно увећавање) које "
+"повећавају или смањују прозор само у том смеру, „minimize“ (умањи) која "
+"смањује прозор, „menu“ (мени) која приказује мени прозора, „lower“ (спусти) "
+"која ће спустити прозор испод осталих и „none“ (ништа) која неће урадити "
+"ништа."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:105
 msgid "Action on title bar middle-click"
@@ -3378,13 +3521,13 @@ msgid ""
 "“lower” which will put the window behind all the others, and “none” which "
 "will not do anything."
 msgstr ""
-"Ова могућност одређује шта се дешава на средњи клик у насловној траци "
-"прозора. Тренутне опције су: „toggle-maximize“ (увећавање) која увећава или "
+"Ова опција одређује шта се дешава на средњи клик у насловној траци прозора. "
+"Тренутне исправне опције су: „toggle-maximize“ (увећавање) која увећава или "
 "смањује прозор, „toggle-maximize-horizontally“ (положено увећавање) и "
 "„toggle-maximize-vertically“ (усправно увећавање) које повећавају или "
-"смањују прозор само по једној оси,  „minimize“ (умањи) која смањује прозор, "
+"смањују прозор само у том смеру, „minimize“ (умањи) која смањује прозор, "
 "„menu“ (мени) која приказује мени прозора, „lower“ (спусти) која ће спустити "
-"прозор испод осталих и „none“ (ништа) која занемарује радње средњег клика."
+"прозор испод осталих и „none“ (ништа) која неће урадити ништа."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:129
 msgid "Action on title bar right-click"
@@ -3400,13 +3543,13 @@ msgid ""
 "“lower” which will put the window behind all the others, and “none” which "
 "will not do anything."
 msgstr ""
-"Ова могућност одређује шта се дешава на десни клик у насловној траци "
-"прозора. Тренутне опције су: „toggle-maximize“ (увећавање) која увећава или "
+"Ова опција одређује шта се дешава на десни клик у насловној траци прозора. "
+"Тренутне исправне опције су: „toggle-maximize“ (увећавање) која увећава или "
 "смањује прозор, „toggle-maximize-horizontally“ (положено увећавање) и "
 "„toggle-maximize-vertically“ (усправно увећавање) које повећавају или "
-"смањују прозор само по једној оси,  „minimize“ (умањи) која смањује прозор, "
+"смањују прозор само у том смеру, „minimize“ (умањи) која смањује прозор, "
 "„menu“ (мени) која приказује мени прозора, „lower“ (спусти) која ће спустити "
-"прозор испод осталих и „none“ (ништа) која занемарује радње десног клика."
+"прозор испод осталих и „none“ (ништа) која неће урадити ништа."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:152
 msgid "Automatically raises the focused window"
@@ -3419,10 +3562,10 @@ msgid ""
 "auto-raise-delay key. This is not related to clicking on a window to raise "
 "it, nor to entering a window during drag-and-drop."
 msgstr ""
-"Ако је постављено на тачно, а начин фокуса је или „sloppy“ или „mouse“ онда "
-"ће прозор у фокусу бити аутоматски подигнут након истека временског периода "
-"(који је подешен преко „auto-raise-delay“ кључа). Ово није повезано са "
-"подизањем прозора на клик, нити са фокусирањем у току превуци-и-испусти."
+"Ако је постављено на тачно, а режим фокуса је или „sloppy“ или „mouse“ онда "
+"ће прозор у фокусу бити аутоматски подигнут након кашњења које је подешено "
+"преко „auto-raise-delay“ кључа. Ово није повезано са подизањем прозора на "
+"клик, нити са уласком у прозор у току превлачења и пуштања."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:163
 msgid "Delay in milliseconds for the auto raise option"
@@ -3433,8 +3576,8 @@ msgid ""
 "The time delay before raising a window if auto-raise is set to true. The "
 "delay is given in thousandths of a second."
 msgstr ""
-"Временски период пре подизања прозора ако је опција „auto-raise“ изабрана. "
-"Период се изражава у хиљадитим деловима секунде."
+"Временско кашњење пре подизања прозора ако је „auto-raise“ постављено на "
+"тачно. Кашњење се изражава у хиљадитим деловима секунде."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:171
 msgid "Current theme"
@@ -3445,8 +3588,8 @@ msgid ""
 "The theme determines the appearance of window borders, titlebar, and so "
 "forth. DEPRECATED: This key is deprecated and ignored."
 msgstr ""
-"Тема утврђује изглед ивица прозора, насловне траке и свега осталог. "
-"ЗАСТАРЕЛО: Овај кључ је застарео и занемарен."
+"Тема одређује изглед ивица прозора, насловне траке и тако даље. ЗАСТАРЕЛО: "
+"Овај кључ је застарео и занемарен."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:181
 msgid "Use standard system font in window titles"
@@ -3457,8 +3600,8 @@ msgid ""
 "If true, ignore the titlebar-font option, and use the standard application "
 "font for window titles."
 msgstr ""
-"Ако је изабрано, занемарује се опција „titlebar-font“, и метасити ће "
-"користити стандардни словни лик програма за наслов прозора."
+"Ако је тачно, занемарује се опција „titlebar-font“, и користи се стандардни "
+"словни лик програма за наслове прозора."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:189
 msgid "Window title font"
@@ -3471,10 +3614,10 @@ msgid ""
 "set to 0. Also, this option is disabled if the titlebar-uses-desktop-font "
 "option is set to true."
 msgstr ""
-"Низ карактера који описује словни лик за насловну траку прозора. Величина из "
-"описа ће бити коришћена само ако је опција „titlebar-font-size“ подешена на "
-"0. Такође, ова опција је искључена ако је опција „titlebar-uses-desktop-"
-"font“ постављена на тачно."
+"Ниска описа словног лика која описује словни лик за насловне траке прозора. "
+"Величина из описа ће бити коришћена само ако је опција „titlebar-font-size“ "
+"подешена на 0. Такође, ова опција је онемогућена ако је опција „titlebar-"
+"uses-desktop-font“ постављена на тачно."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:200
 msgid "Number of workspaces"
@@ -3486,9 +3629,9 @@ msgid ""
 "prevent making the desktop unusable by accidentally asking for too many "
 "workspaces."
 msgstr ""
-"Број радних простора. Мора бити већи од нуле, и имати сталан максимум како "
-"бисте спречили да случајно уништите радну површину тражећи превише радних "
-"простора."
+"Број радних простора. Мора бити већи од нуле, и има сталан максимум како би "
+"се спречило да радна површина постане неупотребљива случајним тражењем "
+"превише радних простора."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:209
 msgid "System Bell is Audible"
@@ -3500,11 +3643,11 @@ msgid ""
 "may be used in conjunction with “visual bell” to allow silent “beeps”."
 msgstr ""
 "Одређује да ли програми или систем могу да пусте звучне сигнале; може се "
-"користити уз „визуелне звуке“ ради дозвољавања тихих звукова."
+"користити уз „визуелно звонце“ ради дозвољавања тихих звукова."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:218
 msgid "Enable Visual Bell"
-msgstr "Омогућује визуелне звуке"
+msgstr "Омогући визуелно звонце"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:219
 msgid ""
@@ -3512,12 +3655,13 @@ msgid ""
 "“bell” or “beep”; useful for the hard-of-hearing and for use in noisy "
 "environments."
 msgstr ""
-"Укључује визуелни приказ када програм или систем „зазвони“; корисно у бучним "
-"условима."
+"Укључује визуелни приказ када програм или систем пусти „звонце“ или „звучни "
+"сигнал“; корисно за особе са оштећеним слухом и за употребу у бучним "
+"окружењима."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:228
 msgid "Visual Bell Type"
-msgstr "Врста визелног звонца"
+msgstr "Врста визуелног звонца"
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:229
 msgid ""
@@ -3529,13 +3673,13 @@ msgid ""
 "unknown (as is usually the case for the default “system beep”), the "
 "currently focused window’s titlebar is flashed."
 msgstr ""
-"Говори управнику прозора како да спроведе визуелно указивање када системско "
-"звонце или неки други указивач програма зазвони. Тренутно су могуће две "
-"вредности, „fullscreen-flash“, којим цео екран трепери црно-бело, и „frame-"
-"flash“, када трепери само насловна трака прозора који је зазвонио. Уколико "
-"није познат програм који је зазвонио (као што је то обично случај са "
-"„системским звонцетом“), трепереће насловна трака прозора који је тренутно у "
-"жижи."
+"Говори управнику прозора како да спроведе визуелни приказ када системско "
+"звонце или неки други указивач програма зазвони. Тренутно постоје две "
+"исправне вредности: „fullscreen-flash“, којим цео екран трепери црно-бело, и "
+"„frame-flash“, када трепери насловна трака прозора који је послао сигнал "
+"звонца. Уколико није познат програм који је послао звонце (као што је то "
+"обично случај са подразумеваним „системским звучним сигналом“), трепериће "
+"насловна трака тренутно фокусираног прозора."
 
 #: schemas/org.gnome.desktop.wm.preferences.gschema.xml.in:250
 msgid "Disable misfeatures that are required by old or broken applications"
@@ -3565,22 +3709,22 @@ msgid ""
 "If the list is too short, or includes empty names, missing values will be "
 "replaced with the default (“Workspace N”)."
 msgstr ""
-"Одређује називе који би требали да буду додељени радним просторима. Ако је "
-"списак превише дуг за тренутни број радних простора, називи који су вишак ће "
-"бити занемарени. Ако је списак превише кратак, или садржи празне називе, "
-"недостајуће вредности ће бити замењене основним („Радни простор Х“)."
+"Одређује називе који би требало да буду додељени радним просторима. Ако је "
+"списак превише дуг за тренутни број радних простора, вишак назива ће бити "
+"занемарен. Ако је списак превише кратак, или садржи празне називе, "
+"недостајуће вредности ће бити замењене подразумеваним („Радни простор N“)."
 
 #: schemas/org.gnome.system.locale.gschema.xml.in:6
 msgid "The locale to use for dates / numbers formats"
-msgstr "Језик за облике датума и бројева"
+msgstr "Језик који се користи за формате датума и бројева"
 
 #: schemas/org.gnome.system.locale.gschema.xml.in:7
 msgid ""
 "Specify the locale to be used for displaying dates, times and numbers "
 "formats."
 msgstr ""
-"Наведите језик који ће бити коришћен за приказивање датума, времена и "
-"бројева."
+"Наведите језик који ће бити коришћен за приказивање формата датума, времена "
+"и бројева."
 
 #: schemas/org.gnome.system.location.gschema.xml.in:7
 msgid "Geolocation services are enabled."
@@ -3604,11 +3748,11 @@ msgid ""
 "level accuracy at best)."
 msgstr ""
 "Подешава највећи ниво прецизности положаја који програми могу да виде. "
-"Исправне могућности су „country“ — држава, „city“ — град, „neighborhood“ — "
-"комшилук, „street“ — улица, и „exact“ — тачно (обично захтева ГПС "
-"пријемник). Али знајте да ово одлучује само о томе шта ће „GeoClue“ "
-"допустити програмима да виде а они могу наћи положај корисника на своју руку "
-"користећи изворишта мреже (чак и са прецизношћу на нивоу улице)."
+"Исправне могућности су „country“ (држава), „city“ (град), „neighborhood“ "
+"(суседство), „street“ (улица) и „exact“ (тачно — обично захтева ГПС "
+"пријемник). Имајте на уму да ово контролише само шта ће „GeoClue“ дозволити "
+"програмима да виде, а они могу сами пронаћи локацију корисника користећи "
+"мрежне ресурсе (додуше, у најбољем случају са прецизношћу на нивоу улице)."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:10
 msgid "Proxy configuration mode"
@@ -3628,27 +3772,28 @@ msgid ""
 "ftp proxy settings override it for those protocols only."
 msgstr ""
 "Бира режим подешавања посредника. Подржане вредности су „none“ (ништа), "
-"„manual“ (ручно), „auto“ (самостално). Ако је „none“, тада се не користе "
-"посредници. Ако је „auto“, користи се адреса самоподешавања описана кључем "
-"„autoconfig-url“. Ако је „manual“, онда ће бити коришћени посредници описани "
+"„manual“ (ручно), „auto“ (аутоматски). Ако је „none“, посредници се не "
+"користе. Ако је „auto“, користи се адреса за аутоматско подешавање описана "
+"кључем „autoconfig-url“. Ако је „manual“, користиће се посредници описани "
 "помоћу „/system/proxy/http“, „/system/proxy/https“, „/system/proxy/ftp“ и „/"
-"system/proxy/socks“. Свака од 4 врсте посредника је укључена ако њен кључ "
-"„host“ није празан а кључ „port“ није-0. Ако је подешен хттп посредник, али "
-"није и хттпс, онда се хттп посредник користи и за хттпс. Ако је подешен "
-"СОЦКС посредник, онда се он користи за све протоколе, осим ако га подешавања "
-"хттп, хттпс и фтп посредника премашују само за те протоколе."
+"system/proxy/socks“. Свака од 4 врсте посредника је омогућена ако њен кључ "
+"„host“ није празан, а кључ „port“ није 0. Ако је подешен HTTP посредник, али "
+"није HTTPS, онда се HTTP посредник користи и за HTTPS. Ако је подешен SOCKS "
+"посредник, он се користи за све протоколе, осим што га подешавања HTTP, "
+"HTTPS и FTP посредника превазилазе само за те протоколе."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:36
 msgid "Automatic proxy configuration URL"
-msgstr "Адреса за самоподешавање посредника"
+msgstr "Адреса за самостално подешавање посредника"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:37
 msgid ""
 "URL that provides proxy configuration values. When mode is “auto”, this URL "
 "is used to look up proxy information for all protocols."
 msgstr ""
-"Адреса која обезбеђује вредности подешавања посредника. Када је режим „“, "
-"ова адреса се користи за тражење података посредника за све протоколе."
+"Адреса која обезбеђује вредности подешавања посредника. Када је режим "
+"„auto“, ова адреса се користи за тражење података о посреднику за све "
+"протоколе."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:45
 msgid "Non-proxy hosts"
@@ -3676,15 +3821,15 @@ msgstr "Да ли треба користити ХТТП посредника з
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:65
 msgid "Unused; ignore"
-msgstr "Некроришћено; занемарујем"
+msgstr "Некоришћено, занемарите"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:66
 msgid ""
 "This key is not used; HTTP proxying is enabled when the host key is non-"
 "empty and the port is non-0."
 msgstr ""
-"Овај кључ се не користи; ХТТП посредовање је укључено када кључ домаћина "
-"није-празан а порт није-0."
+"Овај кључ се не користи, ХТТП посредовање је омогућено када је кључ домаћина "
+"непопуњен а порт није 0."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:73
 msgid "HTTP proxy host name"
@@ -3717,12 +3862,12 @@ msgid ""
 "the http proxy; when using a separate https proxy, there is currently no way "
 "to specify that it should use authentication."
 msgstr ""
-"Ако је изабрано, тада ће везе са сервером посредника захтевати потврђивање "
-"идентитета. Комбинација корисничко име—лозинка је одређена помоћу „/system/"
+"Ако је изабрано, тада везе са сервером посредника захтевају потврђивање "
+"идентитета. Комбинација корисничко име/лозинка је одређена помоћу „/system/"
 "proxy/http/authentication-user“ и „/system/proxy/http/authentication-"
-"password“. Ово се примењује само на хттп посредника; приликом коришћења "
-"засебног хттпс посредника, тренутно не постоји начин да се наведе да би "
-"требао да користи потврђивање идентитета."
+"password“. Ово се примењује само на ХТТП посредника; приликом коришћења "
+"засебног ХТТПС посредника, тренутно не постоји начин да се наведе да би "
+"требало да користи потврђивање идентитета."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:103
 msgid "HTTP proxy username"
@@ -3765,7 +3910,7 @@ msgstr "Назив домаћина ФТП посредника"
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:138
 msgid "The machine name to proxy FTP through."
-msgstr "Назив рачунара за ФТП посредовање."
+msgstr "Назив рачунара за ФТП посредника."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:145
 msgid "FTP proxy port"
@@ -3776,7 +3921,7 @@ msgid ""
 "The port on the machine defined by “/system/proxy/ftp/host” that you proxy "
 "through."
 msgstr ""
-"Порт на рачунару одређен у „/system/proxy/ftp/host“ кроз који посредујете."
+"Порт на рачунару одређен у „/system/proxy/ftp/host“ кроз који се посредује."
 
 #: schemas/org.gnome.system.proxy.gschema.xml.in:155
 msgid "SOCKS proxy host name"
@@ -3795,75 +3940,52 @@ msgid ""
 "The port on the machine defined by “/system/proxy/socks/host” that you proxy "
 "through."
 msgstr ""
-"Порт на рачунару одређен у „/system/proxy/socks/host“ кроз који посредујете."
-
-#~ msgid "Toggle shaded state"
-#~ msgstr "Искључује/укључује стање засенчености"
-
-#~ msgid "This key is not used, and should not be read or modified."
-#~ msgstr "Овај кључ се не користи, и не би га требало читати или мењати."
-
-#~ msgid "Show the activities overview"
-#~ msgstr "Приказује преглед активности"
-
-#~ msgid "Select the touchpad scroll method"
-#~ msgstr "Начин премицања додирне табле"
+"Порт на рачунару одређен у „/system/proxy/socks/host“ кроз који се посредује."
 
 #~ msgid ""
-#~ "Select the touchpad scroll method. Supported values are: \"disabled\", "
-#~ "\"edge-scrolling\", \"two-finger-scrolling\"."
+#~ "Acceleration profile used for connected touchpads. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile for each device, flat (“flat”), which accelerates by "
+#~ "a device specific constant factor derived from the configured pointer "
+#~ "speed, or adaptive (“adaptive”) which adapts the acceleration depending "
+#~ "on the mouse movement. If a touchpad doesn’t support the configured "
+#~ "profile, “default” will be used."
 #~ msgstr ""
-#~ "Изаберите начин клизања додирне табле. Подржане вредности су: „disabled“ "
-#~ "(искључено), „edge-scrolling“ (премицање ивицом), „two-finger-scrolling“ "
-#~ "(премицање са два прста)."
+#~ "Профил убрзања који се користи за повезане додирне табле. Профил убрзања "
+#~ "може бити постављен на подразумевани („default“) који користи "
+#~ "подразумевани профил убрзања за сваки уређај, раван („flat“), који "
+#~ "убрзава константним фактором специфичним за уређај који произилази из "
+#~ "подешене брзине показивача, или прилагодљиви („adaptive“) који "
+#~ "прилагођава убрзање у зависности од покрета миша. Ако додирна табла не "
+#~ "подржава подешени профил, користиће се „default“."
 
 #~ msgid ""
-#~ "URI to use for the background image. Not that the backend only supports "
-#~ "local (file://) URIs."
+#~ "Acceleration profile used for the trackball. The acceleration profile can "
+#~ "be set to either default (“default”) which uses the default acceleration "
+#~ "profile, flat (“flat”), which accelerates by a device specific constant "
+#~ "factor derived from the configured speed, or adaptive (“adaptive”) which "
+#~ "adapts the acceleration depending on the movement. If the trackball "
+#~ "doesn’t support the configured profile, “default” will be used."
 #~ msgstr ""
-#~ "Путање које ће бити коришћене за слику позадине. Знајте да позадинац "
-#~ "подржава само месне (file://) путање."
-
-#~ msgid "Whether raising should be a side-effect of other user interactions"
-#~ msgstr ""
-#~ "Да ли подизање прозора треба да буде бочни ефекат неких других "
-#~ "корисникових радњи"
+#~ "Профил убрзања који се користи за трекбол. Профил убрзања може бити "
+#~ "подешен на основни („default“) који користи основни профил убрзања, "
+#~ "обичан („flat“), који убрзава нарочитим константним чиниоцем уређаја који "
+#~ "произилази из подешене брзине, или прилагодљиви („adaptive“) који "
+#~ "прилагођава убрзање у зависности од покрета. Ако трекбол не подржава "
+#~ "подешени профил, користиће се „default“."
 
 #~ msgid ""
-#~ "Setting this option to false can lead to buggy behavior, so users are "
-#~ "strongly discouraged from changing it from the default of true. Many "
-#~ "actions (e.g. clicking in the client area, moving or resizing the window) "
-#~ "normally raise the window as a side-effect. Setting this option to false, "
-#~ "which is strongly discouraged, will decouple raising from other user "
-#~ "actions, and ignore raise requests generated by applications. See http://"
-#~ "bugzilla.gnome.org/show_bug.cgi?id=445447#c6. Even when this option is "
-#~ "false, windows can still be raised by an alt-left-click anywhere on the "
-#~ "window, a normal click on the window decorations, or by special messages "
-#~ "from pagers, such as activation requests from tasklist applets. This "
-#~ "option is currently disabled in click-to-focus mode. Note that the list "
-#~ "of ways to raise windows when raise-on-click is false does not include "
-#~ "programmatic requests from applications to raise windows; such requests "
-#~ "will be ignored regardless of the reason for the request. If you are an "
-#~ "application developer and have a user complaining that your application "
-#~ "does not work with this setting disabled, tell them it is -their- fault "
-#~ "for breaking their window manager and that they need to change this "
-#~ "option back to true or live with the \"bug\" they requested."
+#~ "Acceleration profile used for the pointing stick. The acceleration "
+#~ "profile can be set to either default (“default”) which uses the default "
+#~ "acceleration profile, flat (“flat”), which accelerates by a device "
+#~ "specific constant factor derived from the configured speed, or adaptive "
+#~ "(“adaptive”) which adapts the acceleration depending on the movement. If "
+#~ "the pointing stick doesn’t support the configured profile, “default” will "
+#~ "be used."
 #~ msgstr ""
-#~ "Поништавање ове опције може проузроковати неисправно понашање програма, "
-#~ "тако да није препоручљиво. Многе радње (нпр. клик усред области клијента, "
-#~ "померање или промена величине прозора) обично уједно и издижу прозор. "
-#~ "Искључивање ове опције, а што се не препоручује, ће издвојити подизање "
-#~ "прозора од осталих радњи и занемариће програмске захтеве за издизање "
-#~ "прозора. Погледајте „http://bugzilla.gnome.org/show_bug.cgi?"
-#~ "id=445447#c6“. Чак и уколико је ова опција искључена, прозоре можете "
-#~ "издизати левим кликом било где унутар прозора уз држање тастера Алт, "
-#~ "обичним кликом на насловну траку прозора или преко посебних порука из "
-#~ "пребацивача радних површина (као што је укључивање захтева из програмчета "
-#~ "са списком задатака). Ова опција је тренутно искључена у режиму „click-to-"
-#~ "focus“ (клик за фокус). Списак начина за подизање прозора када је "
-#~ "искључено „raise_on_click“ (подигни на клик) не укључује захтеве из "
-#~ "програма за подизање прозора, те ће такви захтеви бити занемарени без "
-#~ "обзира на разлог. Уколико пишете сопствени програм и добијете примедбе од "
-#~ "стране корисника како ваш програм не ради са овом опцијом искљученом, "
-#~ "реците им да је њихова кривица за неисправан рад управника прозорима и да "
-#~ "поново изаберу ову опцију или да се навикну на пропратне појаве."
+#~ "Профил убрзања који се користи за показивачки штапић. Профил убрзања може "
+#~ "бити постављен на основни („default“) који користи основни профил "
+#~ "убрзања, обичан („flat“), који убрзава нарочитим константним чиниоцем "
+#~ "уређаја који произилази из подешене брзине, или прилагодљиви („adaptive“) "
+#~ "који прилагођава убрзање у зависности од покрета. Ако показивачки штапић "
+#~ "не подржава подешени профил, користиће се „default“."

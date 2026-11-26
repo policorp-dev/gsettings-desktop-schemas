@@ -1,0 +1,14 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" = purge ]; then
+    rm -f /var/lib/gsettings-desktop-schemas/older-than-v50.stamp || :
+    rmdir --ignore-fail-on-non-empty /var/lib/gsettings-desktop-schemas || :
+fi
+
+#DEBHELPER#
+
+exit 0
+
+# vim:set sw=4 sts=4 et:
